@@ -1,0 +1,71 @@
+@prefix xslfo: <https://hiltonroscoe.com/ns/gufo/xslfo#> .
+@prefix markup: <https://hiltonroscoe.com/ns/gufo/markup#> .
+@prefix cit: <https://hiltonroscoe.com/ns/gufo/citation#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+# Citation record. A reasoned spine does not import this module.
+# This module imports the citation vocabulary and markup only.
+# It does not import the formatting spine, XSLT 3.0, or XML.
+# Where cit:citedEdition differs from cit:modeledEdition, nothing imports that ontology.
+
+<https://hiltonroscoe.com/ns/gufo/xslfo#citations> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/citation#> , <https://hiltonroscoe.com/ns/gufo/markup#> ;
+    dc:title "XSL 1.1 citation record"@en ;
+    rdfs:comment "Bibliographic entries of XSL 1.1, 5 December 2006. The XSLT entry is undated. The XSLT 3.0 spine models 8 June 2017. Those strings differ, so that ontology is not imported."@en .
+
+xslfo:citedXslt a markup:ReferencedPublication ;
+    rdfs:label "XSL Transformations (XSLT)"@en ;
+    cit:citedEdition "XSL Transformations (XSLT). W3C Recommendation. http://www.w3.org/TR/xslt" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/xslt30#> ;
+    rdfs:comment "Appendix C.1 names an undated recommendation. The gufo-xslt30 spine models XSL Transformations (XSLT) Version 3.0, W3C Recommendation 8 June 2017. The strings do not name the same edition and date. Not an import. Not a subclass. Tree construction is not redeclared here."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xslt30#> cit:modeledEdition "XSL Transformations (XSLT) Version 3.0, W3C Recommendation 8 June 2017." .
+
+xslfo:citedXml a markup:ReferencedPublication ;
+    rdfs:label "XML as used by XSL 1.1"@en ;
+    cit:citedEdition "Extensible Markup Language (XML) 1.0. W3C Recommendation. http://www.w3.org/TR/REC-xml/ or Extensible Markup Language (XML) 1.1. W3C Recommendation. http://www.w3.org/TR/xml11/" ;
+    cit:modeledBy <https://hiltonroscoe.com/ns/gufo/xml#> ;
+    rdfs:comment "Section 2.1 allows either undated recommendation. That alternative is not the single modeled edition. This owner axiom is false of a formatting object: xml1:Element has qualified cardinality 1 on xml1:hasElementType toward xml1:ElementType, and that type categorizes Fifth Edition elements. Not an import. Not a subclass. The alignment module states markup:alignsWith."@en .
+
+<https://hiltonroscoe.com/ns/gufo/xml#> cit:modeledEdition "XML 1.0 (Fifth Edition, 26 November 2008)" .
+
+xslfo:citedNamespaces a markup:ReferencedPublication ;
+    rdfs:label "Namespaces as used by XSL 1.1"@en ;
+    cit:citedEdition "Namespaces in XML. W3C Recommendation. http://www.w3.org/TR/REC-xml-names/ or Namespaces in XML 1.1. W3C Recommendation. http://www.w3.org/TR/xml-names11/" ;
+    rdfs:comment "The bibliographic entry names an alternative of undated recommendations. It is not one modeled edition. Not an import."@en .
+
+xslfo:citedXPath a markup:ReferencedPublication ;
+    rdfs:label "XML Path Language"@en ;
+    cit:citedEdition "XML Path Language. W3C Recommendation. http://www.w3.org/TR/xpath" ;
+    rdfs:comment "The bibliographic entry is undated. It is not an import of an XPath ontology. Property expressions stay in this vocabulary."@en .
+
+xslfo:citedXsl10 a markup:ReferencedPublication ;
+    rdfs:label "XSL 1.0"@en ;
+    cit:citedEdition "Extensible Stylesheet Language (XSL) Version 1.0, 15 October 2001" ;
+    rdfs:comment "Earlier edition. The status says this recommendation supersedes the recommendation published 15 October 2001. The bibliographic address is http://www.w3.org/TR/2001/REC-xsl-20011015/. Not an import. No repository models that edition."@en .
+
+xslfo:citedDsssl a markup:ReferencedPublication ;
+    rdfs:label "DSSSL"@en ;
+    cit:citedEdition "ISO/IEC 10179:1996. Document Style Semantics and Specification Language (DSSSL)" ;
+    rdfs:comment "Cited in the non-normative references. The alignment of DSSSL areas and flow objects is a separate mapping and is not stated. Not an import."@en .
+
+xslfo:citedCss2 a markup:ReferencedPublication ;
+    rdfs:label "CSS2"@en ;
+    cit:citedEdition "Cascading Style Sheets, level 2 (CSS2), as amended by the errata of 2001-04-04. W3C Recommendation. http://www.w3.org/TR/1998/REC-CSS2-19980512/" ;
+    rdfs:comment "Cited as a non-normative reference. Areas are not subclasses of CSS boxes. No CSS class is declared."@en .
+
+xslfo:citedRfc2119 a markup:ReferencedPublication ;
+    rdfs:label "RFC 2119"@en ;
+    cit:citedEdition "RFC 2119. Key words for use in RFCs to Indicate Requirement Levels." .
+
+xslfo:citedRfc3987 a markup:ReferencedPublication ;
+    rdfs:label "RFC 3987"@en ;
+    cit:citedEdition "RFC 3987. Internationalized Resource Identifiers (IRIs)." ;
+    rdfs:comment "Cited for IRI lexical space. No second IRI class is declared."@en .
+
+xslfo:citedXsl11Requirements a markup:ReferencedPublication ;
+    rdfs:label "XSL 1.1 Requirements"@en ;
+    cit:citedEdition "XSL Requirements, Version 1.1. W3C Working Draft. http://www.w3.org/TR/2003/WD-xsl11-req-20031217/" ;
+    rdfs:comment "A working draft in the non-normative references. Not a second XSL language."@en .

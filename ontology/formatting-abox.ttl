@@ -1,0 +1,12 @@
+@prefix xslfo: <https://hiltonroscoe.com/ns/gufo/xslfo#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+# Examples are in ontology/formatting.ttl, after the property declarations.
+# A separate file that uses those properties without importing their declarations
+# is parsed as annotation punning, which is outside OWL 2 DL.
+
+<https://hiltonroscoe.com/ns/gufo/xslfo#formatting-abox> a owl:Ontology ;
+    dc:title "XSL 1.1 formatting examples"@en ;
+    rdfs:comment "The examples are asserted in the formatting module, where the property declarations are in scope."@en .

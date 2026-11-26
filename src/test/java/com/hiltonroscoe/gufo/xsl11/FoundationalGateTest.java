@@ -89,10 +89,23 @@ class FoundationalGateTest {
         assertTrue(Files.isRegularFile(markup),
                 "sibling ontology is required and was not found: " + markup);
 
+        String spine = Files.readString(ROOT.resolve("ontology/foundational.ttl"), StandardCharsets.UTF_8);
+        for (String forbidden : List.of(
+                "https://hiltonroscoe.com/ns/gufo/xslt30#",
+                "https://hiltonroscoe.com/ns/gufo/xml#",
+                "https://hiltonroscoe.com/ns/gufo/citation#",
+                "https://hiltonroscoe.com/ns/gufo/xpath10#",
+                "https://hiltonroscoe.com/ns/gufo/xdm#")) {
+            assertFalse(spine.contains("owl:imports <" + forbidden + ">"), forbidden);
+        }
+        assertTrue(spine.contains("owl:imports"), spine);
+        assertTrue(spine.contains("<http://purl.org/nemo/gufo#>"), spine);
+        assertTrue(spine.contains("<" + MARKUP + ">"), spine);
+
         var coverage = new CoverageSpec(
                 ROOT.resolve("ontology/clauses.ttl"),
                 ROOT.resolve("ontology/coverage.ttl"),
-                null, null, null,
+                null, null, "P1",
                 ROOT.resolve("ontology/provisions.tsv"));
         var gate = new Gate(NS, files, List.of(
                 new SupportOntology(Bundled.GUFO_IRI, Bundled.gufoOntology()),

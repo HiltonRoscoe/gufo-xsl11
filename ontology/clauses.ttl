@@ -5,5 +5,3518 @@
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 
 <https://hiltonroscoe.com/ns/gufo/xslfo#clauses> a owl:Ontology ;
-    dc:title "gUFO-XSL 1.1 clause manifest"@en ;
-    rdfs:comment "Leaf-clause enumeration. Numbers and headings only. No leaves yet. Terms are https://hiltonroscoe.com/ns/gufo/coverage#. Not part of the reasoned ontology."@en .
+    dc:title "XSL 1.1 clause manifest"@en ;
+    rdfs:comment "Leaf enumeration of Extensible Stylesheet Language (XSL) Version 1.1, W3C Recommendation 5 December 2006. Section ids are the extractor ids. Not part of the reasoned ontology."@en .
+
+xslfo:Clause-extensible-stylesheet-language-xsl-version-1-1 a cov:Clause ;
+    cov:clauseNumber "extensible-stylesheet-language-xsl-version-1-1" ;
+    cov:clauseTitle "Extensible Stylesheet Language (XSL) Version 1.1" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-w3c-recommendation-05-december-2006 a cov:Clause ;
+    cov:clauseNumber "w3c-recommendation-05-december-2006" ;
+    cov:clauseTitle "W3C Recommendation 05 December 2006" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-abstract a cov:Clause ;
+    cov:clauseNumber "abstract" ;
+    cov:clauseTitle "Abstract" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-status-of-this-document a cov:Clause ;
+    cov:clauseNumber "status-of-this-document" ;
+    cov:clauseTitle "Status of this Document" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-table-of-contents a cov:Clause ;
+    cov:clauseNumber "table-of-contents" ;
+    cov:clauseTitle "Table of Contents" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-appendices a cov:Clause ;
+    cov:clauseNumber "appendices" ;
+    cov:clauseTitle "Appendices" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-1-introduction-and-overview a cov:Clause ;
+    cov:clauseNumber "1-introduction-and-overview" ;
+    cov:clauseTitle "1 Introduction and Overview" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-1-1-processing-a-stylesheet a cov:Clause ;
+    cov:clauseNumber "1-1-processing-a-stylesheet" ;
+    cov:clauseTitle "1.1 Processing a Stylesheet" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-1-1-1-tree-transformations a cov:Clause ;
+    cov:clauseNumber "1-1-1-tree-transformations" ;
+    cov:clauseTitle "1.1.1 Tree Transformations" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-1-1-2-formatting a cov:Clause ;
+    cov:clauseNumber "1-1-2-formatting" ;
+    cov:clauseTitle "1.1.2 Formatting" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-1-2-benefits-of-xsl a cov:Clause ;
+    cov:clauseNumber "1-2-benefits-of-xsl" ;
+    cov:clauseTitle "1.2 Benefits of XSL" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-1-2-1-paging-and-scrolling a cov:Clause ;
+    cov:clauseNumber "1-2-1-paging-and-scrolling" ;
+    cov:clauseTitle "1.2.1 Paging and Scrolling" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-1-2-2-selectors-and-tree-construction a cov:Clause ;
+    cov:clauseNumber "1-2-2-selectors-and-tree-construction" ;
+    cov:clauseTitle "1.2.2 Selectors and Tree Construction" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-1-2-3-an-extended-page-layout-model a cov:Clause ;
+    cov:clauseNumber "1-2-3-an-extended-page-layout-model" ;
+    cov:clauseTitle "1.2.3 An Extended Page Layout Model" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-1-2-4-a-comprehensive-area-model a cov:Clause ;
+    cov:clauseNumber "1-2-4-a-comprehensive-area-model" ;
+    cov:clauseTitle "1.2.4 A Comprehensive Area Model" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-1-2-5-internationalization-and-writing-modes a cov:Clause ;
+    cov:clauseNumber "1-2-5-internationalization-and-writing-modes" ;
+    cov:clauseTitle "1.2.5 Internationalization and Writing-Modes" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-1-2-6-linking a cov:Clause ;
+    cov:clauseNumber "1-2-6-linking" ;
+    cov:clauseTitle "1.2.6 Linking" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-2-xsl-transformation a cov:Clause ;
+    cov:clauseNumber "2-xsl-transformation" ;
+    cov:clauseTitle "2 XSL Transformation" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-2-1-tree-construction a cov:Clause ;
+    cov:clauseNumber "2-1-tree-construction" ;
+    cov:clauseTitle "2.1 Tree Construction" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-2-2-xsl-namespace a cov:Clause ;
+    cov:clauseNumber "2-2-xsl-namespace" ;
+    cov:clauseTitle "2.2 XSL Namespace" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-3-introduction-to-formatting a cov:Clause ;
+    cov:clauseNumber "3-introduction-to-formatting" ;
+    cov:clauseTitle "3 Introduction to Formatting" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-3-1-conceptual-procedure a cov:Clause ;
+    cov:clauseNumber "3-1-conceptual-procedure" ;
+    cov:clauseTitle "3.1 Conceptual Procedure" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-4-area-model a cov:Clause ;
+    cov:clauseNumber "4-area-model" ;
+    cov:clauseTitle "4 Area Model" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-4-1-introduction a cov:Clause ;
+    cov:clauseNumber "4-1-introduction" ;
+    cov:clauseTitle "4.1 Introduction" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-4-2-rectangular-areas a cov:Clause ;
+    cov:clauseNumber "4-2-rectangular-areas" ;
+    cov:clauseTitle "4.2 Rectangular Areas" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-4-2-1-area-types a cov:Clause ;
+    cov:clauseNumber "4-2-1-area-types" ;
+    cov:clauseTitle "4.2.1 Area Types" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-4-2-2-common-traits a cov:Clause ;
+    cov:clauseNumber "4-2-2-common-traits" ;
+    cov:clauseTitle "4.2.2 Common Traits" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-4-2-3-geometric-definitions a cov:Clause ;
+    cov:clauseNumber "4-2-3-geometric-definitions" ;
+    cov:clauseTitle "4.2.3 Geometric Definitions" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-4-2-4-tree-ordering a cov:Clause ;
+    cov:clauseNumber "4-2-4-tree-ordering" ;
+    cov:clauseTitle "4.2.4 Tree Ordering" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-4-2-5-stacking-constraints a cov:Clause ;
+    cov:clauseNumber "4-2-5-stacking-constraints" ;
+    cov:clauseTitle "4.2.5 Stacking Constraints" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-4-2-6-font-baseline-tables a cov:Clause ;
+    cov:clauseNumber "4-2-6-font-baseline-tables" ;
+    cov:clauseTitle "4.2.6 Font Baseline Tables" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-4-3-spaces-and-conditionality a cov:Clause ;
+    cov:clauseNumber "4-3-spaces-and-conditionality" ;
+    cov:clauseTitle "4.3 Spaces and Conditionality" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-4-3-1-space-resolution-rules a cov:Clause ;
+    cov:clauseNumber "4-3-1-space-resolution-rules" ;
+    cov:clauseTitle "4.3.1 Space-resolution Rules" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-4-3-2-overconstrained-space-specifiers a cov:Clause ;
+    cov:clauseNumber "4-3-2-overconstrained-space-specifiers" ;
+    cov:clauseTitle "4.3.2 Overconstrained space-specifiers" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-4-4-block-areas a cov:Clause ;
+    cov:clauseNumber "4-4-block-areas" ;
+    cov:clauseTitle "4.4 Block-areas" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-4-4-1-stacked-block-areas a cov:Clause ;
+    cov:clauseNumber "4-4-1-stacked-block-areas" ;
+    cov:clauseTitle "4.4.1 Stacked Block-areas" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-4-4-2-intrusion-adjustments a cov:Clause ;
+    cov:clauseNumber "4-4-2-intrusion-adjustments" ;
+    cov:clauseTitle "4.4.2 Intrusion Adjustments" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-4-5-line-areas a cov:Clause ;
+    cov:clauseNumber "4-5-line-areas" ;
+    cov:clauseTitle "4.5 Line-areas" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-4-6-inline-areas a cov:Clause ;
+    cov:clauseNumber "4-6-inline-areas" ;
+    cov:clauseTitle "4.6 Inline-areas" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-4-6-1-stacked-inline-areas a cov:Clause ;
+    cov:clauseNumber "4-6-1-stacked-inline-areas" ;
+    cov:clauseTitle "4.6.1 Stacked Inline-areas" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-4-6-2-glyph-areas a cov:Clause ;
+    cov:clauseNumber "4-6-2-glyph-areas" ;
+    cov:clauseTitle "4.6.2 Glyph-areas" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-4-7-ordering-constraints a cov:Clause ;
+    cov:clauseNumber "4-7-ordering-constraints" ;
+    cov:clauseTitle "4.7 Ordering Constraints" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-4-7-1-general-ordering-constraints a cov:Clause ;
+    cov:clauseNumber "4-7-1-general-ordering-constraints" ;
+    cov:clauseTitle "4.7.1 General Ordering Constraints" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-4-7-2-line-building a cov:Clause ;
+    cov:clauseNumber "4-7-2-line-building" ;
+    cov:clauseTitle "4.7.2 Line-building" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-linebuilding-6 a cov:Clause ;
+    cov:clauseNumber "linebuilding-6" ;
+    cov:clauseTitle "4.7.3 Inline-building" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-4-8-keeps-and-breaks a cov:Clause ;
+    cov:clauseNumber "4-8-keeps-and-breaks" ;
+    cov:clauseTitle "4.8 Keeps and Breaks" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-4-9-rendering-model a cov:Clause ;
+    cov:clauseNumber "4-9-rendering-model" ;
+    cov:clauseTitle "4.9 Rendering Model" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-4-9-1-geometry a cov:Clause ;
+    cov:clauseNumber "4-9-1-geometry" ;
+    cov:clauseTitle "4.9.1 Geometry" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-4-9-2-viewport-geometry a cov:Clause ;
+    cov:clauseNumber "4-9-2-viewport-geometry" ;
+    cov:clauseTitle "4.9.2 Viewport Geometry" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-4-9-3-visibility a cov:Clause ;
+    cov:clauseNumber "4-9-3-visibility" ;
+    cov:clauseTitle "4.9.3 Visibility" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-4-9-4-border-padding-and-background a cov:Clause ;
+    cov:clauseNumber "4-9-4-border-padding-and-background" ;
+    cov:clauseTitle "4.9.4 Border, Padding, and Background" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-4-9-5-intrinsic-marks a cov:Clause ;
+    cov:clauseNumber "4-9-5-intrinsic-marks" ;
+    cov:clauseTitle "4.9.5 Intrinsic Marks" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-4-9-6-layering-and-conflict-of-marks a cov:Clause ;
+    cov:clauseNumber "4-9-6-layering-and-conflict-of-marks" ;
+    cov:clauseTitle "4.9.6 Layering and Conflict of Marks" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-4-10-sample-area-tree a cov:Clause ;
+    cov:clauseNumber "4-10-sample-area-tree" ;
+    cov:clauseTitle "4.10 Sample Area Tree" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-5-property-refinement-resolution a cov:Clause ;
+    cov:clauseNumber "5-property-refinement-resolution" ;
+    cov:clauseTitle "5 Property Refinement / Resolution" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-5-1-specified-computed-and-actual-values-and-inheritance a cov:Clause ;
+    cov:clauseNumber "5-1-specified-computed-and-actual-values-and-inheritance" ;
+    cov:clauseTitle "5.1 Specified, Computed, and Actual Values, and Inheritance" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-5-1-1-specified-values a cov:Clause ;
+    cov:clauseNumber "5-1-1-specified-values" ;
+    cov:clauseTitle "5.1.1 Specified Values" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-5-1-2-computed-values a cov:Clause ;
+    cov:clauseNumber "5-1-2-computed-values" ;
+    cov:clauseTitle "5.1.2 Computed Values" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-5-1-3-actual-values a cov:Clause ;
+    cov:clauseNumber "5-1-3-actual-values" ;
+    cov:clauseTitle "5.1.3 Actual Values" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-5-1-4-inheritance a cov:Clause ;
+    cov:clauseNumber "5-1-4-inheritance" ;
+    cov:clauseTitle "5.1.4 Inheritance" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-5-2-shorthand-expansion a cov:Clause ;
+    cov:clauseNumber "5-2-shorthand-expansion" ;
+    cov:clauseTitle "5.2 Shorthand Expansion" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-5-3-computing-the-values-of-corresponding-properties a cov:Clause ;
+    cov:clauseNumber "5-3-computing-the-values-of-corresponding-properties" ;
+    cov:clauseTitle "5.3 Computing the Values of Corresponding Properties" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-5-3-1-border-and-padding-properties a cov:Clause ;
+    cov:clauseNumber "5-3-1-border-and-padding-properties" ;
+    cov:clauseTitle "5.3.1 Border and Padding Properties" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-5-3-2-margin-space-and-indent-properties a cov:Clause ;
+    cov:clauseNumber "5-3-2-margin-space-and-indent-properties" ;
+    cov:clauseTitle "5.3.2 Margin, Space, and Indent Properties" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-5-3-3-height-and-width-properties a cov:Clause ;
+    cov:clauseNumber "5-3-3-height-and-width-properties" ;
+    cov:clauseTitle "5.3.3 Height, and Width Properties" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-5-3-4-overconstrained-geometry a cov:Clause ;
+    cov:clauseNumber "5-3-4-overconstrained-geometry" ;
+    cov:clauseTitle "5.3.4 Overconstrained Geometry" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-5-4-simple-property-to-trait-mapping a cov:Clause ;
+    cov:clauseNumber "5-4-simple-property-to-trait-mapping" ;
+    cov:clauseTitle "5.4 Simple Property to Trait Mapping" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-5-4-1-background-position-horizontal-and-background-position-vertical-properties a cov:Clause ;
+    cov:clauseNumber "5-4-1-background-position-horizontal-and-background-position-vertical-properties" ;
+    cov:clauseTitle "5.4.1 Background-position-horizontal and background-position-vertical Properties" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-5-4-2-column-number-property a cov:Clause ;
+    cov:clauseNumber "5-4-2-column-number-property" ;
+    cov:clauseTitle "5.4.2 Column-number Property" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-5-4-3-text-align-property a cov:Clause ;
+    cov:clauseNumber "5-4-3-text-align-property" ;
+    cov:clauseTitle "5.4.3 Text-align Property" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-5-4-4-text-align-last-property a cov:Clause ;
+    cov:clauseNumber "5-4-4-text-align-last-property" ;
+    cov:clauseTitle "5.4.4 Text-align-last Property" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-5-4-5-z-index-property a cov:Clause ;
+    cov:clauseNumber "5-4-5-z-index-property" ;
+    cov:clauseTitle "5.4.5 z-index Property" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-5-4-6-language-property a cov:Clause ;
+    cov:clauseNumber "5-4-6-language-property" ;
+    cov:clauseTitle "5.4.6 Language Property" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-5-5-complex-property-to-trait-mapping a cov:Clause ;
+    cov:clauseNumber "5-5-complex-property-to-trait-mapping" ;
+    cov:clauseTitle "5.5 Complex Property to Trait Mapping" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-5-5-1-word-spacing-and-letter-spacing-properties a cov:Clause ;
+    cov:clauseNumber "5-5-1-word-spacing-and-letter-spacing-properties" ;
+    cov:clauseTitle "5.5.1 Word spacing and Letter spacing Properties" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-5-5-2-reference-orientation-property a cov:Clause ;
+    cov:clauseNumber "5-5-2-reference-orientation-property" ;
+    cov:clauseTitle "5.5.2 Reference-orientation Property" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-5-5-3-writing-mode-and-direction-properties a cov:Clause ;
+    cov:clauseNumber "5-5-3-writing-mode-and-direction-properties" ;
+    cov:clauseTitle "5.5.3 Writing-mode and Direction Properties" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-5-5-4-absolute-position-property a cov:Clause ;
+    cov:clauseNumber "5-5-4-absolute-position-property" ;
+    cov:clauseTitle "5.5.4 Absolute-position Property" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-5-5-5-relative-position-property a cov:Clause ;
+    cov:clauseNumber "5-5-5-relative-position-property" ;
+    cov:clauseTitle "5.5.5 Relative-position Property" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-5-5-6-text-decoration-property a cov:Clause ;
+    cov:clauseNumber "5-5-6-text-decoration-property" ;
+    cov:clauseTitle "5.5.6 Text-decoration Property" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-5-5-7-font-properties a cov:Clause ;
+    cov:clauseNumber "5-5-7-font-properties" ;
+    cov:clauseTitle "5.5.7 Font Properties" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-5-6-non-property-based-trait-generation a cov:Clause ;
+    cov:clauseNumber "5-6-non-property-based-trait-generation" ;
+    cov:clauseTitle "5.6 Non-property Based Trait Generation" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-5-7-property-based-transformations a cov:Clause ;
+    cov:clauseNumber "5-7-property-based-transformations" ;
+    cov:clauseTitle "5.7 Property Based Transformations" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-5-7-1-text-transform-property a cov:Clause ;
+    cov:clauseNumber "5-7-1-text-transform-property" ;
+    cov:clauseTitle "5.7.1 Text-transform Property" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-5-8-unicode-bidi-processing a cov:Clause ;
+    cov:clauseNumber "5-8-unicode-bidi-processing" ;
+    cov:clauseTitle "5.8 Unicode BIDI Processing" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-A a cov:Clause ;
+    cov:clauseNumber "A" ;
+    cov:clauseTitle "5.9 Expressions" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-5-9-1-property-context a cov:Clause ;
+    cov:clauseNumber "5-9-1-property-context" ;
+    cov:clauseTitle "5.9.1 Property Context" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-5-9-2-evaluation-order a cov:Clause ;
+    cov:clauseNumber "5-9-2-evaluation-order" ;
+    cov:clauseTitle "5.9.2 Evaluation Order" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-5-9-3-basics a cov:Clause ;
+    cov:clauseNumber "5-9-3-basics" ;
+    cov:clauseTitle "5.9.3 Basics" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-section-expression-basics a cov:Clause ;
+    cov:clauseNumber "section-expression-basics" ;
+    cov:clauseTitle "Expression basics" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-NT-PrimaryExpr a cov:Clause ;
+    cov:clauseNumber "NT-PrimaryExpr" ;
+    cov:clauseTitle "5.9.4 Function Calls" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-section-function-call a cov:Clause ;
+    cov:clauseNumber "section-function-call" ;
+    cov:clauseTitle "Function call expression" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-NT-Argument a cov:Clause ;
+    cov:clauseNumber "NT-Argument" ;
+    cov:clauseTitle "5.9.5 Numerics" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-section-numerics a cov:Clause ;
+    cov:clauseNumber "section-numerics" ;
+    cov:clauseTitle "Numeric expression" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-NT-RelativeLength a cov:Clause ;
+    cov:clauseNumber "NT-RelativeLength" ;
+    cov:clauseTitle "Numeric Expressions" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-NT-UnaryExpr a cov:Clause ;
+    cov:clauseNumber "NT-UnaryExpr" ;
+    cov:clauseTitle "5.9.6 Absolute Numerics" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-5-9-7-relative-numerics a cov:Clause ;
+    cov:clauseNumber "5-9-7-relative-numerics" ;
+    cov:clauseTitle "5.9.7 Relative Numerics" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-5-9-7-1-percents a cov:Clause ;
+    cov:clauseNumber "5-9-7-1-percents" ;
+    cov:clauseTitle "5.9.7.1 Percents" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-5-9-7-2-relative-lengths a cov:Clause ;
+    cov:clauseNumber "5-9-7-2-relative-lengths" ;
+    cov:clauseTitle "5.9.7.2 Relative Lengths" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-5-9-8-strings a cov:Clause ;
+    cov:clauseNumber "5-9-8-strings" ;
+    cov:clauseTitle "5.9.8 Strings" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-5-9-9-colors a cov:Clause ;
+    cov:clauseNumber "5-9-9-colors" ;
+    cov:clauseTitle "5.9.9 Colors" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-5-9-10-keywords a cov:Clause ;
+    cov:clauseNumber "5-9-10-keywords" ;
+    cov:clauseTitle "5.9.10 Keywords" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-5-9-10-1-inherit a cov:Clause ;
+    cov:clauseNumber "5-9-10-1-inherit" ;
+    cov:clauseTitle "5.9.10.1 inherit" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-5-9-11-lexical-structure a cov:Clause ;
+    cov:clauseNumber "5-9-11-lexical-structure" ;
+    cov:clauseTitle "5.9.11 Lexical Structure" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-expression-lexical-structure a cov:Clause ;
+    cov:clauseNumber "expression-lexical-structure" ;
+    cov:clauseTitle "Expression Lexical Structure" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-NT-ExprWhitespace a cov:Clause ;
+    cov:clauseNumber "NT-ExprWhitespace" ;
+    cov:clauseTitle "5.9.12 Expression Value Conversions" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-5-9-13-definitions-of-units-of-measure a cov:Clause ;
+    cov:clauseNumber "5-9-13-definitions-of-units-of-measure" ;
+    cov:clauseTitle "5.9.13 Definitions of Units of Measure" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-5-9-13-1-pixels a cov:Clause ;
+    cov:clauseNumber "5-9-13-1-pixels" ;
+    cov:clauseTitle "5.9.13.1 Pixels" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-5-10-core-function-library a cov:Clause ;
+    cov:clauseNumber "5-10-core-function-library" ;
+    cov:clauseTitle "5.10 Core Function Library" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-5-10-1-number-functions a cov:Clause ;
+    cov:clauseNumber "5-10-1-number-functions" ;
+    cov:clauseTitle "5.10.1 Number Functions" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-5-10-2-color-functions a cov:Clause ;
+    cov:clauseNumber "5-10-2-color-functions" ;
+    cov:clauseTitle "5.10.2 Color Functions" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-5-10-3-font-functions a cov:Clause ;
+    cov:clauseNumber "5-10-3-font-functions" ;
+    cov:clauseTitle "5.10.3 Font Functions" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-5-10-4-property-value-functions a cov:Clause ;
+    cov:clauseNumber "5-10-4-property-value-functions" ;
+    cov:clauseTitle "5.10.4 Property Value Functions" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-5-11-property-datatypes a cov:Clause ;
+    cov:clauseNumber "5-11-property-datatypes" ;
+    cov:clauseTitle "5.11 Property Datatypes" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-formatting-objects a cov:Clause ;
+    cov:clauseNumber "6-formatting-objects" ;
+    cov:clauseTitle "6 Formatting Objects" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-1-introduction-to-formatting-objects a cov:Clause ;
+    cov:clauseNumber "6-1-introduction-to-formatting-objects" ;
+    cov:clauseTitle "6.1 Introduction to Formatting Objects" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-1-1-definitions-common-to-many-formatting-objects a cov:Clause ;
+    cov:clauseNumber "6-1-1-definitions-common-to-many-formatting-objects" ;
+    cov:clauseTitle "6.1.1 Definitions Common to Many Formatting Objects" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-2-formatting-object-content a cov:Clause ;
+    cov:clauseNumber "6-2-formatting-object-content" ;
+    cov:clauseTitle "6.2 Formatting Object Content" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-3-formatting-objects-summary a cov:Clause ;
+    cov:clauseNumber "6-3-formatting-objects-summary" ;
+    cov:clauseTitle "6.3 Formatting Objects Summary" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-4-declarations-and-pagination-and-layout-formatting-objects a cov:Clause ;
+    cov:clauseNumber "6-4-declarations-and-pagination-and-layout-formatting-objects" ;
+    cov:clauseTitle "6.4 Declarations and Pagination and Layout Formatting Objects" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-4-1-introduction a cov:Clause ;
+    cov:clauseNumber "6-4-1-introduction" ;
+    cov:clauseTitle "6.4.1 Introduction" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-6-4-1-1-page-sequence-masters a cov:Clause ;
+    cov:clauseNumber "6-4-1-1-page-sequence-masters" ;
+    cov:clauseTitle "6.4.1.1 Page-sequence-masters" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-4-1-2-page-masters a cov:Clause ;
+    cov:clauseNumber "6-4-1-2-page-masters" ;
+    cov:clauseTitle "6.4.1.2 Page-masters" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-4-1-3-page-generation a cov:Clause ;
+    cov:clauseNumber "6-4-1-3-page-generation" ;
+    cov:clauseTitle "6.4.1.3 Page Generation" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-4-1-4-flows-and-flow-mapping a cov:Clause ;
+    cov:clauseNumber "6-4-1-4-flows-and-flow-mapping" ;
+    cov:clauseTitle "6.4.1.4 Flows and Flow Mapping" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-4-1-5-constraints-on-page-generation a cov:Clause ;
+    cov:clauseNumber "6-4-1-5-constraints-on-page-generation" ;
+    cov:clauseTitle "6.4.1.5 Constraints on Page Generation" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-4-1-6-pagination-tree-structure a cov:Clause ;
+    cov:clauseNumber "6-4-1-6-pagination-tree-structure" ;
+    cov:clauseTitle "6.4.1.6 Pagination Tree Structure" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-4-1-7-example-flow-maps a cov:Clause ;
+    cov:clauseNumber "6-4-1-7-example-flow-maps" ;
+    cov:clauseTitle "6.4.1.7 Example Flow Maps" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-6-4-1-7-1-two-flows-mapping-into-their-own-regions a cov:Clause ;
+    cov:clauseNumber "6-4-1-7-1-two-flows-mapping-into-their-own-regions" ;
+    cov:clauseTitle "6.4.1.7.1 Two flows mapping into their own regions" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-4-1-7-2-a-flow-mapping-into-two-regions a cov:Clause ;
+    cov:clauseNumber "6-4-1-7-2-a-flow-mapping-into-two-regions" ;
+    cov:clauseTitle "6.4.1.7.2 A flow mapping into two regions" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-4-1-7-3-two-flows-mapping-into-a-region a cov:Clause ;
+    cov:clauseNumber "6-4-1-7-3-two-flows-mapping-into-a-region" ;
+    cov:clauseTitle "6.4.1.7.3 Two flows mapping into a region" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-4-1-7-4-two-flows-mapping-into-two-regions a cov:Clause ;
+    cov:clauseNumber "6-4-1-7-4-two-flows-mapping-into-two-regions" ;
+    cov:clauseTitle "6.4.1.7.4 Two flows mapping into two regions" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-4-2-fo-root a cov:Clause ;
+    cov:clauseNumber "6-4-2-fo-root" ;
+    cov:clauseTitle "6.4.2 fo:root" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-4-3-fo-declarations a cov:Clause ;
+    cov:clauseNumber "6-4-3-fo-declarations" ;
+    cov:clauseTitle "6.4.3 fo:declarations" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-4-4-fo-color-profile a cov:Clause ;
+    cov:clauseNumber "6-4-4-fo-color-profile" ;
+    cov:clauseTitle "6.4.4 fo:color-profile" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-4-5-fo-page-sequence a cov:Clause ;
+    cov:clauseNumber "6-4-5-fo-page-sequence" ;
+    cov:clauseTitle "6.4.5 fo:page-sequence" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-4-6-fo-page-sequence-wrapper a cov:Clause ;
+    cov:clauseNumber "6-4-6-fo-page-sequence-wrapper" ;
+    cov:clauseTitle "6.4.6 fo:page-sequence-wrapper" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-4-7-fo-layout-master-set a cov:Clause ;
+    cov:clauseNumber "6-4-7-fo-layout-master-set" ;
+    cov:clauseTitle "6.4.7 fo:layout-master-set" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-4-8-fo-page-sequence-master a cov:Clause ;
+    cov:clauseNumber "6-4-8-fo-page-sequence-master" ;
+    cov:clauseTitle "6.4.8 fo:page-sequence-master" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-4-9-fo-single-page-master-reference a cov:Clause ;
+    cov:clauseNumber "6-4-9-fo-single-page-master-reference" ;
+    cov:clauseTitle "6.4.9 fo:single-page-master-reference" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-4-10-fo-repeatable-page-master-reference a cov:Clause ;
+    cov:clauseNumber "6-4-10-fo-repeatable-page-master-reference" ;
+    cov:clauseTitle "6.4.10 fo:repeatable-page-master-reference" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-4-11-fo-repeatable-page-master-alternatives a cov:Clause ;
+    cov:clauseNumber "6-4-11-fo-repeatable-page-master-alternatives" ;
+    cov:clauseTitle "6.4.11 fo:repeatable-page-master-alternatives" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-4-12-fo-conditional-page-master-reference a cov:Clause ;
+    cov:clauseNumber "6-4-12-fo-conditional-page-master-reference" ;
+    cov:clauseTitle "6.4.12 fo:conditional-page-master-reference" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-4-13-fo-simple-page-master a cov:Clause ;
+    cov:clauseNumber "6-4-13-fo-simple-page-master" ;
+    cov:clauseTitle "6.4.13 fo:simple-page-master" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-4-14-fo-region-body a cov:Clause ;
+    cov:clauseNumber "6-4-14-fo-region-body" ;
+    cov:clauseTitle "6.4.14 fo:region-body" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-4-15-fo-region-before a cov:Clause ;
+    cov:clauseNumber "6-4-15-fo-region-before" ;
+    cov:clauseTitle "6.4.15 fo:region-before" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-4-16-fo-region-after a cov:Clause ;
+    cov:clauseNumber "6-4-16-fo-region-after" ;
+    cov:clauseTitle "6.4.16 fo:region-after" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-4-17-fo-region-start a cov:Clause ;
+    cov:clauseNumber "6-4-17-fo-region-start" ;
+    cov:clauseTitle "6.4.17 fo:region-start" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-4-18-fo-region-end a cov:Clause ;
+    cov:clauseNumber "6-4-18-fo-region-end" ;
+    cov:clauseTitle "6.4.18 fo:region-end" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-4-19-fo-flow a cov:Clause ;
+    cov:clauseNumber "6-4-19-fo-flow" ;
+    cov:clauseTitle "6.4.19 fo:flow" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-4-20-fo-static-content a cov:Clause ;
+    cov:clauseNumber "6-4-20-fo-static-content" ;
+    cov:clauseTitle "6.4.20 fo:static-content" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-4-21-fo-title a cov:Clause ;
+    cov:clauseNumber "6-4-21-fo-title" ;
+    cov:clauseTitle "6.4.21 fo:title" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-4-22-fo-flow-map a cov:Clause ;
+    cov:clauseNumber "6-4-22-fo-flow-map" ;
+    cov:clauseTitle "6.4.22 fo:flow-map" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-4-23-fo-flow-assignment a cov:Clause ;
+    cov:clauseNumber "6-4-23-fo-flow-assignment" ;
+    cov:clauseTitle "6.4.23 fo:flow-assignment" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-4-24-fo-flow-source-list a cov:Clause ;
+    cov:clauseNumber "6-4-24-fo-flow-source-list" ;
+    cov:clauseTitle "6.4.24 fo:flow-source-list" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-4-25-fo-flow-name-specifier a cov:Clause ;
+    cov:clauseNumber "6-4-25-fo-flow-name-specifier" ;
+    cov:clauseTitle "6.4.25 fo:flow-name-specifier" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-4-26-fo-flow-target-list a cov:Clause ;
+    cov:clauseNumber "6-4-26-fo-flow-target-list" ;
+    cov:clauseTitle "6.4.26 fo:flow-target-list" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-4-27-fo-region-name-specifier a cov:Clause ;
+    cov:clauseNumber "6-4-27-fo-region-name-specifier" ;
+    cov:clauseTitle "6.4.27 fo:region-name-specifier" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-5-block-level-formatting-objects a cov:Clause ;
+    cov:clauseNumber "6-5-block-level-formatting-objects" ;
+    cov:clauseTitle "6.5 Block-level Formatting Objects" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-5-1-introduction a cov:Clause ;
+    cov:clauseNumber "6-5-1-introduction" ;
+    cov:clauseTitle "6.5.1 Introduction" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-6-5-1-1-example a cov:Clause ;
+    cov:clauseNumber "6-5-1-1-example" ;
+    cov:clauseTitle "6.5.1.1 Example" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-5-2-fo-block a cov:Clause ;
+    cov:clauseNumber "6-5-2-fo-block" ;
+    cov:clauseTitle "6.5.2 fo:block" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-5-3-fo-block-container a cov:Clause ;
+    cov:clauseNumber "6-5-3-fo-block-container" ;
+    cov:clauseTitle "6.5.3 fo:block-container" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-6-inline-level-formatting-objects a cov:Clause ;
+    cov:clauseNumber "6-6-inline-level-formatting-objects" ;
+    cov:clauseTitle "6.6 Inline-level Formatting Objects" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-6-1-introduction a cov:Clause ;
+    cov:clauseNumber "6-6-1-introduction" ;
+    cov:clauseTitle "6.6.1 Introduction" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-6-6-1-1-examples a cov:Clause ;
+    cov:clauseNumber "6-6-1-1-examples" ;
+    cov:clauseTitle "6.6.1.1 Examples" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-6-6-1-1-1-first-line-of-paragraph-in-small-caps a cov:Clause ;
+    cov:clauseNumber "6-6-1-1-1-first-line-of-paragraph-in-small-caps" ;
+    cov:clauseTitle "6.6.1.1.1 First Line of Paragraph in Small-caps" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-6-1-1-2-figure-with-a-photograph a cov:Clause ;
+    cov:clauseNumber "6-6-1-1-2-figure-with-a-photograph" ;
+    cov:clauseTitle "6.6.1.1.2 Figure with a Photograph" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-6-1-1-3-page-numbering-and-page-number-reference a cov:Clause ;
+    cov:clauseNumber "6-6-1-1-3-page-numbering-and-page-number-reference" ;
+    cov:clauseTitle "6.6.1.1.3 Page numbering and page number reference" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-N13 a cov:Clause ;
+    cov:clauseNumber "N13" ;
+    cov:clauseTitle "6.6.1.1.4 Table of Contents with Leaders" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-N43 a cov:Clause ;
+    cov:clauseNumber "N43" ;
+    cov:clauseTitle "6.6.2 fo:bidi-override" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-6-3-fo-character a cov:Clause ;
+    cov:clauseNumber "6-6-3-fo-character" ;
+    cov:clauseTitle "6.6.3 fo:character" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-6-4-fo-initial-property-set a cov:Clause ;
+    cov:clauseNumber "6-6-4-fo-initial-property-set" ;
+    cov:clauseTitle "6.6.4 fo:initial-property-set" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-6-5-fo-external-graphic a cov:Clause ;
+    cov:clauseNumber "6-6-5-fo-external-graphic" ;
+    cov:clauseTitle "6.6.5 fo:external-graphic" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-6-6-fo-instream-foreign-object a cov:Clause ;
+    cov:clauseNumber "6-6-6-fo-instream-foreign-object" ;
+    cov:clauseTitle "6.6.6 fo:instream-foreign-object" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-6-7-fo-inline a cov:Clause ;
+    cov:clauseNumber "6-6-7-fo-inline" ;
+    cov:clauseTitle "6.6.7 fo:inline" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-6-8-fo-inline-container a cov:Clause ;
+    cov:clauseNumber "6-6-8-fo-inline-container" ;
+    cov:clauseTitle "6.6.8 fo:inline-container" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-6-9-fo-leader a cov:Clause ;
+    cov:clauseNumber "6-6-9-fo-leader" ;
+    cov:clauseTitle "6.6.9 fo:leader" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-6-10-fo-page-number a cov:Clause ;
+    cov:clauseNumber "6-6-10-fo-page-number" ;
+    cov:clauseTitle "6.6.10 fo:page-number" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-6-11-fo-page-number-citation a cov:Clause ;
+    cov:clauseNumber "6-6-11-fo-page-number-citation" ;
+    cov:clauseTitle "6.6.11 fo:page-number-citation" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-6-12-fo-page-number-citation-last a cov:Clause ;
+    cov:clauseNumber "6-6-12-fo-page-number-citation-last" ;
+    cov:clauseTitle "6.6.12 fo:page-number-citation-last" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-6-13-fo-folio-prefix a cov:Clause ;
+    cov:clauseNumber "6-6-13-fo-folio-prefix" ;
+    cov:clauseTitle "6.6.13 fo:folio-prefix" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-6-14-fo-folio-suffix a cov:Clause ;
+    cov:clauseNumber "6-6-14-fo-folio-suffix" ;
+    cov:clauseTitle "6.6.14 fo:folio-suffix" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-6-15-fo-scaling-value-citation a cov:Clause ;
+    cov:clauseNumber "6-6-15-fo-scaling-value-citation" ;
+    cov:clauseTitle "6.6.15 fo:scaling-value-citation" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-7-formatting-objects-for-tables a cov:Clause ;
+    cov:clauseNumber "6-7-formatting-objects-for-tables" ;
+    cov:clauseTitle "6.7 Formatting Objects for Tables" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-7-1-introduction a cov:Clause ;
+    cov:clauseNumber "6-7-1-introduction" ;
+    cov:clauseTitle "6.7.1 Introduction" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-6-7-1-1-examples a cov:Clause ;
+    cov:clauseNumber "6-7-1-1-examples" ;
+    cov:clauseTitle "6.7.1.1 Examples" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-6-7-1-1-1-simple-table-centered-and-indented a cov:Clause ;
+    cov:clauseNumber "6-7-1-1-1-simple-table-centered-and-indented" ;
+    cov:clauseTitle "6.7.1.1.1 Simple Table, Centered and Indented" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-7-1-1-2-simple-table-with-relative-column-width-specifications a cov:Clause ;
+    cov:clauseNumber "6-7-1-1-2-simple-table-with-relative-column-width-specifications" ;
+    cov:clauseTitle "6.7.1.1.2 Simple Table with Relative Column-width Specifications" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-7-2-fo-table-and-caption a cov:Clause ;
+    cov:clauseNumber "6-7-2-fo-table-and-caption" ;
+    cov:clauseTitle "6.7.2 fo:table-and-caption" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-7-3-fo-table a cov:Clause ;
+    cov:clauseNumber "6-7-3-fo-table" ;
+    cov:clauseTitle "6.7.3 fo:table" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-7-4-fo-table-column a cov:Clause ;
+    cov:clauseNumber "6-7-4-fo-table-column" ;
+    cov:clauseTitle "6.7.4 fo:table-column" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-7-5-fo-table-caption a cov:Clause ;
+    cov:clauseNumber "6-7-5-fo-table-caption" ;
+    cov:clauseTitle "6.7.5 fo:table-caption" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-7-6-fo-table-header a cov:Clause ;
+    cov:clauseNumber "6-7-6-fo-table-header" ;
+    cov:clauseTitle "6.7.6 fo:table-header" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-7-7-fo-table-footer a cov:Clause ;
+    cov:clauseNumber "6-7-7-fo-table-footer" ;
+    cov:clauseTitle "6.7.7 fo:table-footer" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-7-8-fo-table-body a cov:Clause ;
+    cov:clauseNumber "6-7-8-fo-table-body" ;
+    cov:clauseTitle "6.7.8 fo:table-body" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-7-9-fo-table-row a cov:Clause ;
+    cov:clauseNumber "6-7-9-fo-table-row" ;
+    cov:clauseTitle "6.7.9 fo:table-row" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-7-10-fo-table-cell a cov:Clause ;
+    cov:clauseNumber "6-7-10-fo-table-cell" ;
+    cov:clauseTitle "6.7.10 fo:table-cell" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-8-formatting-objects-for-lists a cov:Clause ;
+    cov:clauseNumber "6-8-formatting-objects-for-lists" ;
+    cov:clauseTitle "6.8 Formatting Objects for Lists" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-8-1-introduction a cov:Clause ;
+    cov:clauseNumber "6-8-1-introduction" ;
+    cov:clauseTitle "6.8.1 Introduction" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-6-8-1-1-examples a cov:Clause ;
+    cov:clauseNumber "6-8-1-1-examples" ;
+    cov:clauseTitle "6.8.1.1 Examples" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-6-8-1-1-1-enumerated-list a cov:Clause ;
+    cov:clauseNumber "6-8-1-1-1-enumerated-list" ;
+    cov:clauseTitle "6.8.1.1.1 Enumerated List" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-8-1-1-2-html-style-dl-lists a cov:Clause ;
+    cov:clauseNumber "6-8-1-1-2-html-style-dl-lists" ;
+    cov:clauseTitle "6.8.1.1.2 HTML-style  \"dl\"  lists" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-8-2-fo-list-block a cov:Clause ;
+    cov:clauseNumber "6-8-2-fo-list-block" ;
+    cov:clauseTitle "6.8.2 fo:list-block" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-8-3-fo-list-item a cov:Clause ;
+    cov:clauseNumber "6-8-3-fo-list-item" ;
+    cov:clauseTitle "6.8.3 fo:list-item" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-8-4-fo-list-item-body a cov:Clause ;
+    cov:clauseNumber "6-8-4-fo-list-item-body" ;
+    cov:clauseTitle "6.8.4 fo:list-item-body" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-8-5-fo-list-item-label a cov:Clause ;
+    cov:clauseNumber "6-8-5-fo-list-item-label" ;
+    cov:clauseTitle "6.8.5 fo:list-item-label" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-9-dynamic-effects-link-and-multi-formatting-objects a cov:Clause ;
+    cov:clauseNumber "6-9-dynamic-effects-link-and-multi-formatting-objects" ;
+    cov:clauseTitle "6.9 Dynamic Effects: Link and Multi Formatting Objects" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-9-1-introduction a cov:Clause ;
+    cov:clauseNumber "6-9-1-introduction" ;
+    cov:clauseTitle "6.9.1 Introduction" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-6-9-1-1-examples a cov:Clause ;
+    cov:clauseNumber "6-9-1-1-examples" ;
+    cov:clauseTitle "6.9.1.1 Examples" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-6-9-1-1-1-expandable-collapsible-table-of-contents a cov:Clause ;
+    cov:clauseNumber "6-9-1-1-1-expandable-collapsible-table-of-contents" ;
+    cov:clauseTitle "6.9.1.1.1 Expandable/Collapsible Table of Contents" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-N43-xlink-active a cov:Clause ;
+    cov:clauseNumber "N43-xlink-active" ;
+    cov:clauseTitle "6.9.1.1.2 Styling an XLink Based on the Active State" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-9-2-fo-basic-link a cov:Clause ;
+    cov:clauseNumber "6-9-2-fo-basic-link" ;
+    cov:clauseTitle "6.9.2 fo:basic-link" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-9-3-fo-multi-switch a cov:Clause ;
+    cov:clauseNumber "6-9-3-fo-multi-switch" ;
+    cov:clauseTitle "6.9.3 fo:multi-switch" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-9-4-fo-multi-case a cov:Clause ;
+    cov:clauseNumber "6-9-4-fo-multi-case" ;
+    cov:clauseTitle "6.9.4 fo:multi-case" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-9-5-fo-multi-toggle a cov:Clause ;
+    cov:clauseNumber "6-9-5-fo-multi-toggle" ;
+    cov:clauseTitle "6.9.5 fo:multi-toggle" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-9-6-fo-multi-properties a cov:Clause ;
+    cov:clauseNumber "6-9-6-fo-multi-properties" ;
+    cov:clauseTitle "6.9.6 fo:multi-properties" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-9-7-fo-multi-property-set a cov:Clause ;
+    cov:clauseNumber "6-9-7-fo-multi-property-set" ;
+    cov:clauseTitle "6.9.7 fo:multi-property-set" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-10-formatting-objects-for-indexing a cov:Clause ;
+    cov:clauseNumber "6-10-formatting-objects-for-indexing" ;
+    cov:clauseTitle "6.10 Formatting Objects for Indexing" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-10-1-introduction a cov:Clause ;
+    cov:clauseNumber "6-10-1-introduction" ;
+    cov:clauseTitle "6.10.1 Introduction" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-6-10-1-1-example a cov:Clause ;
+    cov:clauseNumber "6-10-1-1-example" ;
+    cov:clauseTitle "6.10.1.1 Example" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-tower1 a cov:Clause ;
+    cov:clauseNumber "tower1" ;
+    cov:clauseTitle "6.10.1.1.1 Associating Index Keys with Formatting Objects" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-ei2.idx a cov:Clause ;
+    cov:clauseNumber "ei2.idx" ;
+    cov:clauseTitle "6.10.1.1.2 Building the Index" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-XX a cov:Clause ;
+    cov:clauseNumber "XX" ;
+    cov:clauseTitle "6.10.1.2 Processing the Example Index" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-6-10-1-2-1-merge-pages-across-index-key-references-leave-separate a cov:Clause ;
+    cov:clauseNumber "6-10-1-2-1-merge-pages-across-index-key-references-leave-separate" ;
+    cov:clauseTitle "6.10.1.2.1 merge-pages-across-index-key-references=\"leave-separate\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-10-1-2-2-merge-pages-across-index-key-references-merge a cov:Clause ;
+    cov:clauseNumber "6-10-1-2-2-merge-pages-across-index-key-references-merge" ;
+    cov:clauseTitle "6.10.1.2.2 merge-pages-across-index-key-references=\"merge\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-10-1-3-example-index a cov:Clause ;
+    cov:clauseNumber "6-10-1-3-example-index" ;
+    cov:clauseTitle "6.10.1.3 Example Index" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-10-2-fo-index-page-number-prefix a cov:Clause ;
+    cov:clauseNumber "6-10-2-fo-index-page-number-prefix" ;
+    cov:clauseTitle "6.10.2 fo:index-page-number-prefix" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-10-3-fo-index-page-number-suffix a cov:Clause ;
+    cov:clauseNumber "6-10-3-fo-index-page-number-suffix" ;
+    cov:clauseTitle "6.10.3 fo:index-page-number-suffix" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-10-4-fo-index-range-begin a cov:Clause ;
+    cov:clauseNumber "6-10-4-fo-index-range-begin" ;
+    cov:clauseTitle "6.10.4 fo:index-range-begin" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-10-5-fo-index-range-end a cov:Clause ;
+    cov:clauseNumber "6-10-5-fo-index-range-end" ;
+    cov:clauseTitle "6.10.5 fo:index-range-end" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-10-6-fo-index-key-reference a cov:Clause ;
+    cov:clauseNumber "6-10-6-fo-index-key-reference" ;
+    cov:clauseTitle "6.10.6 fo:index-key-reference" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-10-7-fo-index-page-citation-list a cov:Clause ;
+    cov:clauseNumber "6-10-7-fo-index-page-citation-list" ;
+    cov:clauseTitle "6.10.7 fo:index-page-citation-list" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-10-8-fo-index-page-citation-list-separator a cov:Clause ;
+    cov:clauseNumber "6-10-8-fo-index-page-citation-list-separator" ;
+    cov:clauseTitle "6.10.8 fo:index-page-citation-list-separator" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-10-9-fo-index-page-citation-range-separator a cov:Clause ;
+    cov:clauseNumber "6-10-9-fo-index-page-citation-range-separator" ;
+    cov:clauseTitle "6.10.9 fo:index-page-citation-range-separator" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-11-formatting-objects-for-bookmarks a cov:Clause ;
+    cov:clauseNumber "6-11-formatting-objects-for-bookmarks" ;
+    cov:clauseTitle "6.11 Formatting Objects for Bookmarks" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-11-1-fo-bookmark-tree a cov:Clause ;
+    cov:clauseNumber "6-11-1-fo-bookmark-tree" ;
+    cov:clauseTitle "6.11.1 fo:bookmark-tree" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-11-2-fo-bookmark a cov:Clause ;
+    cov:clauseNumber "6-11-2-fo-bookmark" ;
+    cov:clauseTitle "6.11.2 fo:bookmark" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-11-3-fo-bookmark-title a cov:Clause ;
+    cov:clauseNumber "6-11-3-fo-bookmark-title" ;
+    cov:clauseTitle "6.11.3 fo:bookmark-title" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-12-out-of-line-formatting-objects a cov:Clause ;
+    cov:clauseNumber "6-12-out-of-line-formatting-objects" ;
+    cov:clauseTitle "6.12 Out-of-Line Formatting Objects" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-12-1-introduction a cov:Clause ;
+    cov:clauseNumber "6-12-1-introduction" ;
+    cov:clauseTitle "6.12.1 Introduction" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-6-12-1-1-floats a cov:Clause ;
+    cov:clauseNumber "6-12-1-1-floats" ;
+    cov:clauseTitle "6.12.1.1 Floats" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-12-1-2-footnotes a cov:Clause ;
+    cov:clauseNumber "6-12-1-2-footnotes" ;
+    cov:clauseTitle "6.12.1.2 Footnotes" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-12-1-3-conditional-sub-regions a cov:Clause ;
+    cov:clauseNumber "6-12-1-3-conditional-sub-regions" ;
+    cov:clauseTitle "6.12.1.3 Conditional Sub-Regions" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-12-1-4-examples a cov:Clause ;
+    cov:clauseNumber "6-12-1-4-examples" ;
+    cov:clauseTitle "6.12.1.4 Examples" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-6-12-1-4-1-floating-figure a cov:Clause ;
+    cov:clauseNumber "6-12-1-4-1-floating-figure" ;
+    cov:clauseTitle "6.12.1.4.1 Floating Figure" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-12-1-4-2-footnote a cov:Clause ;
+    cov:clauseNumber "6-12-1-4-2-footnote" ;
+    cov:clauseTitle "6.12.1.4.2 Footnote" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-12-2-fo-float a cov:Clause ;
+    cov:clauseNumber "6-12-2-fo-float" ;
+    cov:clauseTitle "6.12.2 fo:float" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-12-3-fo-footnote a cov:Clause ;
+    cov:clauseNumber "6-12-3-fo-footnote" ;
+    cov:clauseTitle "6.12.3 fo:footnote" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-12-4-fo-footnote-body a cov:Clause ;
+    cov:clauseNumber "6-12-4-fo-footnote-body" ;
+    cov:clauseTitle "6.12.4 fo:footnote-body" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-13-other-formatting-objects a cov:Clause ;
+    cov:clauseNumber "6-13-other-formatting-objects" ;
+    cov:clauseTitle "6.13 Other Formatting Objects" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-13-1-introduction a cov:Clause ;
+    cov:clauseNumber "6-13-1-introduction" ;
+    cov:clauseTitle "6.13.1 Introduction" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-6-13-1-1-examples a cov:Clause ;
+    cov:clauseNumber "6-13-1-1-examples" ;
+    cov:clauseTitle "6.13.1.1 Examples" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-6-13-1-1-1-wrapper a cov:Clause ;
+    cov:clauseNumber "6-13-1-1-1-wrapper" ;
+    cov:clauseTitle "6.13.1.1.1 Wrapper" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-13-1-1-2-table-markers a cov:Clause ;
+    cov:clauseNumber "6-13-1-1-2-table-markers" ;
+    cov:clauseTitle "6.13.1.1.2 Table Markers" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-13-2-fo-change-bar-begin a cov:Clause ;
+    cov:clauseNumber "6-13-2-fo-change-bar-begin" ;
+    cov:clauseTitle "6.13.2 fo:change-bar-begin" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-13-3-fo-change-bar-end a cov:Clause ;
+    cov:clauseNumber "6-13-3-fo-change-bar-end" ;
+    cov:clauseTitle "6.13.3 fo:change-bar-end" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-13-4-fo-wrapper a cov:Clause ;
+    cov:clauseNumber "6-13-4-fo-wrapper" ;
+    cov:clauseTitle "6.13.4 fo:wrapper" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-13-5-fo-marker a cov:Clause ;
+    cov:clauseNumber "6-13-5-fo-marker" ;
+    cov:clauseTitle "6.13.5 fo:marker" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-13-6-fo-retrieve-marker a cov:Clause ;
+    cov:clauseNumber "6-13-6-fo-retrieve-marker" ;
+    cov:clauseTitle "6.13.6 fo:retrieve-marker" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-6-13-7-fo-retrieve-table-marker a cov:Clause ;
+    cov:clauseNumber "6-13-7-fo-retrieve-table-marker" ;
+    cov:clauseTitle "6.13.7 fo:retrieve-table-marker" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-formatting-properties a cov:Clause ;
+    cov:clauseNumber "7-formatting-properties" ;
+    cov:clauseTitle "7 Formatting Properties" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-1-description-of-property-groups a cov:Clause ;
+    cov:clauseNumber "7-1-description-of-property-groups" ;
+    cov:clauseTitle "7.1 Description of Property Groups" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-2-xsl-areas-and-the-css-box-model a cov:Clause ;
+    cov:clauseNumber "7-2-xsl-areas-and-the-css-box-model" ;
+    cov:clauseTitle "7.2 XSL Areas and the CSS Box Model" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-3-reference-rectangle-for-percentage-computations a cov:Clause ;
+    cov:clauseNumber "7-3-reference-rectangle-for-percentage-computations" ;
+    cov:clauseTitle "7.3 Reference Rectangle for Percentage Computations" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-4-additional-css-datatypes a cov:Clause ;
+    cov:clauseNumber "7-4-additional-css-datatypes" ;
+    cov:clauseTitle "7.4 Additional CSS Datatypes" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-5-common-accessibility-properties a cov:Clause ;
+    cov:clauseNumber "7-5-common-accessibility-properties" ;
+    cov:clauseTitle "7.5 Common Accessibility Properties" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-7-5-1-source-document a cov:Clause ;
+    cov:clauseNumber "7-5-1-source-document" ;
+    cov:clauseTitle "7.5.1 \"source-document\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-5-2-role a cov:Clause ;
+    cov:clauseNumber "7-5-2-role" ;
+    cov:clauseTitle "7.5.2 \"role\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-6-common-absolute-position-properties a cov:Clause ;
+    cov:clauseNumber "7-6-common-absolute-position-properties" ;
+    cov:clauseTitle "7.6 Common Absolute Position Properties" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-7-6-1-absolute-position a cov:Clause ;
+    cov:clauseNumber "7-6-1-absolute-position" ;
+    cov:clauseTitle "7.6.1 \"absolute-position\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-6-2-top a cov:Clause ;
+    cov:clauseNumber "7-6-2-top" ;
+    cov:clauseTitle "7.6.2 \"top\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-6-3-right a cov:Clause ;
+    cov:clauseNumber "7-6-3-right" ;
+    cov:clauseTitle "7.6.3 \"right\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-6-4-bottom a cov:Clause ;
+    cov:clauseNumber "7-6-4-bottom" ;
+    cov:clauseTitle "7.6.4 \"bottom\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-6-5-left a cov:Clause ;
+    cov:clauseNumber "7-6-5-left" ;
+    cov:clauseTitle "7.6.5 \"left\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-7-common-aural-properties a cov:Clause ;
+    cov:clauseNumber "7-7-common-aural-properties" ;
+    cov:clauseTitle "7.7 Common Aural Properties" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-7-7-1-azimuth a cov:Clause ;
+    cov:clauseNumber "7-7-1-azimuth" ;
+    cov:clauseTitle "7.7.1 \"azimuth\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-7-2-cue-after a cov:Clause ;
+    cov:clauseNumber "7-7-2-cue-after" ;
+    cov:clauseTitle "7.7.2 \"cue-after\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-7-3-cue-before a cov:Clause ;
+    cov:clauseNumber "7-7-3-cue-before" ;
+    cov:clauseTitle "7.7.3 \"cue-before\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-7-4-elevation a cov:Clause ;
+    cov:clauseNumber "7-7-4-elevation" ;
+    cov:clauseTitle "7.7.4 \"elevation\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-7-5-pause-after a cov:Clause ;
+    cov:clauseNumber "7-7-5-pause-after" ;
+    cov:clauseTitle "7.7.5 \"pause-after\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-7-6-pause-before a cov:Clause ;
+    cov:clauseNumber "7-7-6-pause-before" ;
+    cov:clauseTitle "7.7.6 \"pause-before\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-7-7-pitch a cov:Clause ;
+    cov:clauseNumber "7-7-7-pitch" ;
+    cov:clauseTitle "7.7.7 \"pitch\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-7-8-pitch-range a cov:Clause ;
+    cov:clauseNumber "7-7-8-pitch-range" ;
+    cov:clauseTitle "7.7.8 \"pitch-range\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-7-9-play-during a cov:Clause ;
+    cov:clauseNumber "7-7-9-play-during" ;
+    cov:clauseTitle "7.7.9 \"play-during\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-7-10-richness a cov:Clause ;
+    cov:clauseNumber "7-7-10-richness" ;
+    cov:clauseTitle "7.7.10 \"richness\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-7-11-speak a cov:Clause ;
+    cov:clauseNumber "7-7-11-speak" ;
+    cov:clauseTitle "7.7.11 \"speak\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-7-12-speak-header a cov:Clause ;
+    cov:clauseNumber "7-7-12-speak-header" ;
+    cov:clauseTitle "7.7.12 \"speak-header\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-7-13-speak-numeral a cov:Clause ;
+    cov:clauseNumber "7-7-13-speak-numeral" ;
+    cov:clauseTitle "7.7.13 \"speak-numeral\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-7-14-speak-punctuation a cov:Clause ;
+    cov:clauseNumber "7-7-14-speak-punctuation" ;
+    cov:clauseTitle "7.7.14 \"speak-punctuation\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-7-15-speech-rate a cov:Clause ;
+    cov:clauseNumber "7-7-15-speech-rate" ;
+    cov:clauseTitle "7.7.15 \"speech-rate\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-7-16-stress a cov:Clause ;
+    cov:clauseNumber "7-7-16-stress" ;
+    cov:clauseTitle "7.7.16 \"stress\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-7-17-voice-family a cov:Clause ;
+    cov:clauseNumber "7-7-17-voice-family" ;
+    cov:clauseTitle "7.7.17 \"voice-family\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-7-18-volume a cov:Clause ;
+    cov:clauseNumber "7-7-18-volume" ;
+    cov:clauseTitle "7.7.18 \"volume\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-8-common-border-padding-and-background-properties a cov:Clause ;
+    cov:clauseNumber "7-8-common-border-padding-and-background-properties" ;
+    cov:clauseTitle "7.8 Common Border, Padding, and Background Properties" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-7-8-1-background-attachment a cov:Clause ;
+    cov:clauseNumber "7-8-1-background-attachment" ;
+    cov:clauseTitle "7.8.1 \"background-attachment\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-8-2-background-color a cov:Clause ;
+    cov:clauseNumber "7-8-2-background-color" ;
+    cov:clauseTitle "7.8.2 \"background-color\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-8-3-background-image a cov:Clause ;
+    cov:clauseNumber "7-8-3-background-image" ;
+    cov:clauseTitle "7.8.3 \"background-image\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-8-4-background-repeat a cov:Clause ;
+    cov:clauseNumber "7-8-4-background-repeat" ;
+    cov:clauseTitle "7.8.4 \"background-repeat\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-8-5-background-position-horizontal a cov:Clause ;
+    cov:clauseNumber "7-8-5-background-position-horizontal" ;
+    cov:clauseTitle "7.8.5 \"background-position-horizontal\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-8-6-background-position-vertical a cov:Clause ;
+    cov:clauseNumber "7-8-6-background-position-vertical" ;
+    cov:clauseTitle "7.8.6 \"background-position-vertical\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-8-7-border-before-color a cov:Clause ;
+    cov:clauseNumber "7-8-7-border-before-color" ;
+    cov:clauseTitle "7.8.7 \"border-before-color\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-8-8-border-before-style a cov:Clause ;
+    cov:clauseNumber "7-8-8-border-before-style" ;
+    cov:clauseTitle "7.8.8 \"border-before-style\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-8-9-border-before-width a cov:Clause ;
+    cov:clauseNumber "7-8-9-border-before-width" ;
+    cov:clauseTitle "7.8.9 \"border-before-width\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-8-10-border-after-color a cov:Clause ;
+    cov:clauseNumber "7-8-10-border-after-color" ;
+    cov:clauseTitle "7.8.10 \"border-after-color\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-8-11-border-after-style a cov:Clause ;
+    cov:clauseNumber "7-8-11-border-after-style" ;
+    cov:clauseTitle "7.8.11 \"border-after-style\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-8-12-border-after-width a cov:Clause ;
+    cov:clauseNumber "7-8-12-border-after-width" ;
+    cov:clauseTitle "7.8.12 \"border-after-width\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-8-13-border-start-color a cov:Clause ;
+    cov:clauseNumber "7-8-13-border-start-color" ;
+    cov:clauseTitle "7.8.13 \"border-start-color\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-8-14-border-start-style a cov:Clause ;
+    cov:clauseNumber "7-8-14-border-start-style" ;
+    cov:clauseTitle "7.8.14 \"border-start-style\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-8-15-border-start-width a cov:Clause ;
+    cov:clauseNumber "7-8-15-border-start-width" ;
+    cov:clauseTitle "7.8.15 \"border-start-width\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-8-16-border-end-color a cov:Clause ;
+    cov:clauseNumber "7-8-16-border-end-color" ;
+    cov:clauseTitle "7.8.16 \"border-end-color\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-8-17-border-end-style a cov:Clause ;
+    cov:clauseNumber "7-8-17-border-end-style" ;
+    cov:clauseTitle "7.8.17 \"border-end-style\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-8-18-border-end-width a cov:Clause ;
+    cov:clauseNumber "7-8-18-border-end-width" ;
+    cov:clauseTitle "7.8.18 \"border-end-width\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-8-19-border-top-color a cov:Clause ;
+    cov:clauseNumber "7-8-19-border-top-color" ;
+    cov:clauseTitle "7.8.19 \"border-top-color\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-8-20-border-top-style a cov:Clause ;
+    cov:clauseNumber "7-8-20-border-top-style" ;
+    cov:clauseTitle "7.8.20 \"border-top-style\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-8-21-border-top-width a cov:Clause ;
+    cov:clauseNumber "7-8-21-border-top-width" ;
+    cov:clauseTitle "7.8.21 \"border-top-width\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-8-22-border-bottom-color a cov:Clause ;
+    cov:clauseNumber "7-8-22-border-bottom-color" ;
+    cov:clauseTitle "7.8.22 \"border-bottom-color\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-8-23-border-bottom-style a cov:Clause ;
+    cov:clauseNumber "7-8-23-border-bottom-style" ;
+    cov:clauseTitle "7.8.23 \"border-bottom-style\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-8-24-border-bottom-width a cov:Clause ;
+    cov:clauseNumber "7-8-24-border-bottom-width" ;
+    cov:clauseTitle "7.8.24 \"border-bottom-width\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-8-25-border-left-color a cov:Clause ;
+    cov:clauseNumber "7-8-25-border-left-color" ;
+    cov:clauseTitle "7.8.25 \"border-left-color\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-8-26-border-left-style a cov:Clause ;
+    cov:clauseNumber "7-8-26-border-left-style" ;
+    cov:clauseTitle "7.8.26 \"border-left-style\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-8-27-border-left-width a cov:Clause ;
+    cov:clauseNumber "7-8-27-border-left-width" ;
+    cov:clauseTitle "7.8.27 \"border-left-width\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-8-28-border-right-color a cov:Clause ;
+    cov:clauseNumber "7-8-28-border-right-color" ;
+    cov:clauseTitle "7.8.28 \"border-right-color\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-8-29-border-right-style a cov:Clause ;
+    cov:clauseNumber "7-8-29-border-right-style" ;
+    cov:clauseTitle "7.8.29 \"border-right-style\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-8-30-border-right-width a cov:Clause ;
+    cov:clauseNumber "7-8-30-border-right-width" ;
+    cov:clauseTitle "7.8.30 \"border-right-width\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-8-31-padding-before a cov:Clause ;
+    cov:clauseNumber "7-8-31-padding-before" ;
+    cov:clauseTitle "7.8.31 \"padding-before\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-8-32-padding-after a cov:Clause ;
+    cov:clauseNumber "7-8-32-padding-after" ;
+    cov:clauseTitle "7.8.32 \"padding-after\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-8-33-padding-start a cov:Clause ;
+    cov:clauseNumber "7-8-33-padding-start" ;
+    cov:clauseTitle "7.8.33 \"padding-start\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-8-34-padding-end a cov:Clause ;
+    cov:clauseNumber "7-8-34-padding-end" ;
+    cov:clauseTitle "7.8.34 \"padding-end\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-8-35-padding-top a cov:Clause ;
+    cov:clauseNumber "7-8-35-padding-top" ;
+    cov:clauseTitle "7.8.35 \"padding-top\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-8-36-padding-bottom a cov:Clause ;
+    cov:clauseNumber "7-8-36-padding-bottom" ;
+    cov:clauseTitle "7.8.36 \"padding-bottom\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-8-37-padding-left a cov:Clause ;
+    cov:clauseNumber "7-8-37-padding-left" ;
+    cov:clauseTitle "7.8.37 \"padding-left\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-8-38-padding-right a cov:Clause ;
+    cov:clauseNumber "7-8-38-padding-right" ;
+    cov:clauseTitle "7.8.38 \"padding-right\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-9-common-font-properties a cov:Clause ;
+    cov:clauseNumber "7-9-common-font-properties" ;
+    cov:clauseTitle "7.9 Common Font Properties" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-7-9-1-fonts-and-font-data a cov:Clause ;
+    cov:clauseNumber "7-9-1-fonts-and-font-data" ;
+    cov:clauseTitle "7.9.1 Fonts and Font Data" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-9-2-font-family a cov:Clause ;
+    cov:clauseNumber "7-9-2-font-family" ;
+    cov:clauseTitle "7.9.2 \"font-family\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-9-3-font-selection-strategy a cov:Clause ;
+    cov:clauseNumber "7-9-3-font-selection-strategy" ;
+    cov:clauseTitle "7.9.3 \"font-selection-strategy\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-9-4-font-size a cov:Clause ;
+    cov:clauseNumber "7-9-4-font-size" ;
+    cov:clauseTitle "7.9.4 \"font-size\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-9-5-font-stretch a cov:Clause ;
+    cov:clauseNumber "7-9-5-font-stretch" ;
+    cov:clauseTitle "7.9.5 \"font-stretch\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-9-6-font-size-adjust a cov:Clause ;
+    cov:clauseNumber "7-9-6-font-size-adjust" ;
+    cov:clauseTitle "7.9.6 \"font-size-adjust\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-9-7-font-style a cov:Clause ;
+    cov:clauseNumber "7-9-7-font-style" ;
+    cov:clauseTitle "7.9.7 \"font-style\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-9-8-font-variant a cov:Clause ;
+    cov:clauseNumber "7-9-8-font-variant" ;
+    cov:clauseTitle "7.9.8 \"font-variant\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-9-9-font-weight a cov:Clause ;
+    cov:clauseNumber "7-9-9-font-weight" ;
+    cov:clauseTitle "7.9.9 \"font-weight\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-10-common-hyphenation-properties a cov:Clause ;
+    cov:clauseNumber "7-10-common-hyphenation-properties" ;
+    cov:clauseTitle "7.10 Common Hyphenation Properties" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-7-10-1-country a cov:Clause ;
+    cov:clauseNumber "7-10-1-country" ;
+    cov:clauseTitle "7.10.1 \"country\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-10-2-language a cov:Clause ;
+    cov:clauseNumber "7-10-2-language" ;
+    cov:clauseTitle "7.10.2 \"language\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-10-3-script a cov:Clause ;
+    cov:clauseNumber "7-10-3-script" ;
+    cov:clauseTitle "7.10.3 \"script\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-10-4-hyphenate a cov:Clause ;
+    cov:clauseNumber "7-10-4-hyphenate" ;
+    cov:clauseTitle "7.10.4 \"hyphenate\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-10-5-hyphenation-character a cov:Clause ;
+    cov:clauseNumber "7-10-5-hyphenation-character" ;
+    cov:clauseTitle "7.10.5 \"hyphenation-character\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-10-6-hyphenation-push-character-count a cov:Clause ;
+    cov:clauseNumber "7-10-6-hyphenation-push-character-count" ;
+    cov:clauseTitle "7.10.6 \"hyphenation-push-character-count\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-10-7-hyphenation-remain-character-count a cov:Clause ;
+    cov:clauseNumber "7-10-7-hyphenation-remain-character-count" ;
+    cov:clauseTitle "7.10.7 \"hyphenation-remain-character-count\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-11-common-margin-properties-block a cov:Clause ;
+    cov:clauseNumber "7-11-common-margin-properties-block" ;
+    cov:clauseTitle "7.11 Common Margin Properties-Block" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-7-11-1-margin-top a cov:Clause ;
+    cov:clauseNumber "7-11-1-margin-top" ;
+    cov:clauseTitle "7.11.1 \"margin-top\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-11-2-margin-bottom a cov:Clause ;
+    cov:clauseNumber "7-11-2-margin-bottom" ;
+    cov:clauseTitle "7.11.2 \"margin-bottom\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-11-3-margin-left a cov:Clause ;
+    cov:clauseNumber "7-11-3-margin-left" ;
+    cov:clauseTitle "7.11.3 \"margin-left\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-11-4-margin-right a cov:Clause ;
+    cov:clauseNumber "7-11-4-margin-right" ;
+    cov:clauseTitle "7.11.4 \"margin-right\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-11-5-space-before a cov:Clause ;
+    cov:clauseNumber "7-11-5-space-before" ;
+    cov:clauseTitle "7.11.5 \"space-before\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-11-6-space-after a cov:Clause ;
+    cov:clauseNumber "7-11-6-space-after" ;
+    cov:clauseTitle "7.11.6 \"space-after\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-11-7-start-indent a cov:Clause ;
+    cov:clauseNumber "7-11-7-start-indent" ;
+    cov:clauseTitle "7.11.7 \"start-indent\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-11-8-end-indent a cov:Clause ;
+    cov:clauseNumber "7-11-8-end-indent" ;
+    cov:clauseTitle "7.11.8 \"end-indent\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-12-common-margin-properties-inline a cov:Clause ;
+    cov:clauseNumber "7-12-common-margin-properties-inline" ;
+    cov:clauseTitle "7.12 Common Margin Properties-Inline" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-7-12-1-margin-top a cov:Clause ;
+    cov:clauseNumber "7-12-1-margin-top" ;
+    cov:clauseTitle "7.12.1 \"margin-top\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-12-2-margin-bottom a cov:Clause ;
+    cov:clauseNumber "7-12-2-margin-bottom" ;
+    cov:clauseTitle "7.12.2 \"margin-bottom\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-12-3-margin-left a cov:Clause ;
+    cov:clauseNumber "7-12-3-margin-left" ;
+    cov:clauseTitle "7.12.3 \"margin-left\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-12-4-margin-right a cov:Clause ;
+    cov:clauseNumber "7-12-4-margin-right" ;
+    cov:clauseTitle "7.12.4 \"margin-right\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-12-5-space-end a cov:Clause ;
+    cov:clauseNumber "7-12-5-space-end" ;
+    cov:clauseTitle "7.12.5 \"space-end\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-12-6-space-start a cov:Clause ;
+    cov:clauseNumber "7-12-6-space-start" ;
+    cov:clauseTitle "7.12.6 \"space-start\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-13-common-relative-position-properties a cov:Clause ;
+    cov:clauseNumber "7-13-common-relative-position-properties" ;
+    cov:clauseTitle "7.13 Common Relative Position Properties" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-7-13-1-top a cov:Clause ;
+    cov:clauseNumber "7-13-1-top" ;
+    cov:clauseTitle "7.13.1 \"top\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-13-2-right a cov:Clause ;
+    cov:clauseNumber "7-13-2-right" ;
+    cov:clauseTitle "7.13.2 \"right\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-13-3-bottom a cov:Clause ;
+    cov:clauseNumber "7-13-3-bottom" ;
+    cov:clauseTitle "7.13.3 \"bottom\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-13-4-left a cov:Clause ;
+    cov:clauseNumber "7-13-4-left" ;
+    cov:clauseTitle "7.13.4 \"left\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-13-5-relative-position a cov:Clause ;
+    cov:clauseNumber "7-13-5-relative-position" ;
+    cov:clauseTitle "7.13.5 \"relative-position\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-14-area-alignment-properties a cov:Clause ;
+    cov:clauseNumber "7-14-area-alignment-properties" ;
+    cov:clauseTitle "7.14 Area Alignment Properties" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-7-14-1-alignment-adjust a cov:Clause ;
+    cov:clauseNumber "7-14-1-alignment-adjust" ;
+    cov:clauseTitle "7.14.1 \"alignment-adjust\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-14-2-alignment-baseline a cov:Clause ;
+    cov:clauseNumber "7-14-2-alignment-baseline" ;
+    cov:clauseTitle "7.14.2 \"alignment-baseline\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-14-3-baseline-shift a cov:Clause ;
+    cov:clauseNumber "7-14-3-baseline-shift" ;
+    cov:clauseTitle "7.14.3 \"baseline-shift\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-14-4-display-align a cov:Clause ;
+    cov:clauseNumber "7-14-4-display-align" ;
+    cov:clauseTitle "7.14.4 \"display-align\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-14-5-dominant-baseline a cov:Clause ;
+    cov:clauseNumber "7-14-5-dominant-baseline" ;
+    cov:clauseTitle "7.14.5 \"dominant-baseline\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-14-6-relative-align a cov:Clause ;
+    cov:clauseNumber "7-14-6-relative-align" ;
+    cov:clauseTitle "7.14.6 \"relative-align\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-15-area-dimension-properties a cov:Clause ;
+    cov:clauseNumber "7-15-area-dimension-properties" ;
+    cov:clauseTitle "7.15 Area Dimension Properties" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-7-15-1-allowed-height-scale a cov:Clause ;
+    cov:clauseNumber "7-15-1-allowed-height-scale" ;
+    cov:clauseTitle "7.15.1 \"allowed-height-scale\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-15-2-allowed-width-scale a cov:Clause ;
+    cov:clauseNumber "7-15-2-allowed-width-scale" ;
+    cov:clauseTitle "7.15.2 \"allowed-width-scale\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-15-3-block-progression-dimension a cov:Clause ;
+    cov:clauseNumber "7-15-3-block-progression-dimension" ;
+    cov:clauseTitle "7.15.3 \"block-progression-dimension\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-15-4-content-height a cov:Clause ;
+    cov:clauseNumber "7-15-4-content-height" ;
+    cov:clauseTitle "7.15.4 \"content-height\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-15-5-content-width a cov:Clause ;
+    cov:clauseNumber "7-15-5-content-width" ;
+    cov:clauseTitle "7.15.5 \"content-width\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-15-6-height a cov:Clause ;
+    cov:clauseNumber "7-15-6-height" ;
+    cov:clauseTitle "7.15.6 \"height\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-15-7-inline-progression-dimension a cov:Clause ;
+    cov:clauseNumber "7-15-7-inline-progression-dimension" ;
+    cov:clauseTitle "7.15.7 \"inline-progression-dimension\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-15-8-max-height a cov:Clause ;
+    cov:clauseNumber "7-15-8-max-height" ;
+    cov:clauseTitle "7.15.8 \"max-height\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-15-9-max-width a cov:Clause ;
+    cov:clauseNumber "7-15-9-max-width" ;
+    cov:clauseTitle "7.15.9 \"max-width\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-15-10-min-height a cov:Clause ;
+    cov:clauseNumber "7-15-10-min-height" ;
+    cov:clauseTitle "7.15.10 \"min-height\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-15-11-min-width a cov:Clause ;
+    cov:clauseNumber "7-15-11-min-width" ;
+    cov:clauseTitle "7.15.11 \"min-width\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-15-12-scaling a cov:Clause ;
+    cov:clauseNumber "7-15-12-scaling" ;
+    cov:clauseTitle "7.15.12 \"scaling\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-15-13-scaling-method a cov:Clause ;
+    cov:clauseNumber "7-15-13-scaling-method" ;
+    cov:clauseTitle "7.15.13 \"scaling-method\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-15-14-width a cov:Clause ;
+    cov:clauseNumber "7-15-14-width" ;
+    cov:clauseTitle "7.15.14 \"width\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-16-block-and-line-related-properties a cov:Clause ;
+    cov:clauseNumber "7-16-block-and-line-related-properties" ;
+    cov:clauseTitle "7.16 Block and Line-related Properties" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-7-16-1-hyphenation-keep a cov:Clause ;
+    cov:clauseNumber "7-16-1-hyphenation-keep" ;
+    cov:clauseTitle "7.16.1 \"hyphenation-keep\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-16-2-hyphenation-ladder-count a cov:Clause ;
+    cov:clauseNumber "7-16-2-hyphenation-ladder-count" ;
+    cov:clauseTitle "7.16.2 \"hyphenation-ladder-count\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-16-3-last-line-end-indent a cov:Clause ;
+    cov:clauseNumber "7-16-3-last-line-end-indent" ;
+    cov:clauseTitle "7.16.3 \"last-line-end-indent\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-16-4-line-height a cov:Clause ;
+    cov:clauseNumber "7-16-4-line-height" ;
+    cov:clauseTitle "7.16.4 \"line-height\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-16-5-line-height-shift-adjustment a cov:Clause ;
+    cov:clauseNumber "7-16-5-line-height-shift-adjustment" ;
+    cov:clauseTitle "7.16.5 \"line-height-shift-adjustment\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-16-6-line-stacking-strategy a cov:Clause ;
+    cov:clauseNumber "7-16-6-line-stacking-strategy" ;
+    cov:clauseTitle "7.16.6 \"line-stacking-strategy\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-16-7-linefeed-treatment a cov:Clause ;
+    cov:clauseNumber "7-16-7-linefeed-treatment" ;
+    cov:clauseTitle "7.16.7 \"linefeed-treatment\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-16-8-white-space-treatment a cov:Clause ;
+    cov:clauseNumber "7-16-8-white-space-treatment" ;
+    cov:clauseTitle "7.16.8 \"white-space-treatment\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-16-9-text-align a cov:Clause ;
+    cov:clauseNumber "7-16-9-text-align" ;
+    cov:clauseTitle "7.16.9 \"text-align\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-16-10-text-align-last a cov:Clause ;
+    cov:clauseNumber "7-16-10-text-align-last" ;
+    cov:clauseTitle "7.16.10 \"text-align-last\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-16-11-text-indent a cov:Clause ;
+    cov:clauseNumber "7-16-11-text-indent" ;
+    cov:clauseTitle "7.16.11 \"text-indent\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-16-12-white-space-collapse a cov:Clause ;
+    cov:clauseNumber "7-16-12-white-space-collapse" ;
+    cov:clauseTitle "7.16.12 \"white-space-collapse\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-16-13-wrap-option a cov:Clause ;
+    cov:clauseNumber "7-16-13-wrap-option" ;
+    cov:clauseTitle "7.16.13 \"wrap-option\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-17-character-properties a cov:Clause ;
+    cov:clauseNumber "7-17-character-properties" ;
+    cov:clauseTitle "7.17 Character Properties" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-7-17-1-character a cov:Clause ;
+    cov:clauseNumber "7-17-1-character" ;
+    cov:clauseTitle "7.17.1 \"character\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-17-2-letter-spacing a cov:Clause ;
+    cov:clauseNumber "7-17-2-letter-spacing" ;
+    cov:clauseTitle "7.17.2 \"letter-spacing\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-17-3-suppress-at-line-break a cov:Clause ;
+    cov:clauseNumber "7-17-3-suppress-at-line-break" ;
+    cov:clauseTitle "7.17.3 \"suppress-at-line-break\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-17-4-text-decoration a cov:Clause ;
+    cov:clauseNumber "7-17-4-text-decoration" ;
+    cov:clauseTitle "7.17.4 \"text-decoration\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-17-5-text-shadow a cov:Clause ;
+    cov:clauseNumber "7-17-5-text-shadow" ;
+    cov:clauseTitle "7.17.5 \"text-shadow\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-17-6-text-transform a cov:Clause ;
+    cov:clauseNumber "7-17-6-text-transform" ;
+    cov:clauseTitle "7.17.6 \"text-transform\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-17-7-treat-as-word-space a cov:Clause ;
+    cov:clauseNumber "7-17-7-treat-as-word-space" ;
+    cov:clauseTitle "7.17.7 \"treat-as-word-space\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-17-8-word-spacing a cov:Clause ;
+    cov:clauseNumber "7-17-8-word-spacing" ;
+    cov:clauseTitle "7.17.8 \"word-spacing\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-18-color-related-properties a cov:Clause ;
+    cov:clauseNumber "7-18-color-related-properties" ;
+    cov:clauseTitle "7.18 Color-related Properties" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-7-18-1-color a cov:Clause ;
+    cov:clauseNumber "7-18-1-color" ;
+    cov:clauseTitle "7.18.1 \"color\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-18-2-color-profile-name a cov:Clause ;
+    cov:clauseNumber "7-18-2-color-profile-name" ;
+    cov:clauseTitle "7.18.2 \"color-profile-name\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-18-3-rendering-intent a cov:Clause ;
+    cov:clauseNumber "7-18-3-rendering-intent" ;
+    cov:clauseTitle "7.18.3 \"rendering-intent\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-19-float-related-properties a cov:Clause ;
+    cov:clauseNumber "7-19-float-related-properties" ;
+    cov:clauseTitle "7.19 Float-related Properties" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-7-19-1-clear a cov:Clause ;
+    cov:clauseNumber "7-19-1-clear" ;
+    cov:clauseTitle "7.19.1 \"clear\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-19-2-float a cov:Clause ;
+    cov:clauseNumber "7-19-2-float" ;
+    cov:clauseTitle "7.19.2 \"float\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-19-3-intrusion-displace a cov:Clause ;
+    cov:clauseNumber "7-19-3-intrusion-displace" ;
+    cov:clauseTitle "7.19.3 \"intrusion-displace\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-20-keeps-and-breaks-properties a cov:Clause ;
+    cov:clauseNumber "7-20-keeps-and-breaks-properties" ;
+    cov:clauseTitle "7.20 Keeps and Breaks Properties" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-7-20-1-break-after a cov:Clause ;
+    cov:clauseNumber "7-20-1-break-after" ;
+    cov:clauseTitle "7.20.1 \"break-after\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-20-2-break-before a cov:Clause ;
+    cov:clauseNumber "7-20-2-break-before" ;
+    cov:clauseTitle "7.20.2 \"break-before\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-20-3-keep-together a cov:Clause ;
+    cov:clauseNumber "7-20-3-keep-together" ;
+    cov:clauseTitle "7.20.3 \"keep-together\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-20-4-keep-with-next a cov:Clause ;
+    cov:clauseNumber "7-20-4-keep-with-next" ;
+    cov:clauseTitle "7.20.4 \"keep-with-next\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-20-5-keep-with-previous a cov:Clause ;
+    cov:clauseNumber "7-20-5-keep-with-previous" ;
+    cov:clauseTitle "7.20.5 \"keep-with-previous\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-20-6-orphans a cov:Clause ;
+    cov:clauseNumber "7-20-6-orphans" ;
+    cov:clauseTitle "7.20.6 \"orphans\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-20-7-widows a cov:Clause ;
+    cov:clauseNumber "7-20-7-widows" ;
+    cov:clauseTitle "7.20.7 \"widows\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-21-layout-related-properties a cov:Clause ;
+    cov:clauseNumber "7-21-layout-related-properties" ;
+    cov:clauseTitle "7.21 Layout-related Properties" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-7-21-1-clip a cov:Clause ;
+    cov:clauseNumber "7-21-1-clip" ;
+    cov:clauseTitle "7.21.1 \"clip\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-21-2-overflow a cov:Clause ;
+    cov:clauseNumber "7-21-2-overflow" ;
+    cov:clauseTitle "7.21.2 \"overflow\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-21-3-reference-orientation a cov:Clause ;
+    cov:clauseNumber "7-21-3-reference-orientation" ;
+    cov:clauseTitle "7.21.3 \"reference-orientation\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-21-4-span a cov:Clause ;
+    cov:clauseNumber "7-21-4-span" ;
+    cov:clauseTitle "7.21.4 \"span\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-22-leader-and-rule-properties a cov:Clause ;
+    cov:clauseNumber "7-22-leader-and-rule-properties" ;
+    cov:clauseTitle "7.22 Leader and Rule Properties" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-7-22-1-leader-alignment a cov:Clause ;
+    cov:clauseNumber "7-22-1-leader-alignment" ;
+    cov:clauseTitle "7.22.1 \"leader-alignment\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-22-2-leader-pattern a cov:Clause ;
+    cov:clauseNumber "7-22-2-leader-pattern" ;
+    cov:clauseTitle "7.22.2 \"leader-pattern\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-22-3-leader-pattern-width a cov:Clause ;
+    cov:clauseNumber "7-22-3-leader-pattern-width" ;
+    cov:clauseTitle "7.22.3 \"leader-pattern-width\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-22-4-leader-length a cov:Clause ;
+    cov:clauseNumber "7-22-4-leader-length" ;
+    cov:clauseTitle "7.22.4 \"leader-length\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-22-5-rule-style a cov:Clause ;
+    cov:clauseNumber "7-22-5-rule-style" ;
+    cov:clauseTitle "7.22.5 \"rule-style\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-22-6-rule-thickness a cov:Clause ;
+    cov:clauseNumber "7-22-6-rule-thickness" ;
+    cov:clauseTitle "7.22.6 \"rule-thickness\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-23-properties-for-dynamic-effects-formatting-objects a cov:Clause ;
+    cov:clauseNumber "7-23-properties-for-dynamic-effects-formatting-objects" ;
+    cov:clauseTitle "7.23 Properties for Dynamic Effects Formatting Objects" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-7-23-1-active-state a cov:Clause ;
+    cov:clauseNumber "7-23-1-active-state" ;
+    cov:clauseTitle "7.23.1 \"active-state\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-23-2-auto-restore a cov:Clause ;
+    cov:clauseNumber "7-23-2-auto-restore" ;
+    cov:clauseTitle "7.23.2 \"auto-restore\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-23-3-case-name a cov:Clause ;
+    cov:clauseNumber "7-23-3-case-name" ;
+    cov:clauseTitle "7.23.3 \"case-name\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-23-4-case-title a cov:Clause ;
+    cov:clauseNumber "7-23-4-case-title" ;
+    cov:clauseTitle "7.23.4 \"case-title\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-23-5-destination-placement-offset a cov:Clause ;
+    cov:clauseNumber "7-23-5-destination-placement-offset" ;
+    cov:clauseTitle "7.23.5 \"destination-placement-offset\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-23-6-external-destination a cov:Clause ;
+    cov:clauseNumber "7-23-6-external-destination" ;
+    cov:clauseTitle "7.23.6 \"external-destination\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-23-7-indicate-destination a cov:Clause ;
+    cov:clauseNumber "7-23-7-indicate-destination" ;
+    cov:clauseTitle "7.23.7 \"indicate-destination\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-23-8-internal-destination a cov:Clause ;
+    cov:clauseNumber "7-23-8-internal-destination" ;
+    cov:clauseTitle "7.23.8 \"internal-destination\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-23-9-show-destination a cov:Clause ;
+    cov:clauseNumber "7-23-9-show-destination" ;
+    cov:clauseTitle "7.23.9 \"show-destination\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-23-10-starting-state a cov:Clause ;
+    cov:clauseNumber "7-23-10-starting-state" ;
+    cov:clauseTitle "7.23.10 \"starting-state\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-23-11-switch-to a cov:Clause ;
+    cov:clauseNumber "7-23-11-switch-to" ;
+    cov:clauseTitle "7.23.11 \"switch-to\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-23-12-target-presentation-context a cov:Clause ;
+    cov:clauseNumber "7-23-12-target-presentation-context" ;
+    cov:clauseTitle "7.23.12 \"target-presentation-context\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-23-13-target-processing-context a cov:Clause ;
+    cov:clauseNumber "7-23-13-target-processing-context" ;
+    cov:clauseTitle "7.23.13 \"target-processing-context\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-23-14-target-stylesheet a cov:Clause ;
+    cov:clauseNumber "7-23-14-target-stylesheet" ;
+    cov:clauseTitle "7.23.14 \"target-stylesheet\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-24-properties-for-indexing a cov:Clause ;
+    cov:clauseNumber "7-24-properties-for-indexing" ;
+    cov:clauseTitle "7.24 Properties for Indexing" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-7-24-1-index-class a cov:Clause ;
+    cov:clauseNumber "7-24-1-index-class" ;
+    cov:clauseTitle "7.24.1 \"index-class\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-24-2-index-key a cov:Clause ;
+    cov:clauseNumber "7-24-2-index-key" ;
+    cov:clauseTitle "7.24.2 \"index-key\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-24-3-page-number-treatment a cov:Clause ;
+    cov:clauseNumber "7-24-3-page-number-treatment" ;
+    cov:clauseTitle "7.24.3 \"page-number-treatment\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-24-4-merge-ranges-across-index-key-references a cov:Clause ;
+    cov:clauseNumber "7-24-4-merge-ranges-across-index-key-references" ;
+    cov:clauseTitle "7.24.4 \"merge-ranges-across-index-key-references\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-24-5-merge-sequential-page-numbers a cov:Clause ;
+    cov:clauseNumber "7-24-5-merge-sequential-page-numbers" ;
+    cov:clauseTitle "7.24.5 \"merge-sequential-page-numbers\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-24-6-merge-pages-across-index-key-references a cov:Clause ;
+    cov:clauseNumber "7-24-6-merge-pages-across-index-key-references" ;
+    cov:clauseTitle "7.24.6 \"merge-pages-across-index-key-references\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-24-7-ref-index-key a cov:Clause ;
+    cov:clauseNumber "7-24-7-ref-index-key" ;
+    cov:clauseTitle "7.24.7 \"ref-index-key\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-25-properties-for-markers a cov:Clause ;
+    cov:clauseNumber "7-25-properties-for-markers" ;
+    cov:clauseTitle "7.25 Properties for Markers" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-7-25-1-marker-class-name a cov:Clause ;
+    cov:clauseNumber "7-25-1-marker-class-name" ;
+    cov:clauseTitle "7.25.1 \"marker-class-name\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-25-2-retrieve-boundary-within-table a cov:Clause ;
+    cov:clauseNumber "7-25-2-retrieve-boundary-within-table" ;
+    cov:clauseTitle "7.25.2 \"retrieve-boundary-within-table\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-25-3-retrieve-class-name a cov:Clause ;
+    cov:clauseNumber "7-25-3-retrieve-class-name" ;
+    cov:clauseTitle "7.25.3 \"retrieve-class-name\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-25-4-retrieve-position a cov:Clause ;
+    cov:clauseNumber "7-25-4-retrieve-position" ;
+    cov:clauseTitle "7.25.4 \"retrieve-position\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-25-5-retrieve-boundary a cov:Clause ;
+    cov:clauseNumber "7-25-5-retrieve-boundary" ;
+    cov:clauseTitle "7.25.5 \"retrieve-boundary\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-25-6-retrieve-position-within-table a cov:Clause ;
+    cov:clauseNumber "7-25-6-retrieve-position-within-table" ;
+    cov:clauseTitle "7.25.6 \"retrieve-position-within-table\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-26-properties-for-number-to-string-conversion a cov:Clause ;
+    cov:clauseNumber "7-26-properties-for-number-to-string-conversion" ;
+    cov:clauseTitle "7.26 Properties for Number to String Conversion" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-7-26-1-format a cov:Clause ;
+    cov:clauseNumber "7-26-1-format" ;
+    cov:clauseTitle "7.26.1 \"format\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-26-2-grouping-separator a cov:Clause ;
+    cov:clauseNumber "7-26-2-grouping-separator" ;
+    cov:clauseTitle "7.26.2 \"grouping-separator\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-26-3-grouping-size a cov:Clause ;
+    cov:clauseNumber "7-26-3-grouping-size" ;
+    cov:clauseTitle "7.26.3 \"grouping-size\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-26-4-letter-value a cov:Clause ;
+    cov:clauseNumber "7-26-4-letter-value" ;
+    cov:clauseTitle "7.26.4 \"letter-value\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-27-pagination-and-layout-properties a cov:Clause ;
+    cov:clauseNumber "7-27-pagination-and-layout-properties" ;
+    cov:clauseTitle "7.27 Pagination and Layout Properties" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-7-27-1-blank-or-not-blank a cov:Clause ;
+    cov:clauseNumber "7-27-1-blank-or-not-blank" ;
+    cov:clauseTitle "7.27.1 \"blank-or-not-blank\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-27-2-column-count a cov:Clause ;
+    cov:clauseNumber "7-27-2-column-count" ;
+    cov:clauseTitle "7.27.2 \"column-count\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-27-3-column-gap a cov:Clause ;
+    cov:clauseNumber "7-27-3-column-gap" ;
+    cov:clauseTitle "7.27.3 \"column-gap\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-27-4-extent a cov:Clause ;
+    cov:clauseNumber "7-27-4-extent" ;
+    cov:clauseTitle "7.27.4 \"extent\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-27-5-flow-name a cov:Clause ;
+    cov:clauseNumber "7-27-5-flow-name" ;
+    cov:clauseTitle "7.27.5 \"flow-name\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-27-6-force-page-count a cov:Clause ;
+    cov:clauseNumber "7-27-6-force-page-count" ;
+    cov:clauseTitle "7.27.6 \"force-page-count\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-27-7-initial-page-number a cov:Clause ;
+    cov:clauseNumber "7-27-7-initial-page-number" ;
+    cov:clauseTitle "7.27.7 \"initial-page-number\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-27-8-master-name a cov:Clause ;
+    cov:clauseNumber "7-27-8-master-name" ;
+    cov:clauseTitle "7.27.8 \"master-name\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-27-9-master-reference a cov:Clause ;
+    cov:clauseNumber "7-27-9-master-reference" ;
+    cov:clauseTitle "7.27.9 \"master-reference\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-27-10-maximum-repeats a cov:Clause ;
+    cov:clauseNumber "7-27-10-maximum-repeats" ;
+    cov:clauseTitle "7.27.10 \"maximum-repeats\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-27-11-media-usage a cov:Clause ;
+    cov:clauseNumber "7-27-11-media-usage" ;
+    cov:clauseTitle "7.27.11 \"media-usage\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-27-12-odd-or-even a cov:Clause ;
+    cov:clauseNumber "7-27-12-odd-or-even" ;
+    cov:clauseTitle "7.27.12 \"odd-or-even\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-27-13-page-height a cov:Clause ;
+    cov:clauseNumber "7-27-13-page-height" ;
+    cov:clauseTitle "7.27.13 \"page-height\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-27-14-page-position a cov:Clause ;
+    cov:clauseNumber "7-27-14-page-position" ;
+    cov:clauseTitle "7.27.14 \"page-position\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-27-15-page-width a cov:Clause ;
+    cov:clauseNumber "7-27-15-page-width" ;
+    cov:clauseTitle "7.27.15 \"page-width\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-27-16-precedence a cov:Clause ;
+    cov:clauseNumber "7-27-16-precedence" ;
+    cov:clauseTitle "7.27.16 \"precedence\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-27-17-region-name a cov:Clause ;
+    cov:clauseNumber "7-27-17-region-name" ;
+    cov:clauseTitle "7.27.17 \"region-name\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-27-18-flow-map-name a cov:Clause ;
+    cov:clauseNumber "7-27-18-flow-map-name" ;
+    cov:clauseTitle "7.27.18 \"flow-map-name\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-27-19-flow-map-reference a cov:Clause ;
+    cov:clauseNumber "7-27-19-flow-map-reference" ;
+    cov:clauseTitle "7.27.19 \"flow-map-reference\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-27-20-flow-name-reference a cov:Clause ;
+    cov:clauseNumber "7-27-20-flow-name-reference" ;
+    cov:clauseTitle "7.27.20 \"flow-name-reference\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-27-21-region-name-reference a cov:Clause ;
+    cov:clauseNumber "7-27-21-region-name-reference" ;
+    cov:clauseTitle "7.27.21 \"region-name-reference\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-28-table-properties a cov:Clause ;
+    cov:clauseNumber "7-28-table-properties" ;
+    cov:clauseTitle "7.28 Table Properties" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-7-28-1-border-after-precedence a cov:Clause ;
+    cov:clauseNumber "7-28-1-border-after-precedence" ;
+    cov:clauseTitle "7.28.1 \"border-after-precedence\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-28-2-border-before-precedence a cov:Clause ;
+    cov:clauseNumber "7-28-2-border-before-precedence" ;
+    cov:clauseTitle "7.28.2 \"border-before-precedence\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-28-3-border-collapse a cov:Clause ;
+    cov:clauseNumber "7-28-3-border-collapse" ;
+    cov:clauseTitle "7.28.3 \"border-collapse\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-28-4-border-end-precedence a cov:Clause ;
+    cov:clauseNumber "7-28-4-border-end-precedence" ;
+    cov:clauseTitle "7.28.4 \"border-end-precedence\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-28-5-border-separation a cov:Clause ;
+    cov:clauseNumber "7-28-5-border-separation" ;
+    cov:clauseTitle "7.28.5 \"border-separation\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-28-6-border-start-precedence a cov:Clause ;
+    cov:clauseNumber "7-28-6-border-start-precedence" ;
+    cov:clauseTitle "7.28.6 \"border-start-precedence\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-28-7-caption-side a cov:Clause ;
+    cov:clauseNumber "7-28-7-caption-side" ;
+    cov:clauseTitle "7.28.7 \"caption-side\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-28-8-column-number a cov:Clause ;
+    cov:clauseNumber "7-28-8-column-number" ;
+    cov:clauseTitle "7.28.8 \"column-number\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-28-9-column-width a cov:Clause ;
+    cov:clauseNumber "7-28-9-column-width" ;
+    cov:clauseTitle "7.28.9 \"column-width\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-28-10-empty-cells a cov:Clause ;
+    cov:clauseNumber "7-28-10-empty-cells" ;
+    cov:clauseTitle "7.28.10 \"empty-cells\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-28-11-ends-row a cov:Clause ;
+    cov:clauseNumber "7-28-11-ends-row" ;
+    cov:clauseTitle "7.28.11 \"ends-row\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-28-12-number-columns-repeated a cov:Clause ;
+    cov:clauseNumber "7-28-12-number-columns-repeated" ;
+    cov:clauseTitle "7.28.12 \"number-columns-repeated\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-28-13-number-columns-spanned a cov:Clause ;
+    cov:clauseNumber "7-28-13-number-columns-spanned" ;
+    cov:clauseTitle "7.28.13 \"number-columns-spanned\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-28-14-number-rows-spanned a cov:Clause ;
+    cov:clauseNumber "7-28-14-number-rows-spanned" ;
+    cov:clauseTitle "7.28.14 \"number-rows-spanned\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-28-15-starts-row a cov:Clause ;
+    cov:clauseNumber "7-28-15-starts-row" ;
+    cov:clauseTitle "7.28.15 \"starts-row\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-28-16-table-layout a cov:Clause ;
+    cov:clauseNumber "7-28-16-table-layout" ;
+    cov:clauseTitle "7.28.16 \"table-layout\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-28-17-table-omit-footer-at-break a cov:Clause ;
+    cov:clauseNumber "7-28-17-table-omit-footer-at-break" ;
+    cov:clauseTitle "7.28.17 \"table-omit-footer-at-break\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-28-18-table-omit-header-at-break a cov:Clause ;
+    cov:clauseNumber "7-28-18-table-omit-header-at-break" ;
+    cov:clauseTitle "7.28.18 \"table-omit-header-at-break\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-29-writing-mode-related-properties a cov:Clause ;
+    cov:clauseNumber "7-29-writing-mode-related-properties" ;
+    cov:clauseTitle "7.29 Writing-mode-related Properties" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-7-29-1-direction a cov:Clause ;
+    cov:clauseNumber "7-29-1-direction" ;
+    cov:clauseTitle "7.29.1 \"direction\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-29-2-glyph-orientation-horizontal a cov:Clause ;
+    cov:clauseNumber "7-29-2-glyph-orientation-horizontal" ;
+    cov:clauseTitle "7.29.2 \"glyph-orientation-horizontal\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-29-3-glyph-orientation-vertical a cov:Clause ;
+    cov:clauseNumber "7-29-3-glyph-orientation-vertical" ;
+    cov:clauseTitle "7.29.3 \"glyph-orientation-vertical\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-29-4-text-altitude a cov:Clause ;
+    cov:clauseNumber "7-29-4-text-altitude" ;
+    cov:clauseTitle "7.29.4 \"text-altitude\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-29-5-text-depth a cov:Clause ;
+    cov:clauseNumber "7-29-5-text-depth" ;
+    cov:clauseTitle "7.29.5 \"text-depth\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-29-6-unicode-bidi a cov:Clause ;
+    cov:clauseNumber "7-29-6-unicode-bidi" ;
+    cov:clauseTitle "7.29.6 \"unicode-bidi\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-29-7-writing-mode a cov:Clause ;
+    cov:clauseNumber "7-29-7-writing-mode" ;
+    cov:clauseTitle "7.29.7 \"writing-mode\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-30-miscellaneous-properties a cov:Clause ;
+    cov:clauseNumber "7-30-miscellaneous-properties" ;
+    cov:clauseTitle "7.30 Miscellaneous Properties" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-7-30-1-change-bar-class a cov:Clause ;
+    cov:clauseNumber "7-30-1-change-bar-class" ;
+    cov:clauseTitle "7.30.1 \"change-bar-class\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-30-2-change-bar-color a cov:Clause ;
+    cov:clauseNumber "7-30-2-change-bar-color" ;
+    cov:clauseTitle "7.30.2 \"change-bar-color\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-30-3-change-bar-offset a cov:Clause ;
+    cov:clauseNumber "7-30-3-change-bar-offset" ;
+    cov:clauseTitle "7.30.3 \"change-bar-offset\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-30-4-change-bar-placement a cov:Clause ;
+    cov:clauseNumber "7-30-4-change-bar-placement" ;
+    cov:clauseTitle "7.30.4 \"change-bar-placement\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-30-5-change-bar-style a cov:Clause ;
+    cov:clauseNumber "7-30-5-change-bar-style" ;
+    cov:clauseTitle "7.30.5 \"change-bar-style\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-30-6-change-bar-width a cov:Clause ;
+    cov:clauseNumber "7-30-6-change-bar-width" ;
+    cov:clauseTitle "7.30.6 \"change-bar-width\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-30-7-content-type a cov:Clause ;
+    cov:clauseNumber "7-30-7-content-type" ;
+    cov:clauseTitle "7.30.7 \"content-type\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-30-8-id a cov:Clause ;
+    cov:clauseNumber "7-30-8-id" ;
+    cov:clauseTitle "7.30.8 \"id\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-30-9-intrinsic-scale-value a cov:Clause ;
+    cov:clauseNumber "7-30-9-intrinsic-scale-value" ;
+    cov:clauseTitle "7.30.9 \"intrinsic-scale-value\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-30-10-page-citation-strategy a cov:Clause ;
+    cov:clauseNumber "7-30-10-page-citation-strategy" ;
+    cov:clauseTitle "7.30.10 \"page-citation-strategy\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-30-11-provisional-label-separation a cov:Clause ;
+    cov:clauseNumber "7-30-11-provisional-label-separation" ;
+    cov:clauseTitle "7.30.11 \"provisional-label-separation\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-30-12-provisional-distance-between-starts a cov:Clause ;
+    cov:clauseNumber "7-30-12-provisional-distance-between-starts" ;
+    cov:clauseTitle "7.30.12 \"provisional-distance-between-starts\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-30-13-ref-id a cov:Clause ;
+    cov:clauseNumber "7-30-13-ref-id" ;
+    cov:clauseTitle "7.30.13 \"ref-id\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-30-14-scale-option a cov:Clause ;
+    cov:clauseNumber "7-30-14-scale-option" ;
+    cov:clauseTitle "7.30.14 \"scale-option\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-30-15-score-spaces a cov:Clause ;
+    cov:clauseNumber "7-30-15-score-spaces" ;
+    cov:clauseTitle "7.30.15 \"score-spaces\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-30-16-src a cov:Clause ;
+    cov:clauseNumber "7-30-16-src" ;
+    cov:clauseTitle "7.30.16 \"src\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-30-17-visibility a cov:Clause ;
+    cov:clauseNumber "7-30-17-visibility" ;
+    cov:clauseTitle "7.30.17 \"visibility\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-30-18-z-index a cov:Clause ;
+    cov:clauseNumber "7-30-18-z-index" ;
+    cov:clauseTitle "7.30.18 \"z-index\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-31-shorthand-properties a cov:Clause ;
+    cov:clauseNumber "7-31-shorthand-properties" ;
+    cov:clauseTitle "7.31 Shorthand Properties" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-7-31-1-background a cov:Clause ;
+    cov:clauseNumber "7-31-1-background" ;
+    cov:clauseTitle "7.31.1 \"background\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-31-2-background-position a cov:Clause ;
+    cov:clauseNumber "7-31-2-background-position" ;
+    cov:clauseTitle "7.31.2 \"background-position\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-31-3-border a cov:Clause ;
+    cov:clauseNumber "7-31-3-border" ;
+    cov:clauseTitle "7.31.3 \"border\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-31-4-border-bottom a cov:Clause ;
+    cov:clauseNumber "7-31-4-border-bottom" ;
+    cov:clauseTitle "7.31.4 \"border-bottom\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-31-5-border-color a cov:Clause ;
+    cov:clauseNumber "7-31-5-border-color" ;
+    cov:clauseTitle "7.31.5 \"border-color\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-31-6-border-left a cov:Clause ;
+    cov:clauseNumber "7-31-6-border-left" ;
+    cov:clauseTitle "7.31.6 \"border-left\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-31-7-border-right a cov:Clause ;
+    cov:clauseNumber "7-31-7-border-right" ;
+    cov:clauseTitle "7.31.7 \"border-right\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-31-8-border-style a cov:Clause ;
+    cov:clauseNumber "7-31-8-border-style" ;
+    cov:clauseTitle "7.31.8 \"border-style\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-31-9-border-spacing a cov:Clause ;
+    cov:clauseNumber "7-31-9-border-spacing" ;
+    cov:clauseTitle "7.31.9 \"border-spacing\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-31-10-border-top a cov:Clause ;
+    cov:clauseNumber "7-31-10-border-top" ;
+    cov:clauseTitle "7.31.10 \"border-top\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-31-11-border-width a cov:Clause ;
+    cov:clauseNumber "7-31-11-border-width" ;
+    cov:clauseTitle "7.31.11 \"border-width\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-31-12-cue a cov:Clause ;
+    cov:clauseNumber "7-31-12-cue" ;
+    cov:clauseTitle "7.31.12 \"cue\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-31-13-font a cov:Clause ;
+    cov:clauseNumber "7-31-13-font" ;
+    cov:clauseTitle "7.31.13 \"font\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-31-14-margin a cov:Clause ;
+    cov:clauseNumber "7-31-14-margin" ;
+    cov:clauseTitle "7.31.14 \"margin\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-31-15-padding a cov:Clause ;
+    cov:clauseNumber "7-31-15-padding" ;
+    cov:clauseTitle "7.31.15 \"padding\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-31-16-page-break-after a cov:Clause ;
+    cov:clauseNumber "7-31-16-page-break-after" ;
+    cov:clauseTitle "7.31.16 \"page-break-after\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-31-17-page-break-before a cov:Clause ;
+    cov:clauseNumber "7-31-17-page-break-before" ;
+    cov:clauseTitle "7.31.17 \"page-break-before\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-31-18-page-break-inside a cov:Clause ;
+    cov:clauseNumber "7-31-18-page-break-inside" ;
+    cov:clauseTitle "7.31.18 \"page-break-inside\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-31-19-pause a cov:Clause ;
+    cov:clauseNumber "7-31-19-pause" ;
+    cov:clauseTitle "7.31.19 \"pause\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-31-20-position a cov:Clause ;
+    cov:clauseNumber "7-31-20-position" ;
+    cov:clauseTitle "7.31.20 \"position\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-31-21-size a cov:Clause ;
+    cov:clauseNumber "7-31-21-size" ;
+    cov:clauseTitle "7.31.21 \"size\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-31-22-vertical-align a cov:Clause ;
+    cov:clauseNumber "7-31-22-vertical-align" ;
+    cov:clauseTitle "7.31.22 \"vertical-align\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-31-23-white-space a cov:Clause ;
+    cov:clauseNumber "7-31-23-white-space" ;
+    cov:clauseTitle "7.31.23 \"white-space\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-7-31-24-xml-lang a cov:Clause ;
+    cov:clauseNumber "7-31-24-xml-lang" ;
+    cov:clauseTitle "7.31.24 \"xml:lang\"" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-8-conformance a cov:Clause ;
+    cov:clauseNumber "8-conformance" ;
+    cov:clauseTitle "8 Conformance" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-a-formatting-object-summary a cov:Clause ;
+    cov:clauseNumber "a-formatting-object-summary" ;
+    cov:clauseTitle "A Formatting Object Summary" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-a-1-declaration-and-pagination-and-layout-formatting-objects a cov:Clause ;
+    cov:clauseNumber "a-1-declaration-and-pagination-and-layout-formatting-objects" ;
+    cov:clauseTitle "A.1 Declaration and Pagination and Layout Formatting Objects" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-a-2-block-formatting-objects a cov:Clause ;
+    cov:clauseNumber "a-2-block-formatting-objects" ;
+    cov:clauseTitle "A.2 Block Formatting Objects" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-a-3-inline-formatting-objects a cov:Clause ;
+    cov:clauseNumber "a-3-inline-formatting-objects" ;
+    cov:clauseTitle "A.3 Inline Formatting Objects" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-a-4-table-formatting-objects a cov:Clause ;
+    cov:clauseNumber "a-4-table-formatting-objects" ;
+    cov:clauseTitle "A.4 Table Formatting Objects" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-a-5-list-formatting-objects a cov:Clause ;
+    cov:clauseNumber "a-5-list-formatting-objects" ;
+    cov:clauseTitle "A.5 List Formatting Objects" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-a-6-link-and-multi-formatting-objects a cov:Clause ;
+    cov:clauseNumber "a-6-link-and-multi-formatting-objects" ;
+    cov:clauseTitle "A.6 Link and Multi Formatting Objects" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-a-7-out-of-line-formatting-objects a cov:Clause ;
+    cov:clauseNumber "a-7-out-of-line-formatting-objects" ;
+    cov:clauseTitle "A.7 Out-of-line Formatting Objects" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-a-8-formatting-objects-for-indexing a cov:Clause ;
+    cov:clauseNumber "a-8-formatting-objects-for-indexing" ;
+    cov:clauseTitle "A.8 Formatting Objects for Indexing" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-a-9-formatting-objects-for-bookmarks a cov:Clause ;
+    cov:clauseNumber "a-9-formatting-objects-for-bookmarks" ;
+    cov:clauseTitle "A.9 Formatting Objects for Bookmarks" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-a-10-other-formatting-objects a cov:Clause ;
+    cov:clauseNumber "a-10-other-formatting-objects" ;
+    cov:clauseTitle "A.10 Other Formatting Objects" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-b-property-summary a cov:Clause ;
+    cov:clauseNumber "b-property-summary" ;
+    cov:clauseTitle "B Property Summary" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-b-1-explanation-of-trait-mapping-values a cov:Clause ;
+    cov:clauseNumber "b-1-explanation-of-trait-mapping-values" ;
+    cov:clauseTitle "B.1 Explanation of Trait Mapping Values" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-b-2-property-table-part-i a cov:Clause ;
+    cov:clauseNumber "b-2-property-table-part-i" ;
+    cov:clauseTitle "B.2 Property Table: Part I" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-b-3-property-table-part-ii a cov:Clause ;
+    cov:clauseNumber "b-3-property-table-part-ii" ;
+    cov:clauseTitle "B.3 Property Table: Part II" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-b-4-properties-and-the-fos-they-apply-to a cov:Clause ;
+    cov:clauseNumber "b-4-properties-and-the-fos-they-apply-to" ;
+    cov:clauseTitle "B.4 Properties and the FOs they apply to" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-c-references a cov:Clause ;
+    cov:clauseNumber "c-references" ;
+    cov:clauseTitle "C References" ;
+    cov:isLeaf false  .
+
+xslfo:Clause-c-1-normative-references a cov:Clause ;
+    cov:clauseNumber "c-1-normative-references" ;
+    cov:clauseTitle "C.1 Normative References" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-ICC a cov:Clause ;
+    cov:clauseNumber "ICC" ;
+    cov:clauseTitle "C.2 Other References" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-JLS a cov:Clause ;
+    cov:clauseNumber "JLS" ;
+    cov:clauseTitle "D Property Index" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-e-changes-from-xsl-1-0-non-normative a cov:Clause ;
+    cov:clauseNumber "e-changes-from-xsl-1-0-non-normative" ;
+    cov:clauseTitle "E Changes from XSL 1.0 (Non-Normative)" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+
+xslfo:Clause-f-acknowledgements-non-normative a cov:Clause ;
+    cov:clauseNumber "f-acknowledgements-non-normative" ;
+    cov:clauseTitle "F Acknowledgements (Non-Normative)" ;
+    cov:isLeaf true ;
+    cov:owningPhase "P2"  .
+

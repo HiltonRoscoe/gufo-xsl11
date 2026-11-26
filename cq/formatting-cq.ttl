@@ -1,0 +1,155 @@
+@prefix xslfo: <https://hiltonroscoe.com/ns/gufo/xslfo#> .
+@prefix markup: <https://hiltonroscoe.com/ns/gufo/markup#> .
+@prefix gufo: <http://purl.org/nemo/gufo#> .
+@prefix xml1: <https://hiltonroscoe.com/ns/gufo/xml#> .
+@prefix cq: <https://hiltonroscoe.com/ns/gufo/cq#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+<https://hiltonroscoe.com/ns/gufo/xslfo#formatting-cq> a owl:Ontology ;
+    dc:title "XSL 1.1 formatting competency questions"@en ;
+    rdfs:comment "The formatting vocabulary is encoded. A formatting run is an event. A formatting object is not an area and not an XML element."@en .
+
+xslfo:cq-imports-gufo a cq:Question ;
+    cq:id "imports-gufo" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX owl: <http://www.w3.org/2002/07/owl#>
+        ASK { <https://hiltonroscoe.com/ns/gufo/xslfo#> owl:imports <http://purl.org/nemo/gufo#> }
+        """ .
+
+xslfo:cq-imports-markup a cq:Question ;
+    cq:id "imports-markup" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX owl: <http://www.w3.org/2002/07/owl#>
+        ASK { <https://hiltonroscoe.com/ns/gufo/xslfo#> owl:imports <https://hiltonroscoe.com/ns/gufo/markup#> }
+        """ .
+
+xslfo:cq-defines a cq:Question ;
+    cq:id "recommendation-defines-vocabulary" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX xslfo: <https://hiltonroscoe.com/ns/gufo/xslfo#>
+        PREFIX markup: <https://hiltonroscoe.com/ns/gufo/markup#>
+        ASK { xslfo:xsl11 a xslfo:Xsl11Recommendation , markup:Recommendation ;
+                markup:defines xslfo:formattingVocabulary .
+              xslfo:formattingVocabulary a xslfo:XslFoLanguage , markup:FormalLanguage }
+        """ .
+
+xslfo:cq-block a cq:Question ;
+    cq:id "block-is-formatting-object" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX xslfo: <https://hiltonroscoe.com/ns/gufo/xslfo#>
+        PREFIX gufo: <http://purl.org/nemo/gufo#>
+        ASK { xslfo:sampleBlock a xslfo:Block , xslfo:FormattingObject , gufo:FunctionalComplex .
+              xslfo:Block a xslfo:FormattingObjectType .
+              xslfo:sampleBlock xslfo:hasFormattingContent xslfo:sampleInline .
+              xslfo:sampleInline a xslfo:Inline }
+        """ .
+
+xslfo:cq-property a cq:Question ;
+    cq:id "font-size-inheres" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX xslfo: <https://hiltonroscoe.com/ns/gufo/xslfo#>
+        PREFIX gufo: <http://purl.org/nemo/gufo#>
+        ASK { xslfo:sampleFontSize a xslfo:FontSize , gufo:Quality ;
+                gufo:inheresIn xslfo:sampleBlock ;
+                xslfo:hasPropertyValue "12pt" .
+              xslfo:FontSize a xslfo:FormattingPropertyType }
+        """ .
+
+xslfo:cq-event a cq:Question ;
+    cq:id "formatting-is-event" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX xslfo: <https://hiltonroscoe.com/ns/gufo/xslfo#>
+        PREFIX gufo: <http://purl.org/nemo/gufo#>
+        ASK { xslfo:sampleFormatting a xslfo:Formatting , gufo:Event ;
+                xslfo:formats xslfo:sampleBlock ;
+                xslfo:producesArea xslfo:sampleBlockArea .
+              xslfo:sampleBlockArea a xslfo:BlockArea , xslfo:Area .
+              xslfo:sampleProcessor a xslfo:XslProcessor , gufo:FunctionalComplex }
+        """ .
+
+xslfo:cq-aligns a cq:Question ;
+    cq:id "formatting-object-aligns-with-element" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX xslfo: <https://hiltonroscoe.com/ns/gufo/xslfo#>
+        PREFIX xml1: <https://hiltonroscoe.com/ns/gufo/xml#>
+        PREFIX markup: <https://hiltonroscoe.com/ns/gufo/markup#>
+        ASK { xslfo:FormattingObject markup:alignsWith xml1:Element }
+        """ .
+
+xslfo:cq-not-area a cq:Question ;
+    cq:id "formatting-object-not-area" ;
+    cq:polarity "negative" ;
+    cq:form "disjoint" ;
+    cq:left xslfo:FormattingObject ;
+    cq:right xslfo:Area .
+
+xslfo:cq-not-inline a cq:Question ;
+    cq:id "block-not-inline" ;
+    cq:polarity "negative" ;
+    cq:form "disjoint" ;
+    cq:left xslfo:Block ;
+    cq:right xslfo:Inline .
+
+xslfo:cq-not-element a cq:Question ;
+    cq:id "formatting-object-not-xml-element" ;
+    cq:polarity "negative" ;
+    cq:form "inconsistency" ;
+    cq:probe """
+        @prefix xslfo: <https://hiltonroscoe.com/ns/gufo/xslfo#> .
+        @prefix xml1: <https://hiltonroscoe.com/ns/gufo/xml#> .
+        @prefix owl: <http://www.w3.org/2002/07/owl#> .
+        @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+        @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+        <https://hiltonroscoe.com/ns/gufo/xslfo#probe-element> a owl:Ontology .
+        xml1:Element a owl:Class .
+        xml1:ElementType a owl:Class .
+        xml1:hasElementType a owl:ObjectProperty .
+        xslfo:FormattingObject rdfs:subClassOf xml1:Element .
+        xml1:Element rdfs:subClassOf [
+            a owl:Restriction ;
+            owl:onProperty xml1:hasElementType ;
+            owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+            owl:onClass xml1:ElementType
+        ] .
+        xslfo:sampleBlock a [
+            a owl:Restriction ;
+            owl:onProperty xml1:hasElementType ;
+            owl:maxQualifiedCardinality "0"^^xsd:nonNegativeInteger ;
+            owl:onClass xml1:ElementType
+        ] .
+        """ .
+
+xslfo:cq-language-not-event a cq:Question ;
+    cq:id "vocabulary-not-formatting-run" ;
+    cq:polarity "negative" ;
+    cq:form "inconsistency" ;
+    cq:probe """
+        @prefix xslfo: <https://hiltonroscoe.com/ns/gufo/xslfo#> .
+        @prefix owl: <http://www.w3.org/2002/07/owl#> .
+        <https://hiltonroscoe.com/ns/gufo/xslfo#probe-event> a owl:Ontology .
+        xslfo:formattingVocabulary a xslfo:Formatting .
+        """ .
