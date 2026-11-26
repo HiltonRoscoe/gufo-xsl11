@@ -24,11 +24,13 @@ Pins of the generated repository: coverage `19796f63140573fccad9bebe2a8a2bc4ac0a
 | Phase | Module | What it holds |
 |---|---|---|
 | P1 | `ontology/foundational.ttl` | Spine. Imports gUFO and markup. No domain class |
-| P2 | `ontology/formatting.ttl` | Formatting vocabulary. 81 formatting objects and 283 properties. Areas, traits, refinement stages, and conformance |
+| P2 | `ontology/formatting.ttl` | Formatting vocabulary. 81 formatting objects and 272 properties. Areas, traits, refinement stages, and conformance |
 
-Leaves: 394 encoded, 133 recorded. The enumeration is `ontology/clauses.ttl`. Coverage is `ontology/coverage.ttl`. Every leaf is `owningPhase "P2"`. Parents that only group children are not leaves, except the vocabulary introductions named in the manifest.
+Leaves: 391 encoded, 136 recorded. The enumeration is `ontology/clauses.ttl`. Coverage is `ontology/coverage.ttl`. Every leaf is `owningPhase "P2"`. Parents that only group children are not leaves, except the vocabulary introductions named in the manifest.
 
 A formatting object is an object. A formatting property is a quality of that object. An area is an object produced by a formatting run. The run is an event. The processor is not the event. The recommendation is not the vocabulary.
+
+Section 6.8.1.1.2 names an HTML element in an example. That element is not a formatting property. The strings `merge` and `leave-separate` are lexical values of `merge-pages-across-index-key-references`, `merge-ranges-across-index-key-references`, and `merge-sequential-page-numbers` (7.24.4 through 7.24.6). They are not formatting properties. Sections 7.12.1 through 7.12.4 name the margin properties already encoded in 7.11.1 through 7.11.4. Sections 7.13.1 through 7.13.4 name the edge properties already encoded in 7.6.2 through 7.6.5. One property is one class.
 
 `xslfo:FormattingObjectType` and `xslfo:FormattingPropertyType` and `xslfo:AreaType` are `gufo:Type` classes. Each uses `gufo:categorizes`. Each specific object, property, and area class is an instance of its type and a subclass of the categorized class.
 

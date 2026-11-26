@@ -928,26 +928,11 @@ xslfo:RetrieveTableMarker a owl:Class , gufo:SubKind , xslfo:FormattingObjectTyp
     cov:clauseNumber "6-13-7-fo-retrieve-table-marker" ;
     rdfs:comment "Particular: object. Stereotype: gufo:SubKind. Both facets are asserted: subclass of formatting object, and instance of formatting object type."@en .
 
-xslfo:Dl a owl:Class , gufo:SubKind , xslfo:FormattingPropertyType ;
-    rdfs:subClassOf xslfo:FormattingProperty ;
-    rdfs:label "dl"@en ;
-    skos:definition "The formatting property dl. It inheres in a formatting object."@en ;
-    cov:clauseNumber "6-8-1-1-2-html-style-dl-lists" ;
-    rdfs:comment "Particular: quality. Stereotype: gufo:SubKind. Both facets are asserted: subclass of formatting property, and instance of formatting property type. The value property is inherited from the parent quality."@en .
-
-xslfo:LeaveSeparate a owl:Class , gufo:SubKind , xslfo:FormattingPropertyType ;
-    rdfs:subClassOf xslfo:FormattingProperty ;
-    rdfs:label "leave-separate"@en ;
-    skos:definition "The formatting property leave-separate. It inheres in a formatting object."@en ;
-    cov:clauseNumber "6-10-1-2-1-merge-pages-across-index-key-references-leave-separate" ;
-    rdfs:comment "Particular: quality. Stereotype: gufo:SubKind. Both facets are asserted: subclass of formatting property, and instance of formatting property type. The value property is inherited from the parent quality."@en .
-
-xslfo:Merge a owl:Class , gufo:SubKind , xslfo:FormattingPropertyType ;
-    rdfs:subClassOf xslfo:FormattingProperty ;
-    rdfs:label "merge"@en ;
-    skos:definition "The formatting property merge. It inheres in a formatting object."@en ;
-    cov:clauseNumber "6-10-1-2-2-merge-pages-across-index-key-references-merge" ;
-    rdfs:comment "Particular: quality. Stereotype: gufo:SubKind. Both facets are asserted: subclass of formatting property, and instance of formatting property type. The value property is inherited from the parent quality."@en .
+# 6.8.1.1.2 is an HTML example element, not a formatting property.
+# The strings merge and leave-separate are lexical values of the three
+# properties declared at 7.24.4, 7.24.5, and 7.24.6. They are not properties.
+# Section 5.9 allows a property attribute to be an expression, so those
+# strings are not a closed datatype on the property classes.
 
 xslfo:SourceDocument a owl:Class , gufo:SubKind , xslfo:FormattingPropertyType ;
     rdfs:subClassOf xslfo:FormattingProperty ;
@@ -973,29 +958,29 @@ xslfo:AbsolutePosition a owl:Class , gufo:SubKind , xslfo:FormattingPropertyType
 xslfo:Top a owl:Class , gufo:SubKind , xslfo:FormattingPropertyType ;
     rdfs:subClassOf xslfo:FormattingProperty ;
     rdfs:label "top"@en ;
-    skos:definition "The formatting property top. It inheres in a formatting object."@en ;
-    cov:clauseNumber "7-6-2-top" ;
+    skos:definition "The formatting property top. It inheres in a formatting object. Sections 7.6.2 and 7.13.1 name this one property."@en ;
+    cov:clauseNumber "7-6-2-top" , "7-13-1-top" ;
     rdfs:comment "Particular: quality. Stereotype: gufo:SubKind. Both facets are asserted: subclass of formatting property, and instance of formatting property type. The value property is inherited from the parent quality."@en .
 
 xslfo:Right a owl:Class , gufo:SubKind , xslfo:FormattingPropertyType ;
     rdfs:subClassOf xslfo:FormattingProperty ;
     rdfs:label "right"@en ;
-    skos:definition "The formatting property right. It inheres in a formatting object."@en ;
-    cov:clauseNumber "7-6-3-right" ;
+    skos:definition "The formatting property right. It inheres in a formatting object. Sections 7.6.3 and 7.13.2 name this one property."@en ;
+    cov:clauseNumber "7-6-3-right" , "7-13-2-right" ;
     rdfs:comment "Particular: quality. Stereotype: gufo:SubKind. Both facets are asserted: subclass of formatting property, and instance of formatting property type. The value property is inherited from the parent quality."@en .
 
 xslfo:Bottom a owl:Class , gufo:SubKind , xslfo:FormattingPropertyType ;
     rdfs:subClassOf xslfo:FormattingProperty ;
     rdfs:label "bottom"@en ;
-    skos:definition "The formatting property bottom. It inheres in a formatting object."@en ;
-    cov:clauseNumber "7-6-4-bottom" ;
+    skos:definition "The formatting property bottom. It inheres in a formatting object. Sections 7.6.4 and 7.13.3 name this one property."@en ;
+    cov:clauseNumber "7-6-4-bottom" , "7-13-3-bottom" ;
     rdfs:comment "Particular: quality. Stereotype: gufo:SubKind. Both facets are asserted: subclass of formatting property, and instance of formatting property type. The value property is inherited from the parent quality."@en .
 
 xslfo:Left a owl:Class , gufo:SubKind , xslfo:FormattingPropertyType ;
     rdfs:subClassOf xslfo:FormattingProperty ;
     rdfs:label "left"@en ;
-    skos:definition "The formatting property left. It inheres in a formatting object."@en ;
-    cov:clauseNumber "7-6-5-left" ;
+    skos:definition "The formatting property left. It inheres in a formatting object. Sections 7.6.5 and 7.13.4 name this one property."@en ;
+    cov:clauseNumber "7-6-5-left" , "7-13-4-left" ;
     rdfs:comment "Particular: quality. Stereotype: gufo:SubKind. Both facets are asserted: subclass of formatting property, and instance of formatting property type. The value property is inherited from the parent quality."@en .
 
 xslfo:Azimuth a owl:Class , gufo:SubKind , xslfo:FormattingPropertyType ;
@@ -1498,29 +1483,29 @@ xslfo:HyphenationRemainCharacterCount a owl:Class , gufo:SubKind , xslfo:Formatt
 xslfo:MarginTop a owl:Class , gufo:SubKind , xslfo:FormattingPropertyType ;
     rdfs:subClassOf xslfo:FormattingProperty ;
     rdfs:label "margin-top"@en ;
-    skos:definition "The formatting property margin-top. It inheres in a formatting object."@en ;
-    cov:clauseNumber "7-11-1-margin-top" ;
+    skos:definition "The formatting property margin-top. It inheres in a formatting object. Sections 7.11.1 and 7.12.1 name this one property."@en ;
+    cov:clauseNumber "7-11-1-margin-top" , "7-12-1-margin-top" ;
     rdfs:comment "Particular: quality. Stereotype: gufo:SubKind. Both facets are asserted: subclass of formatting property, and instance of formatting property type. The value property is inherited from the parent quality."@en .
 
 xslfo:MarginBottom a owl:Class , gufo:SubKind , xslfo:FormattingPropertyType ;
     rdfs:subClassOf xslfo:FormattingProperty ;
     rdfs:label "margin-bottom"@en ;
-    skos:definition "The formatting property margin-bottom. It inheres in a formatting object."@en ;
-    cov:clauseNumber "7-11-2-margin-bottom" ;
+    skos:definition "The formatting property margin-bottom. It inheres in a formatting object. Sections 7.11.2 and 7.12.2 name this one property."@en ;
+    cov:clauseNumber "7-11-2-margin-bottom" , "7-12-2-margin-bottom" ;
     rdfs:comment "Particular: quality. Stereotype: gufo:SubKind. Both facets are asserted: subclass of formatting property, and instance of formatting property type. The value property is inherited from the parent quality."@en .
 
 xslfo:MarginLeft a owl:Class , gufo:SubKind , xslfo:FormattingPropertyType ;
     rdfs:subClassOf xslfo:FormattingProperty ;
     rdfs:label "margin-left"@en ;
-    skos:definition "The formatting property margin-left. It inheres in a formatting object."@en ;
-    cov:clauseNumber "7-11-3-margin-left" ;
+    skos:definition "The formatting property margin-left. It inheres in a formatting object. Sections 7.11.3 and 7.12.3 name this one property."@en ;
+    cov:clauseNumber "7-11-3-margin-left" , "7-12-3-margin-left" ;
     rdfs:comment "Particular: quality. Stereotype: gufo:SubKind. Both facets are asserted: subclass of formatting property, and instance of formatting property type. The value property is inherited from the parent quality."@en .
 
 xslfo:MarginRight a owl:Class , gufo:SubKind , xslfo:FormattingPropertyType ;
     rdfs:subClassOf xslfo:FormattingProperty ;
     rdfs:label "margin-right"@en ;
-    skos:definition "The formatting property margin-right. It inheres in a formatting object."@en ;
-    cov:clauseNumber "7-11-4-margin-right" ;
+    skos:definition "The formatting property margin-right. It inheres in a formatting object. Sections 7.11.4 and 7.12.4 name this one property."@en ;
+    cov:clauseNumber "7-11-4-margin-right" , "7-12-4-margin-right" ;
     rdfs:comment "Particular: quality. Stereotype: gufo:SubKind. Both facets are asserted: subclass of formatting property, and instance of formatting property type. The value property is inherited from the parent quality."@en .
 
 xslfo:SpaceBefore a owl:Class , gufo:SubKind , xslfo:FormattingPropertyType ;
@@ -1551,34 +1536,6 @@ xslfo:EndIndent a owl:Class , gufo:SubKind , xslfo:FormattingPropertyType ;
     cov:clauseNumber "7-11-8-end-indent" ;
     rdfs:comment "Particular: quality. Stereotype: gufo:SubKind. Both facets are asserted: subclass of formatting property, and instance of formatting property type. The value property is inherited from the parent quality."@en .
 
-xslfo:MarginTopValue a owl:Class , gufo:SubKind , xslfo:FormattingPropertyType ;
-    rdfs:subClassOf xslfo:FormattingProperty ;
-    rdfs:label "margin-top"@en ;
-    skos:definition "The formatting property margin-top. It inheres in a formatting object."@en ;
-    cov:clauseNumber "7-12-1-margin-top" ;
-    rdfs:comment "Particular: quality. Stereotype: gufo:SubKind. Both facets are asserted: subclass of formatting property, and instance of formatting property type. The value property is inherited from the parent quality."@en .
-
-xslfo:MarginBottomValue a owl:Class , gufo:SubKind , xslfo:FormattingPropertyType ;
-    rdfs:subClassOf xslfo:FormattingProperty ;
-    rdfs:label "margin-bottom"@en ;
-    skos:definition "The formatting property margin-bottom. It inheres in a formatting object."@en ;
-    cov:clauseNumber "7-12-2-margin-bottom" ;
-    rdfs:comment "Particular: quality. Stereotype: gufo:SubKind. Both facets are asserted: subclass of formatting property, and instance of formatting property type. The value property is inherited from the parent quality."@en .
-
-xslfo:MarginLeftValue a owl:Class , gufo:SubKind , xslfo:FormattingPropertyType ;
-    rdfs:subClassOf xslfo:FormattingProperty ;
-    rdfs:label "margin-left"@en ;
-    skos:definition "The formatting property margin-left. It inheres in a formatting object."@en ;
-    cov:clauseNumber "7-12-3-margin-left" ;
-    rdfs:comment "Particular: quality. Stereotype: gufo:SubKind. Both facets are asserted: subclass of formatting property, and instance of formatting property type. The value property is inherited from the parent quality."@en .
-
-xslfo:MarginRightValue a owl:Class , gufo:SubKind , xslfo:FormattingPropertyType ;
-    rdfs:subClassOf xslfo:FormattingProperty ;
-    rdfs:label "margin-right"@en ;
-    skos:definition "The formatting property margin-right. It inheres in a formatting object."@en ;
-    cov:clauseNumber "7-12-4-margin-right" ;
-    rdfs:comment "Particular: quality. Stereotype: gufo:SubKind. Both facets are asserted: subclass of formatting property, and instance of formatting property type. The value property is inherited from the parent quality."@en .
-
 xslfo:SpaceEnd a owl:Class , gufo:SubKind , xslfo:FormattingPropertyType ;
     rdfs:subClassOf xslfo:FormattingProperty ;
     rdfs:label "space-end"@en ;
@@ -1591,34 +1548,6 @@ xslfo:SpaceStart a owl:Class , gufo:SubKind , xslfo:FormattingPropertyType ;
     rdfs:label "space-start"@en ;
     skos:definition "The formatting property space-start. It inheres in a formatting object."@en ;
     cov:clauseNumber "7-12-6-space-start" ;
-    rdfs:comment "Particular: quality. Stereotype: gufo:SubKind. Both facets are asserted: subclass of formatting property, and instance of formatting property type. The value property is inherited from the parent quality."@en .
-
-xslfo:TopValue a owl:Class , gufo:SubKind , xslfo:FormattingPropertyType ;
-    rdfs:subClassOf xslfo:FormattingProperty ;
-    rdfs:label "top"@en ;
-    skos:definition "The formatting property top. It inheres in a formatting object."@en ;
-    cov:clauseNumber "7-13-1-top" ;
-    rdfs:comment "Particular: quality. Stereotype: gufo:SubKind. Both facets are asserted: subclass of formatting property, and instance of formatting property type. The value property is inherited from the parent quality."@en .
-
-xslfo:RightValue a owl:Class , gufo:SubKind , xslfo:FormattingPropertyType ;
-    rdfs:subClassOf xslfo:FormattingProperty ;
-    rdfs:label "right"@en ;
-    skos:definition "The formatting property right. It inheres in a formatting object."@en ;
-    cov:clauseNumber "7-13-2-right" ;
-    rdfs:comment "Particular: quality. Stereotype: gufo:SubKind. Both facets are asserted: subclass of formatting property, and instance of formatting property type. The value property is inherited from the parent quality."@en .
-
-xslfo:BottomValue a owl:Class , gufo:SubKind , xslfo:FormattingPropertyType ;
-    rdfs:subClassOf xslfo:FormattingProperty ;
-    rdfs:label "bottom"@en ;
-    skos:definition "The formatting property bottom. It inheres in a formatting object."@en ;
-    cov:clauseNumber "7-13-3-bottom" ;
-    rdfs:comment "Particular: quality. Stereotype: gufo:SubKind. Both facets are asserted: subclass of formatting property, and instance of formatting property type. The value property is inherited from the parent quality."@en .
-
-xslfo:LeftValue a owl:Class , gufo:SubKind , xslfo:FormattingPropertyType ;
-    rdfs:subClassOf xslfo:FormattingProperty ;
-    rdfs:label "left"@en ;
-    skos:definition "The formatting property left. It inheres in a formatting object."@en ;
-    cov:clauseNumber "7-13-4-left" ;
     rdfs:comment "Particular: quality. Stereotype: gufo:SubKind. Both facets are asserted: subclass of formatting property, and instance of formatting property type. The value property is inherited from the parent quality."@en .
 
 xslfo:RelativePosition a owl:Class , gufo:SubKind , xslfo:FormattingPropertyType ;
@@ -2935,6 +2864,36 @@ xslfo:sampleInline a xslfo:Inline ;
 xslfo:sampleFontSize a xslfo:FontSize ;
     gufo:inheresIn xslfo:sampleBlock ;
     xslfo:hasPropertyValue "12pt" .
+
+xslfo:sampleIndexCitationMerge a xslfo:IndexPageCitationList ;
+    rdfs:label "sample index citation with merge"@en .
+
+xslfo:sampleIndexCitationSeparate a xslfo:IndexPageCitationList ;
+    rdfs:label "sample index citation with leave-separate"@en .
+
+xslfo:sampleMergePages a xslfo:MergePagesAcrossIndexKeyReferences ;
+    gufo:inheresIn xslfo:sampleIndexCitationMerge ;
+    xslfo:hasPropertyValue "merge" .
+
+xslfo:sampleLeaveSeparatePages a xslfo:MergePagesAcrossIndexKeyReferences ;
+    gufo:inheresIn xslfo:sampleIndexCitationSeparate ;
+    xslfo:hasPropertyValue "leave-separate" .
+
+xslfo:sampleMergeRanges a xslfo:MergeRangesAcrossIndexKeyReferences ;
+    gufo:inheresIn xslfo:sampleIndexCitationMerge ;
+    xslfo:hasPropertyValue "merge" .
+
+xslfo:sampleLeaveSeparateRanges a xslfo:MergeRangesAcrossIndexKeyReferences ;
+    gufo:inheresIn xslfo:sampleIndexCitationSeparate ;
+    xslfo:hasPropertyValue "leave-separate" .
+
+xslfo:sampleMergeSequential a xslfo:MergeSequentialPageNumbers ;
+    gufo:inheresIn xslfo:sampleIndexCitationMerge ;
+    xslfo:hasPropertyValue "merge" .
+
+xslfo:sampleLeaveSeparateSequential a xslfo:MergeSequentialPageNumbers ;
+    gufo:inheresIn xslfo:sampleIndexCitationSeparate ;
+    xslfo:hasPropertyValue "leave-separate" .
 
 xslfo:sampleFormatting a xslfo:Formatting ;
     rdfs:label "sample formatting run"@en ;
