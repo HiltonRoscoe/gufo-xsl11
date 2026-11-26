@@ -5,5 +5,2641 @@
 @prefix dc: <http://purl.org/dc/elements/1.1/> .
 
 <https://hiltonroscoe.com/ns/gufo/xslfo#coverage> a owl:Ontology ;
-    dc:title "gUFO-XSL 1.1 clause coverage"@en ;
-    rdfs:comment "One registry entry per manifest leaf. No entries yet. Terms are https://hiltonroscoe.com/ns/gufo/coverage#. Not part of the reasoned ontology."@en .
+    dc:title "XSL 1.1 clause coverage"@en ;
+    rdfs:comment "One registry entry per manifest leaf. Not part of the reasoned ontology."@en .
+
+xslfo:Coverage-w3c-recommendation-05-december-2006 a cov:ClauseCoverage ;
+    cov:clauseNumber "w3c-recommendation-05-december-2006" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL has no class for a title, abstract, status heading, or design goal. The recommendation individual carries the edition of 5 December 2006." .
+
+xslfo:Coverage-abstract a cov:ClauseCoverage ;
+    cov:clauseNumber "abstract" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL has no class for a title, abstract, status heading, or design goal. The recommendation individual carries the edition of 5 December 2006." .
+
+xslfo:Coverage-status-of-this-document a cov:ClauseCoverage ;
+    cov:clauseNumber "status-of-this-document" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL has no class for a title, abstract, status heading, or design goal. The recommendation individual carries the edition of 5 December 2006." .
+
+xslfo:Coverage-appendices a cov:ClauseCoverage ;
+    cov:clauseNumber "appendices" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL has no class for a title, abstract, status heading, or design goal. The recommendation individual carries the edition of 5 December 2006." .
+
+xslfo:Coverage-1-introduction-and-overview a cov:ClauseCoverage ;
+    cov:clauseNumber "1-introduction-and-overview" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL has no class for a title, abstract, status heading, or design goal. The recommendation individual carries the edition of 5 December 2006." .
+
+xslfo:Coverage-1-1-1-tree-transformations a cov:ClauseCoverage ;
+    cov:clauseNumber "1-1-1-tree-transformations" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Missing owner: section 2 says tree construction is the bibliographic entry XSL Transformations (XSLT), W3C Recommendation, at the undated address http://www.w3.org/TR/xslt. The gufo-xslt30 spine at fb3db86aef7b8f7ea6243ddba17ce00bbc6c8b53 models XSL Transformations (XSLT) Version 3.0, W3C Recommendation 8 June 2017. Those strings do not name the same edition and date. No repository models the cited edition. This leaf does not declare a template, a pattern, or an XSLT data-model class, and it does not import that ontology." .
+
+xslfo:Coverage-1-1-2-formatting a cov:ClauseCoverage ;
+    cov:clauseNumber "1-1-2-formatting" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:Formatting .
+
+xslfo:Coverage-1-2-1-paging-and-scrolling a cov:ClauseCoverage ;
+    cov:clauseNumber "1-2-1-paging-and-scrolling" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL has no class for a title, abstract, status heading, or design goal. The recommendation individual carries the edition of 5 December 2006." .
+
+xslfo:Coverage-1-2-2-selectors-and-tree-construction a cov:ClauseCoverage ;
+    cov:clauseNumber "1-2-2-selectors-and-tree-construction" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Missing owner: section 2 says tree construction is the bibliographic entry XSL Transformations (XSLT), W3C Recommendation, at the undated address http://www.w3.org/TR/xslt. The gufo-xslt30 spine at fb3db86aef7b8f7ea6243ddba17ce00bbc6c8b53 models XSL Transformations (XSLT) Version 3.0, W3C Recommendation 8 June 2017. Those strings do not name the same edition and date. No repository models the cited edition. This leaf does not declare a template, a pattern, or an XSLT data-model class, and it does not import that ontology." .
+
+xslfo:Coverage-1-2-3-an-extended-page-layout-model a cov:ClauseCoverage ;
+    cov:clauseNumber "1-2-3-an-extended-page-layout-model" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL has no class for a title, abstract, status heading, or design goal. The recommendation individual carries the edition of 5 December 2006." .
+
+xslfo:Coverage-1-2-4-a-comprehensive-area-model a cov:ClauseCoverage ;
+    cov:clauseNumber "1-2-4-a-comprehensive-area-model" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Missing owner: the alignment of DSSSL areas and flow objects is a separate mapping and is not stated. ISO/IEC 10179:1996 is cited. Flow objects stay with that owner." .
+
+xslfo:Coverage-1-2-5-internationalization-and-writing-modes a cov:ClauseCoverage ;
+    cov:clauseNumber "1-2-5-internationalization-and-writing-modes" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL has no class for a title, abstract, status heading, or design goal. The recommendation individual carries the edition of 5 December 2006." .
+
+xslfo:Coverage-1-2-6-linking a cov:ClauseCoverage ;
+    cov:clauseNumber "1-2-6-linking" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL has no class for a title, abstract, status heading, or design goal. The recommendation individual carries the edition of 5 December 2006." .
+
+xslfo:Coverage-2-xsl-transformation a cov:ClauseCoverage ;
+    cov:clauseNumber "2-xsl-transformation" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Missing owner: section 2 says tree construction is the bibliographic entry XSL Transformations (XSLT), W3C Recommendation, at the undated address http://www.w3.org/TR/xslt. The gufo-xslt30 spine at fb3db86aef7b8f7ea6243ddba17ce00bbc6c8b53 models XSL Transformations (XSLT) Version 3.0, W3C Recommendation 8 June 2017. Those strings do not name the same edition and date. No repository models the cited edition. This leaf does not declare a template, a pattern, or an XSLT data-model class, and it does not import that ontology." .
+
+xslfo:Coverage-2-1-tree-construction a cov:ClauseCoverage ;
+    cov:clauseNumber "2-1-tree-construction" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Missing owner: section 2 says tree construction is the bibliographic entry XSL Transformations (XSLT), W3C Recommendation, at the undated address http://www.w3.org/TR/xslt. The gufo-xslt30 spine at fb3db86aef7b8f7ea6243ddba17ce00bbc6c8b53 models XSL Transformations (XSLT) Version 3.0, W3C Recommendation 8 June 2017. Those strings do not name the same edition and date. No repository models the cited edition. This leaf does not declare a template, a pattern, or an XSLT data-model class, and it does not import that ontology." .
+
+xslfo:Coverage-2-2-xsl-namespace a cov:ClauseCoverage ;
+    cov:clauseNumber "2-2-xsl-namespace" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:FormatNamespace .
+
+xslfo:Coverage-3-introduction-to-formatting a cov:ClauseCoverage ;
+    cov:clauseNumber "3-introduction-to-formatting" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: this section states a layout or pagination procedure. OWL 2 DL cannot state that procedure. The formatting objects named in the section are the vocabulary classes." .
+
+xslfo:Coverage-3-1-conceptual-procedure a cov:ClauseCoverage ;
+    cov:clauseNumber "3-1-conceptual-procedure" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: this section states a layout or pagination procedure. OWL 2 DL cannot state that procedure. The formatting objects named in the section are the vocabulary classes." .
+
+xslfo:Coverage-4-area-model a cov:ClauseCoverage ;
+    cov:clauseNumber "4-area-model" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:Area .
+
+xslfo:Coverage-4-1-introduction a cov:ClauseCoverage ;
+    cov:clauseNumber "4-1-introduction" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL cannot state geometric stacking, space resolution, or line building. Area and trait are the vocabulary classes. The alignment of these areas with DSSSL flow objects is a separate mapping and is not stated." .
+
+xslfo:Coverage-4-2-1-area-types a cov:ClauseCoverage ;
+    cov:clauseNumber "4-2-1-area-types" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:Area .
+
+xslfo:Coverage-4-2-2-common-traits a cov:ClauseCoverage ;
+    cov:clauseNumber "4-2-2-common-traits" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:Trait .
+
+xslfo:Coverage-4-2-3-geometric-definitions a cov:ClauseCoverage ;
+    cov:clauseNumber "4-2-3-geometric-definitions" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL cannot state geometric stacking, space resolution, or line building. Area and trait are the vocabulary classes. The alignment of these areas with DSSSL flow objects is a separate mapping and is not stated." .
+
+xslfo:Coverage-4-2-4-tree-ordering a cov:ClauseCoverage ;
+    cov:clauseNumber "4-2-4-tree-ordering" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL cannot state geometric stacking, space resolution, or line building. Area and trait are the vocabulary classes. The alignment of these areas with DSSSL flow objects is a separate mapping and is not stated." .
+
+xslfo:Coverage-4-2-5-stacking-constraints a cov:ClauseCoverage ;
+    cov:clauseNumber "4-2-5-stacking-constraints" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL cannot state geometric stacking, space resolution, or line building. Area and trait are the vocabulary classes. The alignment of these areas with DSSSL flow objects is a separate mapping and is not stated." .
+
+xslfo:Coverage-4-2-6-font-baseline-tables a cov:ClauseCoverage ;
+    cov:clauseNumber "4-2-6-font-baseline-tables" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL cannot state geometric stacking, space resolution, or line building. Area and trait are the vocabulary classes. The alignment of these areas with DSSSL flow objects is a separate mapping and is not stated." .
+
+xslfo:Coverage-4-3-1-space-resolution-rules a cov:ClauseCoverage ;
+    cov:clauseNumber "4-3-1-space-resolution-rules" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL cannot state geometric stacking, space resolution, or line building. Area and trait are the vocabulary classes. The alignment of these areas with DSSSL flow objects is a separate mapping and is not stated." .
+
+xslfo:Coverage-4-3-2-overconstrained-space-specifiers a cov:ClauseCoverage ;
+    cov:clauseNumber "4-3-2-overconstrained-space-specifiers" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL cannot state geometric stacking, space resolution, or line building. Area and trait are the vocabulary classes. The alignment of these areas with DSSSL flow objects is a separate mapping and is not stated." .
+
+xslfo:Coverage-4-4-1-stacked-block-areas a cov:ClauseCoverage ;
+    cov:clauseNumber "4-4-1-stacked-block-areas" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:BlockArea .
+
+xslfo:Coverage-4-4-2-intrusion-adjustments a cov:ClauseCoverage ;
+    cov:clauseNumber "4-4-2-intrusion-adjustments" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL cannot state geometric stacking, space resolution, or line building. Area and trait are the vocabulary classes. The alignment of these areas with DSSSL flow objects is a separate mapping and is not stated." .
+
+xslfo:Coverage-4-5-line-areas a cov:ClauseCoverage ;
+    cov:clauseNumber "4-5-line-areas" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:LineArea .
+
+xslfo:Coverage-4-6-inline-areas a cov:ClauseCoverage ;
+    cov:clauseNumber "4-6-inline-areas" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:InlineArea .
+
+xslfo:Coverage-4-6-1-stacked-inline-areas a cov:ClauseCoverage ;
+    cov:clauseNumber "4-6-1-stacked-inline-areas" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL cannot state geometric stacking, space resolution, or line building. Area and trait are the vocabulary classes. The alignment of these areas with DSSSL flow objects is a separate mapping and is not stated." .
+
+xslfo:Coverage-4-6-2-glyph-areas a cov:ClauseCoverage ;
+    cov:clauseNumber "4-6-2-glyph-areas" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:GlyphArea .
+
+xslfo:Coverage-4-7-1-general-ordering-constraints a cov:ClauseCoverage ;
+    cov:clauseNumber "4-7-1-general-ordering-constraints" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL cannot state geometric stacking, space resolution, or line building. Area and trait are the vocabulary classes. The alignment of these areas with DSSSL flow objects is a separate mapping and is not stated." .
+
+xslfo:Coverage-4-7-2-line-building a cov:ClauseCoverage ;
+    cov:clauseNumber "4-7-2-line-building" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL cannot state geometric stacking, space resolution, or line building. Area and trait are the vocabulary classes. The alignment of these areas with DSSSL flow objects is a separate mapping and is not stated." .
+
+xslfo:Coverage-linebuilding-6 a cov:ClauseCoverage ;
+    cov:clauseNumber "linebuilding-6" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL cannot state geometric stacking, space resolution, or line building. Area and trait are the vocabulary classes. The alignment of these areas with DSSSL flow objects is a separate mapping and is not stated." .
+
+xslfo:Coverage-4-8-keeps-and-breaks a cov:ClauseCoverage ;
+    cov:clauseNumber "4-8-keeps-and-breaks" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL cannot state geometric stacking, space resolution, or line building. Area and trait are the vocabulary classes. The alignment of these areas with DSSSL flow objects is a separate mapping and is not stated." .
+
+xslfo:Coverage-4-9-1-geometry a cov:ClauseCoverage ;
+    cov:clauseNumber "4-9-1-geometry" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL cannot state geometric stacking, space resolution, or line building. Area and trait are the vocabulary classes. The alignment of these areas with DSSSL flow objects is a separate mapping and is not stated." .
+
+xslfo:Coverage-4-9-2-viewport-geometry a cov:ClauseCoverage ;
+    cov:clauseNumber "4-9-2-viewport-geometry" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL cannot state geometric stacking, space resolution, or line building. Area and trait are the vocabulary classes. The alignment of these areas with DSSSL flow objects is a separate mapping and is not stated." .
+
+xslfo:Coverage-4-9-3-visibility a cov:ClauseCoverage ;
+    cov:clauseNumber "4-9-3-visibility" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL cannot state geometric stacking, space resolution, or line building. Area and trait are the vocabulary classes. The alignment of these areas with DSSSL flow objects is a separate mapping and is not stated." .
+
+xslfo:Coverage-4-9-4-border-padding-and-background a cov:ClauseCoverage ;
+    cov:clauseNumber "4-9-4-border-padding-and-background" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL cannot state geometric stacking, space resolution, or line building. Area and trait are the vocabulary classes. The alignment of these areas with DSSSL flow objects is a separate mapping and is not stated." .
+
+xslfo:Coverage-4-9-5-intrinsic-marks a cov:ClauseCoverage ;
+    cov:clauseNumber "4-9-5-intrinsic-marks" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL cannot state geometric stacking, space resolution, or line building. Area and trait are the vocabulary classes. The alignment of these areas with DSSSL flow objects is a separate mapping and is not stated." .
+
+xslfo:Coverage-4-9-6-layering-and-conflict-of-marks a cov:ClauseCoverage ;
+    cov:clauseNumber "4-9-6-layering-and-conflict-of-marks" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL cannot state geometric stacking, space resolution, or line building. Area and trait are the vocabulary classes. The alignment of these areas with DSSSL flow objects is a separate mapping and is not stated." .
+
+xslfo:Coverage-4-10-sample-area-tree a cov:ClauseCoverage ;
+    cov:clauseNumber "4-10-sample-area-tree" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL cannot state geometric stacking, space resolution, or line building. Area and trait are the vocabulary classes. The alignment of these areas with DSSSL flow objects is a separate mapping and is not stated." .
+
+xslfo:Coverage-5-property-refinement-resolution a cov:ClauseCoverage ;
+    cov:clauseNumber "5-property-refinement-resolution" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:RefinementStage .
+
+xslfo:Coverage-5-1-1-specified-values a cov:ClauseCoverage ;
+    cov:clauseNumber "5-1-1-specified-values" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:specifiedValue .
+
+xslfo:Coverage-5-1-2-computed-values a cov:ClauseCoverage ;
+    cov:clauseNumber "5-1-2-computed-values" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:computedValue .
+
+xslfo:Coverage-5-1-3-actual-values a cov:ClauseCoverage ;
+    cov:clauseNumber "5-1-3-actual-values" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:actualValue .
+
+xslfo:Coverage-5-1-4-inheritance a cov:ClauseCoverage ;
+    cov:clauseNumber "5-1-4-inheritance" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL cannot compute property values, expand shorthands, or run the Unicode bidirectional algorithm. Specified, computed, and actual values are individuals of the refinement stage. The arithmetic is not an axiom." .
+
+xslfo:Coverage-5-2-shorthand-expansion a cov:ClauseCoverage ;
+    cov:clauseNumber "5-2-shorthand-expansion" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL cannot compute property values, expand shorthands, or run the Unicode bidirectional algorithm. Specified, computed, and actual values are individuals of the refinement stage. The arithmetic is not an axiom." .
+
+xslfo:Coverage-5-3-1-border-and-padding-properties a cov:ClauseCoverage ;
+    cov:clauseNumber "5-3-1-border-and-padding-properties" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL cannot compute property values, expand shorthands, or run the Unicode bidirectional algorithm. Specified, computed, and actual values are individuals of the refinement stage. The arithmetic is not an axiom." .
+
+xslfo:Coverage-5-3-2-margin-space-and-indent-properties a cov:ClauseCoverage ;
+    cov:clauseNumber "5-3-2-margin-space-and-indent-properties" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL cannot compute property values, expand shorthands, or run the Unicode bidirectional algorithm. Specified, computed, and actual values are individuals of the refinement stage. The arithmetic is not an axiom." .
+
+xslfo:Coverage-5-3-3-height-and-width-properties a cov:ClauseCoverage ;
+    cov:clauseNumber "5-3-3-height-and-width-properties" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL cannot compute property values, expand shorthands, or run the Unicode bidirectional algorithm. Specified, computed, and actual values are individuals of the refinement stage. The arithmetic is not an axiom." .
+
+xslfo:Coverage-5-3-4-overconstrained-geometry a cov:ClauseCoverage ;
+    cov:clauseNumber "5-3-4-overconstrained-geometry" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL cannot compute property values, expand shorthands, or run the Unicode bidirectional algorithm. Specified, computed, and actual values are individuals of the refinement stage. The arithmetic is not an axiom." .
+
+xslfo:Coverage-5-4-1-background-position-horizontal-and-background-position-vertical-properties a cov:ClauseCoverage ;
+    cov:clauseNumber "5-4-1-background-position-horizontal-and-background-position-vertical-properties" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL cannot compute property values, expand shorthands, or run the Unicode bidirectional algorithm. Specified, computed, and actual values are individuals of the refinement stage. The arithmetic is not an axiom." .
+
+xslfo:Coverage-5-4-2-column-number-property a cov:ClauseCoverage ;
+    cov:clauseNumber "5-4-2-column-number-property" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL cannot compute property values, expand shorthands, or run the Unicode bidirectional algorithm. Specified, computed, and actual values are individuals of the refinement stage. The arithmetic is not an axiom." .
+
+xslfo:Coverage-5-4-3-text-align-property a cov:ClauseCoverage ;
+    cov:clauseNumber "5-4-3-text-align-property" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL cannot compute property values, expand shorthands, or run the Unicode bidirectional algorithm. Specified, computed, and actual values are individuals of the refinement stage. The arithmetic is not an axiom." .
+
+xslfo:Coverage-5-4-4-text-align-last-property a cov:ClauseCoverage ;
+    cov:clauseNumber "5-4-4-text-align-last-property" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL cannot compute property values, expand shorthands, or run the Unicode bidirectional algorithm. Specified, computed, and actual values are individuals of the refinement stage. The arithmetic is not an axiom." .
+
+xslfo:Coverage-5-4-5-z-index-property a cov:ClauseCoverage ;
+    cov:clauseNumber "5-4-5-z-index-property" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL cannot compute property values, expand shorthands, or run the Unicode bidirectional algorithm. Specified, computed, and actual values are individuals of the refinement stage. The arithmetic is not an axiom." .
+
+xslfo:Coverage-5-4-6-language-property a cov:ClauseCoverage ;
+    cov:clauseNumber "5-4-6-language-property" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL cannot compute property values, expand shorthands, or run the Unicode bidirectional algorithm. Specified, computed, and actual values are individuals of the refinement stage. The arithmetic is not an axiom." .
+
+xslfo:Coverage-5-5-1-word-spacing-and-letter-spacing-properties a cov:ClauseCoverage ;
+    cov:clauseNumber "5-5-1-word-spacing-and-letter-spacing-properties" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL cannot compute property values, expand shorthands, or run the Unicode bidirectional algorithm. Specified, computed, and actual values are individuals of the refinement stage. The arithmetic is not an axiom." .
+
+xslfo:Coverage-5-5-2-reference-orientation-property a cov:ClauseCoverage ;
+    cov:clauseNumber "5-5-2-reference-orientation-property" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL cannot compute property values, expand shorthands, or run the Unicode bidirectional algorithm. Specified, computed, and actual values are individuals of the refinement stage. The arithmetic is not an axiom." .
+
+xslfo:Coverage-5-5-3-writing-mode-and-direction-properties a cov:ClauseCoverage ;
+    cov:clauseNumber "5-5-3-writing-mode-and-direction-properties" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL cannot compute property values, expand shorthands, or run the Unicode bidirectional algorithm. Specified, computed, and actual values are individuals of the refinement stage. The arithmetic is not an axiom." .
+
+xslfo:Coverage-5-5-4-absolute-position-property a cov:ClauseCoverage ;
+    cov:clauseNumber "5-5-4-absolute-position-property" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL cannot compute property values, expand shorthands, or run the Unicode bidirectional algorithm. Specified, computed, and actual values are individuals of the refinement stage. The arithmetic is not an axiom." .
+
+xslfo:Coverage-5-5-5-relative-position-property a cov:ClauseCoverage ;
+    cov:clauseNumber "5-5-5-relative-position-property" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL cannot compute property values, expand shorthands, or run the Unicode bidirectional algorithm. Specified, computed, and actual values are individuals of the refinement stage. The arithmetic is not an axiom." .
+
+xslfo:Coverage-5-5-6-text-decoration-property a cov:ClauseCoverage ;
+    cov:clauseNumber "5-5-6-text-decoration-property" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL cannot compute property values, expand shorthands, or run the Unicode bidirectional algorithm. Specified, computed, and actual values are individuals of the refinement stage. The arithmetic is not an axiom." .
+
+xslfo:Coverage-5-5-7-font-properties a cov:ClauseCoverage ;
+    cov:clauseNumber "5-5-7-font-properties" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL cannot compute property values, expand shorthands, or run the Unicode bidirectional algorithm. Specified, computed, and actual values are individuals of the refinement stage. The arithmetic is not an axiom." .
+
+xslfo:Coverage-5-6-non-property-based-trait-generation a cov:ClauseCoverage ;
+    cov:clauseNumber "5-6-non-property-based-trait-generation" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL cannot compute property values, expand shorthands, or run the Unicode bidirectional algorithm. Specified, computed, and actual values are individuals of the refinement stage. The arithmetic is not an axiom." .
+
+xslfo:Coverage-5-7-1-text-transform-property a cov:ClauseCoverage ;
+    cov:clauseNumber "5-7-1-text-transform-property" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL cannot compute property values, expand shorthands, or run the Unicode bidirectional algorithm. Specified, computed, and actual values are individuals of the refinement stage. The arithmetic is not an axiom." .
+
+xslfo:Coverage-5-8-unicode-bidi-processing a cov:ClauseCoverage ;
+    cov:clauseNumber "5-8-unicode-bidi-processing" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL cannot compute property values, expand shorthands, or run the Unicode bidirectional algorithm. Specified, computed, and actual values are individuals of the refinement stage. The arithmetic is not an axiom." .
+
+xslfo:Coverage-A a cov:ClauseCoverage ;
+    cov:clauseNumber "A" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:PropertyExpression .
+
+xslfo:Coverage-5-9-1-property-context a cov:ClauseCoverage ;
+    cov:clauseNumber "5-9-1-property-context" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL cannot compute property values, expand shorthands, or run the Unicode bidirectional algorithm. Specified, computed, and actual values are individuals of the refinement stage. The arithmetic is not an axiom." .
+
+xslfo:Coverage-5-9-2-evaluation-order a cov:ClauseCoverage ;
+    cov:clauseNumber "5-9-2-evaluation-order" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL cannot compute property values, expand shorthands, or run the Unicode bidirectional algorithm. Specified, computed, and actual values are individuals of the refinement stage. The arithmetic is not an axiom." .
+
+xslfo:Coverage-section-expression-basics a cov:ClauseCoverage ;
+    cov:clauseNumber "section-expression-basics" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL cannot compute property values, expand shorthands, or run the Unicode bidirectional algorithm. Specified, computed, and actual values are individuals of the refinement stage. The arithmetic is not an axiom." .
+
+xslfo:Coverage-section-function-call a cov:ClauseCoverage ;
+    cov:clauseNumber "section-function-call" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL cannot compute property values, expand shorthands, or run the Unicode bidirectional algorithm. Specified, computed, and actual values are individuals of the refinement stage. The arithmetic is not an axiom." .
+
+xslfo:Coverage-section-numerics a cov:ClauseCoverage ;
+    cov:clauseNumber "section-numerics" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL cannot compute property values, expand shorthands, or run the Unicode bidirectional algorithm. Specified, computed, and actual values are individuals of the refinement stage. The arithmetic is not an axiom." .
+
+xslfo:Coverage-NT-RelativeLength a cov:ClauseCoverage ;
+    cov:clauseNumber "NT-RelativeLength" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL has no class for a title, abstract, status heading, or design goal. The recommendation individual carries the edition of 5 December 2006." .
+
+xslfo:Coverage-NT-UnaryExpr a cov:ClauseCoverage ;
+    cov:clauseNumber "NT-UnaryExpr" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL cannot compute property values, expand shorthands, or run the Unicode bidirectional algorithm. Specified, computed, and actual values are individuals of the refinement stage. The arithmetic is not an axiom." .
+
+xslfo:Coverage-5-9-7-1-percents a cov:ClauseCoverage ;
+    cov:clauseNumber "5-9-7-1-percents" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL cannot compute property values, expand shorthands, or run the Unicode bidirectional algorithm. Specified, computed, and actual values are individuals of the refinement stage. The arithmetic is not an axiom." .
+
+xslfo:Coverage-5-9-7-2-relative-lengths a cov:ClauseCoverage ;
+    cov:clauseNumber "5-9-7-2-relative-lengths" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL cannot compute property values, expand shorthands, or run the Unicode bidirectional algorithm. Specified, computed, and actual values are individuals of the refinement stage. The arithmetic is not an axiom." .
+
+xslfo:Coverage-5-9-8-strings a cov:ClauseCoverage ;
+    cov:clauseNumber "5-9-8-strings" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL cannot compute property values, expand shorthands, or run the Unicode bidirectional algorithm. Specified, computed, and actual values are individuals of the refinement stage. The arithmetic is not an axiom." .
+
+xslfo:Coverage-5-9-9-colors a cov:ClauseCoverage ;
+    cov:clauseNumber "5-9-9-colors" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL cannot compute property values, expand shorthands, or run the Unicode bidirectional algorithm. Specified, computed, and actual values are individuals of the refinement stage. The arithmetic is not an axiom." .
+
+xslfo:Coverage-5-9-10-1-inherit a cov:ClauseCoverage ;
+    cov:clauseNumber "5-9-10-1-inherit" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL cannot compute property values, expand shorthands, or run the Unicode bidirectional algorithm. Specified, computed, and actual values are individuals of the refinement stage. The arithmetic is not an axiom." .
+
+xslfo:Coverage-expression-lexical-structure a cov:ClauseCoverage ;
+    cov:clauseNumber "expression-lexical-structure" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL has no class for a title, abstract, status heading, or design goal. The recommendation individual carries the edition of 5 December 2006." .
+
+xslfo:Coverage-NT-ExprWhitespace a cov:ClauseCoverage ;
+    cov:clauseNumber "NT-ExprWhitespace" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL cannot compute property values, expand shorthands, or run the Unicode bidirectional algorithm. Specified, computed, and actual values are individuals of the refinement stage. The arithmetic is not an axiom." .
+
+xslfo:Coverage-5-9-13-1-pixels a cov:ClauseCoverage ;
+    cov:clauseNumber "5-9-13-1-pixels" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL cannot compute property values, expand shorthands, or run the Unicode bidirectional algorithm. Specified, computed, and actual values are individuals of the refinement stage. The arithmetic is not an axiom." .
+
+xslfo:Coverage-5-10-1-number-functions a cov:ClauseCoverage ;
+    cov:clauseNumber "5-10-1-number-functions" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL cannot compute property values, expand shorthands, or run the Unicode bidirectional algorithm. Specified, computed, and actual values are individuals of the refinement stage. The arithmetic is not an axiom." .
+
+xslfo:Coverage-5-10-2-color-functions a cov:ClauseCoverage ;
+    cov:clauseNumber "5-10-2-color-functions" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL cannot compute property values, expand shorthands, or run the Unicode bidirectional algorithm. Specified, computed, and actual values are individuals of the refinement stage. The arithmetic is not an axiom." .
+
+xslfo:Coverage-5-10-3-font-functions a cov:ClauseCoverage ;
+    cov:clauseNumber "5-10-3-font-functions" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL cannot compute property values, expand shorthands, or run the Unicode bidirectional algorithm. Specified, computed, and actual values are individuals of the refinement stage. The arithmetic is not an axiom." .
+
+xslfo:Coverage-5-10-4-property-value-functions a cov:ClauseCoverage ;
+    cov:clauseNumber "5-10-4-property-value-functions" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL cannot compute property values, expand shorthands, or run the Unicode bidirectional algorithm. Specified, computed, and actual values are individuals of the refinement stage. The arithmetic is not an axiom." .
+
+xslfo:Coverage-5-11-property-datatypes a cov:ClauseCoverage ;
+    cov:clauseNumber "5-11-property-datatypes" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: datatype value spaces need arithmetic and external code tables, including ISO/IEC 10646. OWL 2 DL does not state those tables. The property name remains a formatting-property class." .
+
+xslfo:Coverage-6-formatting-objects a cov:ClauseCoverage ;
+    cov:clauseNumber "6-formatting-objects" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:FormattingObject .
+
+xslfo:Coverage-6-1-introduction-to-formatting-objects a cov:ClauseCoverage ;
+    cov:clauseNumber "6-1-introduction-to-formatting-objects" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:FormattingObject .
+
+xslfo:Coverage-6-1-1-definitions-common-to-many-formatting-objects a cov:ClauseCoverage ;
+    cov:clauseNumber "6-1-1-definitions-common-to-many-formatting-objects" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:FormattingObject .
+
+xslfo:Coverage-6-2-formatting-object-content a cov:ClauseCoverage ;
+    cov:clauseNumber "6-2-formatting-object-content" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:hasFormattingContent .
+
+xslfo:Coverage-6-3-formatting-objects-summary a cov:ClauseCoverage ;
+    cov:clauseNumber "6-3-formatting-objects-summary" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: a summary or index restates the vocabulary and does not add a class. Each formatting object and property is encoded from its definition section." .
+
+xslfo:Coverage-6-4-declarations-and-pagination-and-layout-formatting-objects a cov:ClauseCoverage ;
+    cov:clauseNumber "6-4-declarations-and-pagination-and-layout-formatting-objects" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:PaginationFormattingObject .
+
+xslfo:Coverage-6-4-1-1-page-sequence-masters a cov:ClauseCoverage ;
+    cov:clauseNumber "6-4-1-1-page-sequence-masters" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL does not add a class for a sample document. The formatting objects in the sample are the vocabulary classes." .
+
+xslfo:Coverage-6-4-1-2-page-masters a cov:ClauseCoverage ;
+    cov:clauseNumber "6-4-1-2-page-masters" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: this section states a layout or pagination procedure. OWL 2 DL cannot state that procedure. The formatting objects named in the section are the vocabulary classes." .
+
+xslfo:Coverage-6-4-1-3-page-generation a cov:ClauseCoverage ;
+    cov:clauseNumber "6-4-1-3-page-generation" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: this section states a layout or pagination procedure. OWL 2 DL cannot state that procedure. The formatting objects named in the section are the vocabulary classes." .
+
+xslfo:Coverage-6-4-1-4-flows-and-flow-mapping a cov:ClauseCoverage ;
+    cov:clauseNumber "6-4-1-4-flows-and-flow-mapping" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: this section states a layout or pagination procedure. OWL 2 DL cannot state that procedure. The formatting objects named in the section are the vocabulary classes." .
+
+xslfo:Coverage-6-4-1-5-constraints-on-page-generation a cov:ClauseCoverage ;
+    cov:clauseNumber "6-4-1-5-constraints-on-page-generation" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: this section states a layout or pagination procedure. OWL 2 DL cannot state that procedure. The formatting objects named in the section are the vocabulary classes." .
+
+xslfo:Coverage-6-4-1-6-pagination-tree-structure a cov:ClauseCoverage ;
+    cov:clauseNumber "6-4-1-6-pagination-tree-structure" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: this section states a layout or pagination procedure. OWL 2 DL cannot state that procedure. The formatting objects named in the section are the vocabulary classes." .
+
+xslfo:Coverage-6-4-1-7-1-two-flows-mapping-into-their-own-regions a cov:ClauseCoverage ;
+    cov:clauseNumber "6-4-1-7-1-two-flows-mapping-into-their-own-regions" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: this section states a layout or pagination procedure. OWL 2 DL cannot state that procedure. The formatting objects named in the section are the vocabulary classes." .
+
+xslfo:Coverage-6-4-1-7-2-a-flow-mapping-into-two-regions a cov:ClauseCoverage ;
+    cov:clauseNumber "6-4-1-7-2-a-flow-mapping-into-two-regions" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: this section states a layout or pagination procedure. OWL 2 DL cannot state that procedure. The formatting objects named in the section are the vocabulary classes." .
+
+xslfo:Coverage-6-4-1-7-3-two-flows-mapping-into-a-region a cov:ClauseCoverage ;
+    cov:clauseNumber "6-4-1-7-3-two-flows-mapping-into-a-region" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: this section states a layout or pagination procedure. OWL 2 DL cannot state that procedure. The formatting objects named in the section are the vocabulary classes." .
+
+xslfo:Coverage-6-4-1-7-4-two-flows-mapping-into-two-regions a cov:ClauseCoverage ;
+    cov:clauseNumber "6-4-1-7-4-two-flows-mapping-into-two-regions" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: this section states a layout or pagination procedure. OWL 2 DL cannot state that procedure. The formatting objects named in the section are the vocabulary classes." .
+
+xslfo:Coverage-6-4-2-fo-root a cov:ClauseCoverage ;
+    cov:clauseNumber "6-4-2-fo-root" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:Root .
+
+xslfo:Coverage-6-4-3-fo-declarations a cov:ClauseCoverage ;
+    cov:clauseNumber "6-4-3-fo-declarations" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:Declarations .
+
+xslfo:Coverage-6-4-4-fo-color-profile a cov:ClauseCoverage ;
+    cov:clauseNumber "6-4-4-fo-color-profile" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:ColorProfile .
+
+xslfo:Coverage-6-4-5-fo-page-sequence a cov:ClauseCoverage ;
+    cov:clauseNumber "6-4-5-fo-page-sequence" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:PageSequence .
+
+xslfo:Coverage-6-4-6-fo-page-sequence-wrapper a cov:ClauseCoverage ;
+    cov:clauseNumber "6-4-6-fo-page-sequence-wrapper" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:PageSequenceWrapper .
+
+xslfo:Coverage-6-4-7-fo-layout-master-set a cov:ClauseCoverage ;
+    cov:clauseNumber "6-4-7-fo-layout-master-set" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:LayoutMasterSet .
+
+xslfo:Coverage-6-4-8-fo-page-sequence-master a cov:ClauseCoverage ;
+    cov:clauseNumber "6-4-8-fo-page-sequence-master" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:PageSequenceMaster .
+
+xslfo:Coverage-6-4-9-fo-single-page-master-reference a cov:ClauseCoverage ;
+    cov:clauseNumber "6-4-9-fo-single-page-master-reference" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:SinglePageMasterReference .
+
+xslfo:Coverage-6-4-10-fo-repeatable-page-master-reference a cov:ClauseCoverage ;
+    cov:clauseNumber "6-4-10-fo-repeatable-page-master-reference" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:RepeatablePageMasterReference .
+
+xslfo:Coverage-6-4-11-fo-repeatable-page-master-alternatives a cov:ClauseCoverage ;
+    cov:clauseNumber "6-4-11-fo-repeatable-page-master-alternatives" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:RepeatablePageMasterAlternatives .
+
+xslfo:Coverage-6-4-12-fo-conditional-page-master-reference a cov:ClauseCoverage ;
+    cov:clauseNumber "6-4-12-fo-conditional-page-master-reference" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:ConditionalPageMasterReference .
+
+xslfo:Coverage-6-4-13-fo-simple-page-master a cov:ClauseCoverage ;
+    cov:clauseNumber "6-4-13-fo-simple-page-master" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:SimplePageMaster .
+
+xslfo:Coverage-6-4-14-fo-region-body a cov:ClauseCoverage ;
+    cov:clauseNumber "6-4-14-fo-region-body" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:RegionBody .
+
+xslfo:Coverage-6-4-15-fo-region-before a cov:ClauseCoverage ;
+    cov:clauseNumber "6-4-15-fo-region-before" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:RegionBefore .
+
+xslfo:Coverage-6-4-16-fo-region-after a cov:ClauseCoverage ;
+    cov:clauseNumber "6-4-16-fo-region-after" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:RegionAfter .
+
+xslfo:Coverage-6-4-17-fo-region-start a cov:ClauseCoverage ;
+    cov:clauseNumber "6-4-17-fo-region-start" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:RegionStart .
+
+xslfo:Coverage-6-4-18-fo-region-end a cov:ClauseCoverage ;
+    cov:clauseNumber "6-4-18-fo-region-end" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:RegionEnd .
+
+xslfo:Coverage-6-4-19-fo-flow a cov:ClauseCoverage ;
+    cov:clauseNumber "6-4-19-fo-flow" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:Flow .
+
+xslfo:Coverage-6-4-20-fo-static-content a cov:ClauseCoverage ;
+    cov:clauseNumber "6-4-20-fo-static-content" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:StaticContent .
+
+xslfo:Coverage-6-4-21-fo-title a cov:ClauseCoverage ;
+    cov:clauseNumber "6-4-21-fo-title" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:Title .
+
+xslfo:Coverage-6-4-22-fo-flow-map a cov:ClauseCoverage ;
+    cov:clauseNumber "6-4-22-fo-flow-map" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:FlowMap .
+
+xslfo:Coverage-6-4-23-fo-flow-assignment a cov:ClauseCoverage ;
+    cov:clauseNumber "6-4-23-fo-flow-assignment" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:FlowAssignment .
+
+xslfo:Coverage-6-4-24-fo-flow-source-list a cov:ClauseCoverage ;
+    cov:clauseNumber "6-4-24-fo-flow-source-list" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:FlowSourceList .
+
+xslfo:Coverage-6-4-25-fo-flow-name-specifier a cov:ClauseCoverage ;
+    cov:clauseNumber "6-4-25-fo-flow-name-specifier" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:FlowNameSpecifier .
+
+xslfo:Coverage-6-4-26-fo-flow-target-list a cov:ClauseCoverage ;
+    cov:clauseNumber "6-4-26-fo-flow-target-list" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:FlowTargetList .
+
+xslfo:Coverage-6-4-27-fo-region-name-specifier a cov:ClauseCoverage ;
+    cov:clauseNumber "6-4-27-fo-region-name-specifier" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:RegionNameSpecifier .
+
+xslfo:Coverage-6-5-block-level-formatting-objects a cov:ClauseCoverage ;
+    cov:clauseNumber "6-5-block-level-formatting-objects" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:BlockLevelFormattingObject .
+
+xslfo:Coverage-6-5-1-1-example a cov:ClauseCoverage ;
+    cov:clauseNumber "6-5-1-1-example" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL does not add a class for a sample document. The formatting objects in the sample are the vocabulary classes." .
+
+xslfo:Coverage-6-5-2-fo-block a cov:ClauseCoverage ;
+    cov:clauseNumber "6-5-2-fo-block" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:Block .
+
+xslfo:Coverage-6-5-3-fo-block-container a cov:ClauseCoverage ;
+    cov:clauseNumber "6-5-3-fo-block-container" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:BlockContainer .
+
+xslfo:Coverage-6-6-inline-level-formatting-objects a cov:ClauseCoverage ;
+    cov:clauseNumber "6-6-inline-level-formatting-objects" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:InlineFormattingObject .
+
+xslfo:Coverage-6-6-1-1-1-first-line-of-paragraph-in-small-caps a cov:ClauseCoverage ;
+    cov:clauseNumber "6-6-1-1-1-first-line-of-paragraph-in-small-caps" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL does not add a class for a sample document. The formatting objects in the sample are the vocabulary classes." .
+
+xslfo:Coverage-6-6-1-1-2-figure-with-a-photograph a cov:ClauseCoverage ;
+    cov:clauseNumber "6-6-1-1-2-figure-with-a-photograph" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL does not add a class for a sample document. The formatting objects in the sample are the vocabulary classes." .
+
+xslfo:Coverage-6-6-1-1-3-page-numbering-and-page-number-reference a cov:ClauseCoverage ;
+    cov:clauseNumber "6-6-1-1-3-page-numbering-and-page-number-reference" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL does not add a class for a sample document. The formatting objects in the sample are the vocabulary classes." .
+
+xslfo:Coverage-N13 a cov:ClauseCoverage ;
+    cov:clauseNumber "N13" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL does not add a class for a sample document. The formatting objects in the sample are the vocabulary classes." .
+
+xslfo:Coverage-N43 a cov:ClauseCoverage ;
+    cov:clauseNumber "N43" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:BidiOverride .
+
+xslfo:Coverage-6-6-3-fo-character a cov:ClauseCoverage ;
+    cov:clauseNumber "6-6-3-fo-character" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:Character .
+
+xslfo:Coverage-6-6-4-fo-initial-property-set a cov:ClauseCoverage ;
+    cov:clauseNumber "6-6-4-fo-initial-property-set" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:InitialPropertySet .
+
+xslfo:Coverage-6-6-5-fo-external-graphic a cov:ClauseCoverage ;
+    cov:clauseNumber "6-6-5-fo-external-graphic" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:ExternalGraphic .
+
+xslfo:Coverage-6-6-6-fo-instream-foreign-object a cov:ClauseCoverage ;
+    cov:clauseNumber "6-6-6-fo-instream-foreign-object" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:InstreamForeignObject .
+
+xslfo:Coverage-6-6-7-fo-inline a cov:ClauseCoverage ;
+    cov:clauseNumber "6-6-7-fo-inline" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:Inline .
+
+xslfo:Coverage-6-6-8-fo-inline-container a cov:ClauseCoverage ;
+    cov:clauseNumber "6-6-8-fo-inline-container" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:InlineContainer .
+
+xslfo:Coverage-6-6-9-fo-leader a cov:ClauseCoverage ;
+    cov:clauseNumber "6-6-9-fo-leader" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:Leader .
+
+xslfo:Coverage-6-6-10-fo-page-number a cov:ClauseCoverage ;
+    cov:clauseNumber "6-6-10-fo-page-number" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:PageNumber .
+
+xslfo:Coverage-6-6-11-fo-page-number-citation a cov:ClauseCoverage ;
+    cov:clauseNumber "6-6-11-fo-page-number-citation" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:PageNumberCitation .
+
+xslfo:Coverage-6-6-12-fo-page-number-citation-last a cov:ClauseCoverage ;
+    cov:clauseNumber "6-6-12-fo-page-number-citation-last" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:PageNumberCitationLast .
+
+xslfo:Coverage-6-6-13-fo-folio-prefix a cov:ClauseCoverage ;
+    cov:clauseNumber "6-6-13-fo-folio-prefix" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:FolioPrefix .
+
+xslfo:Coverage-6-6-14-fo-folio-suffix a cov:ClauseCoverage ;
+    cov:clauseNumber "6-6-14-fo-folio-suffix" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:FolioSuffix .
+
+xslfo:Coverage-6-6-15-fo-scaling-value-citation a cov:ClauseCoverage ;
+    cov:clauseNumber "6-6-15-fo-scaling-value-citation" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:ScalingValueCitation .
+
+xslfo:Coverage-6-7-formatting-objects-for-tables a cov:ClauseCoverage ;
+    cov:clauseNumber "6-7-formatting-objects-for-tables" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:TableFormattingObject .
+
+xslfo:Coverage-6-7-1-1-1-simple-table-centered-and-indented a cov:ClauseCoverage ;
+    cov:clauseNumber "6-7-1-1-1-simple-table-centered-and-indented" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL does not add a class for a sample document. The formatting objects in the sample are the vocabulary classes." .
+
+xslfo:Coverage-6-7-1-1-2-simple-table-with-relative-column-width-specifications a cov:ClauseCoverage ;
+    cov:clauseNumber "6-7-1-1-2-simple-table-with-relative-column-width-specifications" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL does not add a class for a sample document. The formatting objects in the sample are the vocabulary classes." .
+
+xslfo:Coverage-6-7-2-fo-table-and-caption a cov:ClauseCoverage ;
+    cov:clauseNumber "6-7-2-fo-table-and-caption" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:TableAndCaption .
+
+xslfo:Coverage-6-7-3-fo-table a cov:ClauseCoverage ;
+    cov:clauseNumber "6-7-3-fo-table" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:Table .
+
+xslfo:Coverage-6-7-4-fo-table-column a cov:ClauseCoverage ;
+    cov:clauseNumber "6-7-4-fo-table-column" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:TableColumn .
+
+xslfo:Coverage-6-7-5-fo-table-caption a cov:ClauseCoverage ;
+    cov:clauseNumber "6-7-5-fo-table-caption" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:TableCaption .
+
+xslfo:Coverage-6-7-6-fo-table-header a cov:ClauseCoverage ;
+    cov:clauseNumber "6-7-6-fo-table-header" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:TableHeader .
+
+xslfo:Coverage-6-7-7-fo-table-footer a cov:ClauseCoverage ;
+    cov:clauseNumber "6-7-7-fo-table-footer" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:TableFooter .
+
+xslfo:Coverage-6-7-8-fo-table-body a cov:ClauseCoverage ;
+    cov:clauseNumber "6-7-8-fo-table-body" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:TableBody .
+
+xslfo:Coverage-6-7-9-fo-table-row a cov:ClauseCoverage ;
+    cov:clauseNumber "6-7-9-fo-table-row" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:TableRow .
+
+xslfo:Coverage-6-7-10-fo-table-cell a cov:ClauseCoverage ;
+    cov:clauseNumber "6-7-10-fo-table-cell" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:TableCell .
+
+xslfo:Coverage-6-8-formatting-objects-for-lists a cov:ClauseCoverage ;
+    cov:clauseNumber "6-8-formatting-objects-for-lists" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:ListFormattingObject .
+
+xslfo:Coverage-6-8-1-1-1-enumerated-list a cov:ClauseCoverage ;
+    cov:clauseNumber "6-8-1-1-1-enumerated-list" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL does not add a class for a sample document. The formatting objects in the sample are the vocabulary classes." .
+
+xslfo:Coverage-6-8-1-1-2-html-style-dl-lists a cov:ClauseCoverage ;
+    cov:clauseNumber "6-8-1-1-2-html-style-dl-lists" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL does not add a class for a sample document. The heading names an HTML element used in that example. That element is not a formatting property. The formatting objects in the sample are the vocabulary classes." .
+
+xslfo:Coverage-6-8-2-fo-list-block a cov:ClauseCoverage ;
+    cov:clauseNumber "6-8-2-fo-list-block" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:ListBlock .
+
+xslfo:Coverage-6-8-3-fo-list-item a cov:ClauseCoverage ;
+    cov:clauseNumber "6-8-3-fo-list-item" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:ListItem .
+
+xslfo:Coverage-6-8-4-fo-list-item-body a cov:ClauseCoverage ;
+    cov:clauseNumber "6-8-4-fo-list-item-body" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:ListItemBody .
+
+xslfo:Coverage-6-8-5-fo-list-item-label a cov:ClauseCoverage ;
+    cov:clauseNumber "6-8-5-fo-list-item-label" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:ListItemLabel .
+
+xslfo:Coverage-6-9-dynamic-effects-link-and-multi-formatting-objects a cov:ClauseCoverage ;
+    cov:clauseNumber "6-9-dynamic-effects-link-and-multi-formatting-objects" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:DynamicFormattingObject .
+
+xslfo:Coverage-6-9-1-1-1-expandable-collapsible-table-of-contents a cov:ClauseCoverage ;
+    cov:clauseNumber "6-9-1-1-1-expandable-collapsible-table-of-contents" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL does not add a class for a sample document. The formatting objects in the sample are the vocabulary classes." .
+
+xslfo:Coverage-N43-xlink-active a cov:ClauseCoverage ;
+    cov:clauseNumber "N43-xlink-active" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL does not add a class for a sample document. The formatting objects in the sample are the vocabulary classes." .
+
+xslfo:Coverage-6-9-2-fo-basic-link a cov:ClauseCoverage ;
+    cov:clauseNumber "6-9-2-fo-basic-link" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:BasicLink .
+
+xslfo:Coverage-6-9-3-fo-multi-switch a cov:ClauseCoverage ;
+    cov:clauseNumber "6-9-3-fo-multi-switch" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:MultiSwitch .
+
+xslfo:Coverage-6-9-4-fo-multi-case a cov:ClauseCoverage ;
+    cov:clauseNumber "6-9-4-fo-multi-case" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:MultiCase .
+
+xslfo:Coverage-6-9-5-fo-multi-toggle a cov:ClauseCoverage ;
+    cov:clauseNumber "6-9-5-fo-multi-toggle" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:MultiToggle .
+
+xslfo:Coverage-6-9-6-fo-multi-properties a cov:ClauseCoverage ;
+    cov:clauseNumber "6-9-6-fo-multi-properties" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:MultiProperties .
+
+xslfo:Coverage-6-9-7-fo-multi-property-set a cov:ClauseCoverage ;
+    cov:clauseNumber "6-9-7-fo-multi-property-set" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:MultiPropertySet .
+
+xslfo:Coverage-6-10-formatting-objects-for-indexing a cov:ClauseCoverage ;
+    cov:clauseNumber "6-10-formatting-objects-for-indexing" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:IndexFormattingObject .
+
+xslfo:Coverage-tower1 a cov:ClauseCoverage ;
+    cov:clauseNumber "tower1" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL does not add a class for a sample document. The formatting objects in the sample are the vocabulary classes." .
+
+xslfo:Coverage-ei2.idx a cov:ClauseCoverage ;
+    cov:clauseNumber "ei2.idx" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL does not add a class for a sample document. The formatting objects in the sample are the vocabulary classes." .
+
+xslfo:Coverage-6-10-1-2-1-merge-pages-across-index-key-references-leave-separate a cov:ClauseCoverage ;
+    cov:clauseNumber "6-10-1-2-1-merge-pages-across-index-key-references-leave-separate" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: this section walks an example of index-page collation for one lexical value. OWL 2 DL cannot state that procedure. The string leave-separate is a lexical value of merge-pages-across-index-key-references, merge-ranges-across-index-key-references, and merge-sequential-page-numbers. It is not a formatting property." .
+
+xslfo:Coverage-6-10-1-2-2-merge-pages-across-index-key-references-merge a cov:ClauseCoverage ;
+    cov:clauseNumber "6-10-1-2-2-merge-pages-across-index-key-references-merge" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: this section walks an example of index-page collation for one lexical value. OWL 2 DL cannot state that procedure. The string merge is a lexical value of merge-pages-across-index-key-references, merge-ranges-across-index-key-references, and merge-sequential-page-numbers. It is not a formatting property." .
+
+xslfo:Coverage-6-10-1-3-example-index a cov:ClauseCoverage ;
+    cov:clauseNumber "6-10-1-3-example-index" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL does not add a class for a sample document. The formatting objects in the sample are the vocabulary classes." .
+
+xslfo:Coverage-6-10-2-fo-index-page-number-prefix a cov:ClauseCoverage ;
+    cov:clauseNumber "6-10-2-fo-index-page-number-prefix" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:IndexPageNumberPrefix .
+
+xslfo:Coverage-6-10-3-fo-index-page-number-suffix a cov:ClauseCoverage ;
+    cov:clauseNumber "6-10-3-fo-index-page-number-suffix" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:IndexPageNumberSuffix .
+
+xslfo:Coverage-6-10-4-fo-index-range-begin a cov:ClauseCoverage ;
+    cov:clauseNumber "6-10-4-fo-index-range-begin" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:IndexRangeBegin .
+
+xslfo:Coverage-6-10-5-fo-index-range-end a cov:ClauseCoverage ;
+    cov:clauseNumber "6-10-5-fo-index-range-end" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:IndexRangeEnd .
+
+xslfo:Coverage-6-10-6-fo-index-key-reference a cov:ClauseCoverage ;
+    cov:clauseNumber "6-10-6-fo-index-key-reference" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:IndexKeyReference .
+
+xslfo:Coverage-6-10-7-fo-index-page-citation-list a cov:ClauseCoverage ;
+    cov:clauseNumber "6-10-7-fo-index-page-citation-list" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:IndexPageCitationList .
+
+xslfo:Coverage-6-10-8-fo-index-page-citation-list-separator a cov:ClauseCoverage ;
+    cov:clauseNumber "6-10-8-fo-index-page-citation-list-separator" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:IndexPageCitationListSeparator .
+
+xslfo:Coverage-6-10-9-fo-index-page-citation-range-separator a cov:ClauseCoverage ;
+    cov:clauseNumber "6-10-9-fo-index-page-citation-range-separator" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:IndexPageCitationRangeSeparator .
+
+xslfo:Coverage-6-11-formatting-objects-for-bookmarks a cov:ClauseCoverage ;
+    cov:clauseNumber "6-11-formatting-objects-for-bookmarks" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:BookmarkFormattingObject .
+
+xslfo:Coverage-6-11-1-fo-bookmark-tree a cov:ClauseCoverage ;
+    cov:clauseNumber "6-11-1-fo-bookmark-tree" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:BookmarkTree .
+
+xslfo:Coverage-6-11-2-fo-bookmark a cov:ClauseCoverage ;
+    cov:clauseNumber "6-11-2-fo-bookmark" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:Bookmark .
+
+xslfo:Coverage-6-11-3-fo-bookmark-title a cov:ClauseCoverage ;
+    cov:clauseNumber "6-11-3-fo-bookmark-title" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:BookmarkTitle .
+
+xslfo:Coverage-6-12-out-of-line-formatting-objects a cov:ClauseCoverage ;
+    cov:clauseNumber "6-12-out-of-line-formatting-objects" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:OutOfLineFormattingObject .
+
+xslfo:Coverage-6-12-1-1-floats a cov:ClauseCoverage ;
+    cov:clauseNumber "6-12-1-1-floats" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL does not add a class for a sample document. The formatting objects in the sample are the vocabulary classes." .
+
+xslfo:Coverage-6-12-1-2-footnotes a cov:ClauseCoverage ;
+    cov:clauseNumber "6-12-1-2-footnotes" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: this section states a layout or pagination procedure. OWL 2 DL cannot state that procedure. The formatting objects named in the section are the vocabulary classes." .
+
+xslfo:Coverage-6-12-1-3-conditional-sub-regions a cov:ClauseCoverage ;
+    cov:clauseNumber "6-12-1-3-conditional-sub-regions" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: this section states a layout or pagination procedure. OWL 2 DL cannot state that procedure. The formatting objects named in the section are the vocabulary classes." .
+
+xslfo:Coverage-6-12-1-4-1-floating-figure a cov:ClauseCoverage ;
+    cov:clauseNumber "6-12-1-4-1-floating-figure" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: this section states a layout or pagination procedure. OWL 2 DL cannot state that procedure. The formatting objects named in the section are the vocabulary classes." .
+
+xslfo:Coverage-6-12-1-4-2-footnote a cov:ClauseCoverage ;
+    cov:clauseNumber "6-12-1-4-2-footnote" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: this section states a layout or pagination procedure. OWL 2 DL cannot state that procedure. The formatting objects named in the section are the vocabulary classes." .
+
+xslfo:Coverage-6-12-2-fo-float a cov:ClauseCoverage ;
+    cov:clauseNumber "6-12-2-fo-float" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:Float .
+
+xslfo:Coverage-6-12-3-fo-footnote a cov:ClauseCoverage ;
+    cov:clauseNumber "6-12-3-fo-footnote" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:Footnote .
+
+xslfo:Coverage-6-12-4-fo-footnote-body a cov:ClauseCoverage ;
+    cov:clauseNumber "6-12-4-fo-footnote-body" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:FootnoteBody .
+
+xslfo:Coverage-6-13-other-formatting-objects a cov:ClauseCoverage ;
+    cov:clauseNumber "6-13-other-formatting-objects" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:OtherFormattingObject .
+
+xslfo:Coverage-6-13-1-1-1-wrapper a cov:ClauseCoverage ;
+    cov:clauseNumber "6-13-1-1-1-wrapper" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL does not add a class for a sample document. The formatting objects in the sample are the vocabulary classes." .
+
+xslfo:Coverage-6-13-1-1-2-table-markers a cov:ClauseCoverage ;
+    cov:clauseNumber "6-13-1-1-2-table-markers" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL does not add a class for a sample document. The formatting objects in the sample are the vocabulary classes." .
+
+xslfo:Coverage-6-13-2-fo-change-bar-begin a cov:ClauseCoverage ;
+    cov:clauseNumber "6-13-2-fo-change-bar-begin" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:ChangeBarBegin .
+
+xslfo:Coverage-6-13-3-fo-change-bar-end a cov:ClauseCoverage ;
+    cov:clauseNumber "6-13-3-fo-change-bar-end" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:ChangeBarEnd .
+
+xslfo:Coverage-6-13-4-fo-wrapper a cov:ClauseCoverage ;
+    cov:clauseNumber "6-13-4-fo-wrapper" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:Wrapper .
+
+xslfo:Coverage-6-13-5-fo-marker a cov:ClauseCoverage ;
+    cov:clauseNumber "6-13-5-fo-marker" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:Marker .
+
+xslfo:Coverage-6-13-6-fo-retrieve-marker a cov:ClauseCoverage ;
+    cov:clauseNumber "6-13-6-fo-retrieve-marker" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:RetrieveMarker .
+
+xslfo:Coverage-6-13-7-fo-retrieve-table-marker a cov:ClauseCoverage ;
+    cov:clauseNumber "6-13-7-fo-retrieve-table-marker" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:RetrieveTableMarker .
+
+xslfo:Coverage-7-formatting-properties a cov:ClauseCoverage ;
+    cov:clauseNumber "7-formatting-properties" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:FormattingProperty .
+
+xslfo:Coverage-7-1-description-of-property-groups a cov:ClauseCoverage ;
+    cov:clauseNumber "7-1-description-of-property-groups" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: this section states a layout or pagination procedure. OWL 2 DL cannot state that procedure. The formatting objects named in the section are the vocabulary classes." .
+
+xslfo:Coverage-7-2-xsl-areas-and-the-css-box-model a cov:ClauseCoverage ;
+    cov:clauseNumber "7-2-xsl-areas-and-the-css-box-model" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: a comparison of areas with CSS boxes is not an OWL subclass. CSS2, as amended by the errata of 2001-04-04, is cited. This ontology does not declare a CSS box class." .
+
+xslfo:Coverage-7-3-reference-rectangle-for-percentage-computations a cov:ClauseCoverage ;
+    cov:clauseNumber "7-3-reference-rectangle-for-percentage-computations" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Missing owner: this leaf names other documents. Their classes stay with those owners. The cited XSLT edition has no repository. The XSLT 3.0 ontology models a different edition and is not imported." .
+
+xslfo:Coverage-7-4-additional-css-datatypes a cov:ClauseCoverage ;
+    cov:clauseNumber "7-4-additional-css-datatypes" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: datatype value spaces need arithmetic and external code tables, including ISO/IEC 10646. OWL 2 DL does not state those tables. The property name remains a formatting-property class." .
+
+xslfo:Coverage-7-5-1-source-document a cov:ClauseCoverage ;
+    cov:clauseNumber "7-5-1-source-document" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:SourceDocument .
+
+xslfo:Coverage-7-5-2-role a cov:ClauseCoverage ;
+    cov:clauseNumber "7-5-2-role" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:Role .
+
+xslfo:Coverage-7-6-1-absolute-position a cov:ClauseCoverage ;
+    cov:clauseNumber "7-6-1-absolute-position" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:AbsolutePosition .
+
+xslfo:Coverage-7-6-2-top a cov:ClauseCoverage ;
+    cov:clauseNumber "7-6-2-top" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:Top .
+
+xslfo:Coverage-7-6-3-right a cov:ClauseCoverage ;
+    cov:clauseNumber "7-6-3-right" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:Right .
+
+xslfo:Coverage-7-6-4-bottom a cov:ClauseCoverage ;
+    cov:clauseNumber "7-6-4-bottom" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:Bottom .
+
+xslfo:Coverage-7-6-5-left a cov:ClauseCoverage ;
+    cov:clauseNumber "7-6-5-left" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:Left .
+
+xslfo:Coverage-7-7-1-azimuth a cov:ClauseCoverage ;
+    cov:clauseNumber "7-7-1-azimuth" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:Azimuth .
+
+xslfo:Coverage-7-7-2-cue-after a cov:ClauseCoverage ;
+    cov:clauseNumber "7-7-2-cue-after" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:CueAfter .
+
+xslfo:Coverage-7-7-3-cue-before a cov:ClauseCoverage ;
+    cov:clauseNumber "7-7-3-cue-before" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:CueBefore .
+
+xslfo:Coverage-7-7-4-elevation a cov:ClauseCoverage ;
+    cov:clauseNumber "7-7-4-elevation" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:Elevation .
+
+xslfo:Coverage-7-7-5-pause-after a cov:ClauseCoverage ;
+    cov:clauseNumber "7-7-5-pause-after" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:PauseAfter .
+
+xslfo:Coverage-7-7-6-pause-before a cov:ClauseCoverage ;
+    cov:clauseNumber "7-7-6-pause-before" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:PauseBefore .
+
+xslfo:Coverage-7-7-7-pitch a cov:ClauseCoverage ;
+    cov:clauseNumber "7-7-7-pitch" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:Pitch .
+
+xslfo:Coverage-7-7-8-pitch-range a cov:ClauseCoverage ;
+    cov:clauseNumber "7-7-8-pitch-range" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:PitchRange .
+
+xslfo:Coverage-7-7-9-play-during a cov:ClauseCoverage ;
+    cov:clauseNumber "7-7-9-play-during" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:PlayDuring .
+
+xslfo:Coverage-7-7-10-richness a cov:ClauseCoverage ;
+    cov:clauseNumber "7-7-10-richness" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:Richness .
+
+xslfo:Coverage-7-7-11-speak a cov:ClauseCoverage ;
+    cov:clauseNumber "7-7-11-speak" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:Speak .
+
+xslfo:Coverage-7-7-12-speak-header a cov:ClauseCoverage ;
+    cov:clauseNumber "7-7-12-speak-header" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:SpeakHeader .
+
+xslfo:Coverage-7-7-13-speak-numeral a cov:ClauseCoverage ;
+    cov:clauseNumber "7-7-13-speak-numeral" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:SpeakNumeral .
+
+xslfo:Coverage-7-7-14-speak-punctuation a cov:ClauseCoverage ;
+    cov:clauseNumber "7-7-14-speak-punctuation" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:SpeakPunctuation .
+
+xslfo:Coverage-7-7-15-speech-rate a cov:ClauseCoverage ;
+    cov:clauseNumber "7-7-15-speech-rate" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:SpeechRate .
+
+xslfo:Coverage-7-7-16-stress a cov:ClauseCoverage ;
+    cov:clauseNumber "7-7-16-stress" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:Stress .
+
+xslfo:Coverage-7-7-17-voice-family a cov:ClauseCoverage ;
+    cov:clauseNumber "7-7-17-voice-family" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:VoiceFamily .
+
+xslfo:Coverage-7-7-18-volume a cov:ClauseCoverage ;
+    cov:clauseNumber "7-7-18-volume" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:Volume .
+
+xslfo:Coverage-7-8-1-background-attachment a cov:ClauseCoverage ;
+    cov:clauseNumber "7-8-1-background-attachment" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:BackgroundAttachment .
+
+xslfo:Coverage-7-8-2-background-color a cov:ClauseCoverage ;
+    cov:clauseNumber "7-8-2-background-color" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:BackgroundColor .
+
+xslfo:Coverage-7-8-3-background-image a cov:ClauseCoverage ;
+    cov:clauseNumber "7-8-3-background-image" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:BackgroundImage .
+
+xslfo:Coverage-7-8-4-background-repeat a cov:ClauseCoverage ;
+    cov:clauseNumber "7-8-4-background-repeat" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:BackgroundRepeat .
+
+xslfo:Coverage-7-8-5-background-position-horizontal a cov:ClauseCoverage ;
+    cov:clauseNumber "7-8-5-background-position-horizontal" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:BackgroundPositionHorizontal .
+
+xslfo:Coverage-7-8-6-background-position-vertical a cov:ClauseCoverage ;
+    cov:clauseNumber "7-8-6-background-position-vertical" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:BackgroundPositionVertical .
+
+xslfo:Coverage-7-8-7-border-before-color a cov:ClauseCoverage ;
+    cov:clauseNumber "7-8-7-border-before-color" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:BorderBeforeColor .
+
+xslfo:Coverage-7-8-8-border-before-style a cov:ClauseCoverage ;
+    cov:clauseNumber "7-8-8-border-before-style" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:BorderBeforeStyle .
+
+xslfo:Coverage-7-8-9-border-before-width a cov:ClauseCoverage ;
+    cov:clauseNumber "7-8-9-border-before-width" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:BorderBeforeWidth .
+
+xslfo:Coverage-7-8-10-border-after-color a cov:ClauseCoverage ;
+    cov:clauseNumber "7-8-10-border-after-color" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:BorderAfterColor .
+
+xslfo:Coverage-7-8-11-border-after-style a cov:ClauseCoverage ;
+    cov:clauseNumber "7-8-11-border-after-style" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:BorderAfterStyle .
+
+xslfo:Coverage-7-8-12-border-after-width a cov:ClauseCoverage ;
+    cov:clauseNumber "7-8-12-border-after-width" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:BorderAfterWidth .
+
+xslfo:Coverage-7-8-13-border-start-color a cov:ClauseCoverage ;
+    cov:clauseNumber "7-8-13-border-start-color" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:BorderStartColor .
+
+xslfo:Coverage-7-8-14-border-start-style a cov:ClauseCoverage ;
+    cov:clauseNumber "7-8-14-border-start-style" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:BorderStartStyle .
+
+xslfo:Coverage-7-8-15-border-start-width a cov:ClauseCoverage ;
+    cov:clauseNumber "7-8-15-border-start-width" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:BorderStartWidth .
+
+xslfo:Coverage-7-8-16-border-end-color a cov:ClauseCoverage ;
+    cov:clauseNumber "7-8-16-border-end-color" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:BorderEndColor .
+
+xslfo:Coverage-7-8-17-border-end-style a cov:ClauseCoverage ;
+    cov:clauseNumber "7-8-17-border-end-style" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:BorderEndStyle .
+
+xslfo:Coverage-7-8-18-border-end-width a cov:ClauseCoverage ;
+    cov:clauseNumber "7-8-18-border-end-width" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:BorderEndWidth .
+
+xslfo:Coverage-7-8-19-border-top-color a cov:ClauseCoverage ;
+    cov:clauseNumber "7-8-19-border-top-color" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:BorderTopColor .
+
+xslfo:Coverage-7-8-20-border-top-style a cov:ClauseCoverage ;
+    cov:clauseNumber "7-8-20-border-top-style" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:BorderTopStyle .
+
+xslfo:Coverage-7-8-21-border-top-width a cov:ClauseCoverage ;
+    cov:clauseNumber "7-8-21-border-top-width" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:BorderTopWidth .
+
+xslfo:Coverage-7-8-22-border-bottom-color a cov:ClauseCoverage ;
+    cov:clauseNumber "7-8-22-border-bottom-color" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:BorderBottomColor .
+
+xslfo:Coverage-7-8-23-border-bottom-style a cov:ClauseCoverage ;
+    cov:clauseNumber "7-8-23-border-bottom-style" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:BorderBottomStyle .
+
+xslfo:Coverage-7-8-24-border-bottom-width a cov:ClauseCoverage ;
+    cov:clauseNumber "7-8-24-border-bottom-width" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:BorderBottomWidth .
+
+xslfo:Coverage-7-8-25-border-left-color a cov:ClauseCoverage ;
+    cov:clauseNumber "7-8-25-border-left-color" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:BorderLeftColor .
+
+xslfo:Coverage-7-8-26-border-left-style a cov:ClauseCoverage ;
+    cov:clauseNumber "7-8-26-border-left-style" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:BorderLeftStyle .
+
+xslfo:Coverage-7-8-27-border-left-width a cov:ClauseCoverage ;
+    cov:clauseNumber "7-8-27-border-left-width" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:BorderLeftWidth .
+
+xslfo:Coverage-7-8-28-border-right-color a cov:ClauseCoverage ;
+    cov:clauseNumber "7-8-28-border-right-color" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:BorderRightColor .
+
+xslfo:Coverage-7-8-29-border-right-style a cov:ClauseCoverage ;
+    cov:clauseNumber "7-8-29-border-right-style" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:BorderRightStyle .
+
+xslfo:Coverage-7-8-30-border-right-width a cov:ClauseCoverage ;
+    cov:clauseNumber "7-8-30-border-right-width" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:BorderRightWidth .
+
+xslfo:Coverage-7-8-31-padding-before a cov:ClauseCoverage ;
+    cov:clauseNumber "7-8-31-padding-before" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:PaddingBefore .
+
+xslfo:Coverage-7-8-32-padding-after a cov:ClauseCoverage ;
+    cov:clauseNumber "7-8-32-padding-after" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:PaddingAfter .
+
+xslfo:Coverage-7-8-33-padding-start a cov:ClauseCoverage ;
+    cov:clauseNumber "7-8-33-padding-start" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:PaddingStart .
+
+xslfo:Coverage-7-8-34-padding-end a cov:ClauseCoverage ;
+    cov:clauseNumber "7-8-34-padding-end" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:PaddingEnd .
+
+xslfo:Coverage-7-8-35-padding-top a cov:ClauseCoverage ;
+    cov:clauseNumber "7-8-35-padding-top" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:PaddingTop .
+
+xslfo:Coverage-7-8-36-padding-bottom a cov:ClauseCoverage ;
+    cov:clauseNumber "7-8-36-padding-bottom" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:PaddingBottom .
+
+xslfo:Coverage-7-8-37-padding-left a cov:ClauseCoverage ;
+    cov:clauseNumber "7-8-37-padding-left" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:PaddingLeft .
+
+xslfo:Coverage-7-8-38-padding-right a cov:ClauseCoverage ;
+    cov:clauseNumber "7-8-38-padding-right" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:PaddingRight .
+
+xslfo:Coverage-7-9-1-fonts-and-font-data a cov:ClauseCoverage ;
+    cov:clauseNumber "7-9-1-fonts-and-font-data" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: this section states a layout or pagination procedure. OWL 2 DL cannot state that procedure. The formatting objects named in the section are the vocabulary classes." .
+
+xslfo:Coverage-7-9-2-font-family a cov:ClauseCoverage ;
+    cov:clauseNumber "7-9-2-font-family" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:FontFamily .
+
+xslfo:Coverage-7-9-3-font-selection-strategy a cov:ClauseCoverage ;
+    cov:clauseNumber "7-9-3-font-selection-strategy" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:FontSelectionStrategy .
+
+xslfo:Coverage-7-9-4-font-size a cov:ClauseCoverage ;
+    cov:clauseNumber "7-9-4-font-size" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:FontSize .
+
+xslfo:Coverage-7-9-5-font-stretch a cov:ClauseCoverage ;
+    cov:clauseNumber "7-9-5-font-stretch" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:FontStretch .
+
+xslfo:Coverage-7-9-6-font-size-adjust a cov:ClauseCoverage ;
+    cov:clauseNumber "7-9-6-font-size-adjust" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:FontSizeAdjust .
+
+xslfo:Coverage-7-9-7-font-style a cov:ClauseCoverage ;
+    cov:clauseNumber "7-9-7-font-style" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:FontStyle .
+
+xslfo:Coverage-7-9-8-font-variant a cov:ClauseCoverage ;
+    cov:clauseNumber "7-9-8-font-variant" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:FontVariant .
+
+xslfo:Coverage-7-9-9-font-weight a cov:ClauseCoverage ;
+    cov:clauseNumber "7-9-9-font-weight" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:FontWeight .
+
+xslfo:Coverage-7-10-1-country a cov:ClauseCoverage ;
+    cov:clauseNumber "7-10-1-country" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:Country .
+
+xslfo:Coverage-7-10-2-language a cov:ClauseCoverage ;
+    cov:clauseNumber "7-10-2-language" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:Language .
+
+xslfo:Coverage-7-10-3-script a cov:ClauseCoverage ;
+    cov:clauseNumber "7-10-3-script" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:Script .
+
+xslfo:Coverage-7-10-4-hyphenate a cov:ClauseCoverage ;
+    cov:clauseNumber "7-10-4-hyphenate" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:Hyphenate .
+
+xslfo:Coverage-7-10-5-hyphenation-character a cov:ClauseCoverage ;
+    cov:clauseNumber "7-10-5-hyphenation-character" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:HyphenationCharacter .
+
+xslfo:Coverage-7-10-6-hyphenation-push-character-count a cov:ClauseCoverage ;
+    cov:clauseNumber "7-10-6-hyphenation-push-character-count" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:HyphenationPushCharacterCount .
+
+xslfo:Coverage-7-10-7-hyphenation-remain-character-count a cov:ClauseCoverage ;
+    cov:clauseNumber "7-10-7-hyphenation-remain-character-count" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:HyphenationRemainCharacterCount .
+
+xslfo:Coverage-7-11-1-margin-top a cov:ClauseCoverage ;
+    cov:clauseNumber "7-11-1-margin-top" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:MarginTop .
+
+xslfo:Coverage-7-11-2-margin-bottom a cov:ClauseCoverage ;
+    cov:clauseNumber "7-11-2-margin-bottom" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:MarginBottom .
+
+xslfo:Coverage-7-11-3-margin-left a cov:ClauseCoverage ;
+    cov:clauseNumber "7-11-3-margin-left" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:MarginLeft .
+
+xslfo:Coverage-7-11-4-margin-right a cov:ClauseCoverage ;
+    cov:clauseNumber "7-11-4-margin-right" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:MarginRight .
+
+xslfo:Coverage-7-11-5-space-before a cov:ClauseCoverage ;
+    cov:clauseNumber "7-11-5-space-before" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:SpaceBefore .
+
+xslfo:Coverage-7-11-6-space-after a cov:ClauseCoverage ;
+    cov:clauseNumber "7-11-6-space-after" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:SpaceAfter .
+
+xslfo:Coverage-7-11-7-start-indent a cov:ClauseCoverage ;
+    cov:clauseNumber "7-11-7-start-indent" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:StartIndent .
+
+xslfo:Coverage-7-11-8-end-indent a cov:ClauseCoverage ;
+    cov:clauseNumber "7-11-8-end-indent" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:EndIndent .
+
+xslfo:Coverage-7-12-1-margin-top a cov:ClauseCoverage ;
+    cov:clauseNumber "7-12-1-margin-top" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:MarginTop .
+
+xslfo:Coverage-7-12-2-margin-bottom a cov:ClauseCoverage ;
+    cov:clauseNumber "7-12-2-margin-bottom" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:MarginBottom .
+
+xslfo:Coverage-7-12-3-margin-left a cov:ClauseCoverage ;
+    cov:clauseNumber "7-12-3-margin-left" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:MarginLeft .
+
+xslfo:Coverage-7-12-4-margin-right a cov:ClauseCoverage ;
+    cov:clauseNumber "7-12-4-margin-right" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:MarginRight .
+
+xslfo:Coverage-7-12-5-space-end a cov:ClauseCoverage ;
+    cov:clauseNumber "7-12-5-space-end" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:SpaceEnd .
+
+xslfo:Coverage-7-12-6-space-start a cov:ClauseCoverage ;
+    cov:clauseNumber "7-12-6-space-start" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:SpaceStart .
+
+xslfo:Coverage-7-13-1-top a cov:ClauseCoverage ;
+    cov:clauseNumber "7-13-1-top" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:Top .
+
+xslfo:Coverage-7-13-2-right a cov:ClauseCoverage ;
+    cov:clauseNumber "7-13-2-right" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:Right .
+
+xslfo:Coverage-7-13-3-bottom a cov:ClauseCoverage ;
+    cov:clauseNumber "7-13-3-bottom" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:Bottom .
+
+xslfo:Coverage-7-13-4-left a cov:ClauseCoverage ;
+    cov:clauseNumber "7-13-4-left" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:Left .
+
+xslfo:Coverage-7-13-5-relative-position a cov:ClauseCoverage ;
+    cov:clauseNumber "7-13-5-relative-position" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:RelativePosition .
+
+xslfo:Coverage-7-14-1-alignment-adjust a cov:ClauseCoverage ;
+    cov:clauseNumber "7-14-1-alignment-adjust" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:AlignmentAdjust .
+
+xslfo:Coverage-7-14-2-alignment-baseline a cov:ClauseCoverage ;
+    cov:clauseNumber "7-14-2-alignment-baseline" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:AlignmentBaseline .
+
+xslfo:Coverage-7-14-3-baseline-shift a cov:ClauseCoverage ;
+    cov:clauseNumber "7-14-3-baseline-shift" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:BaselineShift .
+
+xslfo:Coverage-7-14-4-display-align a cov:ClauseCoverage ;
+    cov:clauseNumber "7-14-4-display-align" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:DisplayAlign .
+
+xslfo:Coverage-7-14-5-dominant-baseline a cov:ClauseCoverage ;
+    cov:clauseNumber "7-14-5-dominant-baseline" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:DominantBaseline .
+
+xslfo:Coverage-7-14-6-relative-align a cov:ClauseCoverage ;
+    cov:clauseNumber "7-14-6-relative-align" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:RelativeAlign .
+
+xslfo:Coverage-7-15-1-allowed-height-scale a cov:ClauseCoverage ;
+    cov:clauseNumber "7-15-1-allowed-height-scale" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:AllowedHeightScale .
+
+xslfo:Coverage-7-15-2-allowed-width-scale a cov:ClauseCoverage ;
+    cov:clauseNumber "7-15-2-allowed-width-scale" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:AllowedWidthScale .
+
+xslfo:Coverage-7-15-3-block-progression-dimension a cov:ClauseCoverage ;
+    cov:clauseNumber "7-15-3-block-progression-dimension" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:BlockProgressionDimension .
+
+xslfo:Coverage-7-15-4-content-height a cov:ClauseCoverage ;
+    cov:clauseNumber "7-15-4-content-height" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:ContentHeight .
+
+xslfo:Coverage-7-15-5-content-width a cov:ClauseCoverage ;
+    cov:clauseNumber "7-15-5-content-width" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:ContentWidth .
+
+xslfo:Coverage-7-15-6-height a cov:ClauseCoverage ;
+    cov:clauseNumber "7-15-6-height" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:Height .
+
+xslfo:Coverage-7-15-7-inline-progression-dimension a cov:ClauseCoverage ;
+    cov:clauseNumber "7-15-7-inline-progression-dimension" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:InlineProgressionDimension .
+
+xslfo:Coverage-7-15-8-max-height a cov:ClauseCoverage ;
+    cov:clauseNumber "7-15-8-max-height" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:MaxHeight .
+
+xslfo:Coverage-7-15-9-max-width a cov:ClauseCoverage ;
+    cov:clauseNumber "7-15-9-max-width" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:MaxWidth .
+
+xslfo:Coverage-7-15-10-min-height a cov:ClauseCoverage ;
+    cov:clauseNumber "7-15-10-min-height" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:MinHeight .
+
+xslfo:Coverage-7-15-11-min-width a cov:ClauseCoverage ;
+    cov:clauseNumber "7-15-11-min-width" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:MinWidth .
+
+xslfo:Coverage-7-15-12-scaling a cov:ClauseCoverage ;
+    cov:clauseNumber "7-15-12-scaling" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:Scaling .
+
+xslfo:Coverage-7-15-13-scaling-method a cov:ClauseCoverage ;
+    cov:clauseNumber "7-15-13-scaling-method" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:ScalingMethod .
+
+xslfo:Coverage-7-15-14-width a cov:ClauseCoverage ;
+    cov:clauseNumber "7-15-14-width" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:Width .
+
+xslfo:Coverage-7-16-1-hyphenation-keep a cov:ClauseCoverage ;
+    cov:clauseNumber "7-16-1-hyphenation-keep" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:HyphenationKeep .
+
+xslfo:Coverage-7-16-2-hyphenation-ladder-count a cov:ClauseCoverage ;
+    cov:clauseNumber "7-16-2-hyphenation-ladder-count" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:HyphenationLadderCount .
+
+xslfo:Coverage-7-16-3-last-line-end-indent a cov:ClauseCoverage ;
+    cov:clauseNumber "7-16-3-last-line-end-indent" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:LastLineEndIndent .
+
+xslfo:Coverage-7-16-4-line-height a cov:ClauseCoverage ;
+    cov:clauseNumber "7-16-4-line-height" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:LineHeight .
+
+xslfo:Coverage-7-16-5-line-height-shift-adjustment a cov:ClauseCoverage ;
+    cov:clauseNumber "7-16-5-line-height-shift-adjustment" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:LineHeightShiftAdjustment .
+
+xslfo:Coverage-7-16-6-line-stacking-strategy a cov:ClauseCoverage ;
+    cov:clauseNumber "7-16-6-line-stacking-strategy" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:LineStackingStrategy .
+
+xslfo:Coverage-7-16-7-linefeed-treatment a cov:ClauseCoverage ;
+    cov:clauseNumber "7-16-7-linefeed-treatment" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:LinefeedTreatment .
+
+xslfo:Coverage-7-16-8-white-space-treatment a cov:ClauseCoverage ;
+    cov:clauseNumber "7-16-8-white-space-treatment" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:WhiteSpaceTreatment .
+
+xslfo:Coverage-7-16-9-text-align a cov:ClauseCoverage ;
+    cov:clauseNumber "7-16-9-text-align" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:TextAlign .
+
+xslfo:Coverage-7-16-10-text-align-last a cov:ClauseCoverage ;
+    cov:clauseNumber "7-16-10-text-align-last" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:TextAlignLast .
+
+xslfo:Coverage-7-16-11-text-indent a cov:ClauseCoverage ;
+    cov:clauseNumber "7-16-11-text-indent" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:TextIndent .
+
+xslfo:Coverage-7-16-12-white-space-collapse a cov:ClauseCoverage ;
+    cov:clauseNumber "7-16-12-white-space-collapse" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:WhiteSpaceCollapse .
+
+xslfo:Coverage-7-16-13-wrap-option a cov:ClauseCoverage ;
+    cov:clauseNumber "7-16-13-wrap-option" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:WrapOption .
+
+xslfo:Coverage-7-17-1-character a cov:ClauseCoverage ;
+    cov:clauseNumber "7-17-1-character" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:CharacterProperty .
+
+xslfo:Coverage-7-17-2-letter-spacing a cov:ClauseCoverage ;
+    cov:clauseNumber "7-17-2-letter-spacing" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:LetterSpacing .
+
+xslfo:Coverage-7-17-3-suppress-at-line-break a cov:ClauseCoverage ;
+    cov:clauseNumber "7-17-3-suppress-at-line-break" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:SuppressAtLineBreak .
+
+xslfo:Coverage-7-17-4-text-decoration a cov:ClauseCoverage ;
+    cov:clauseNumber "7-17-4-text-decoration" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:TextDecoration .
+
+xslfo:Coverage-7-17-5-text-shadow a cov:ClauseCoverage ;
+    cov:clauseNumber "7-17-5-text-shadow" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:TextShadow .
+
+xslfo:Coverage-7-17-6-text-transform a cov:ClauseCoverage ;
+    cov:clauseNumber "7-17-6-text-transform" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:TextTransform .
+
+xslfo:Coverage-7-17-7-treat-as-word-space a cov:ClauseCoverage ;
+    cov:clauseNumber "7-17-7-treat-as-word-space" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:TreatAsWordSpace .
+
+xslfo:Coverage-7-17-8-word-spacing a cov:ClauseCoverage ;
+    cov:clauseNumber "7-17-8-word-spacing" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:WordSpacing .
+
+xslfo:Coverage-7-18-1-color a cov:ClauseCoverage ;
+    cov:clauseNumber "7-18-1-color" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:Color .
+
+xslfo:Coverage-7-18-2-color-profile-name a cov:ClauseCoverage ;
+    cov:clauseNumber "7-18-2-color-profile-name" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:ColorProfileName .
+
+xslfo:Coverage-7-18-3-rendering-intent a cov:ClauseCoverage ;
+    cov:clauseNumber "7-18-3-rendering-intent" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:RenderingIntent .
+
+xslfo:Coverage-7-19-1-clear a cov:ClauseCoverage ;
+    cov:clauseNumber "7-19-1-clear" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:Clear .
+
+xslfo:Coverage-7-19-2-float a cov:ClauseCoverage ;
+    cov:clauseNumber "7-19-2-float" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:FloatProperty .
+
+xslfo:Coverage-7-19-3-intrusion-displace a cov:ClauseCoverage ;
+    cov:clauseNumber "7-19-3-intrusion-displace" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:IntrusionDisplace .
+
+xslfo:Coverage-7-20-1-break-after a cov:ClauseCoverage ;
+    cov:clauseNumber "7-20-1-break-after" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:BreakAfter .
+
+xslfo:Coverage-7-20-2-break-before a cov:ClauseCoverage ;
+    cov:clauseNumber "7-20-2-break-before" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:BreakBefore .
+
+xslfo:Coverage-7-20-3-keep-together a cov:ClauseCoverage ;
+    cov:clauseNumber "7-20-3-keep-together" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:KeepTogether .
+
+xslfo:Coverage-7-20-4-keep-with-next a cov:ClauseCoverage ;
+    cov:clauseNumber "7-20-4-keep-with-next" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:KeepWithNext .
+
+xslfo:Coverage-7-20-5-keep-with-previous a cov:ClauseCoverage ;
+    cov:clauseNumber "7-20-5-keep-with-previous" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:KeepWithPrevious .
+
+xslfo:Coverage-7-20-6-orphans a cov:ClauseCoverage ;
+    cov:clauseNumber "7-20-6-orphans" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:Orphans .
+
+xslfo:Coverage-7-20-7-widows a cov:ClauseCoverage ;
+    cov:clauseNumber "7-20-7-widows" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:Widows .
+
+xslfo:Coverage-7-21-1-clip a cov:ClauseCoverage ;
+    cov:clauseNumber "7-21-1-clip" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:Clip .
+
+xslfo:Coverage-7-21-2-overflow a cov:ClauseCoverage ;
+    cov:clauseNumber "7-21-2-overflow" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:Overflow .
+
+xslfo:Coverage-7-21-3-reference-orientation a cov:ClauseCoverage ;
+    cov:clauseNumber "7-21-3-reference-orientation" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:ReferenceOrientation .
+
+xslfo:Coverage-7-21-4-span a cov:ClauseCoverage ;
+    cov:clauseNumber "7-21-4-span" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:Span .
+
+xslfo:Coverage-7-22-1-leader-alignment a cov:ClauseCoverage ;
+    cov:clauseNumber "7-22-1-leader-alignment" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:LeaderAlignment .
+
+xslfo:Coverage-7-22-2-leader-pattern a cov:ClauseCoverage ;
+    cov:clauseNumber "7-22-2-leader-pattern" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:LeaderPattern .
+
+xslfo:Coverage-7-22-3-leader-pattern-width a cov:ClauseCoverage ;
+    cov:clauseNumber "7-22-3-leader-pattern-width" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:LeaderPatternWidth .
+
+xslfo:Coverage-7-22-4-leader-length a cov:ClauseCoverage ;
+    cov:clauseNumber "7-22-4-leader-length" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:LeaderLength .
+
+xslfo:Coverage-7-22-5-rule-style a cov:ClauseCoverage ;
+    cov:clauseNumber "7-22-5-rule-style" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:RuleStyle .
+
+xslfo:Coverage-7-22-6-rule-thickness a cov:ClauseCoverage ;
+    cov:clauseNumber "7-22-6-rule-thickness" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:RuleThickness .
+
+xslfo:Coverage-7-23-1-active-state a cov:ClauseCoverage ;
+    cov:clauseNumber "7-23-1-active-state" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:ActiveState .
+
+xslfo:Coverage-7-23-2-auto-restore a cov:ClauseCoverage ;
+    cov:clauseNumber "7-23-2-auto-restore" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:AutoRestore .
+
+xslfo:Coverage-7-23-3-case-name a cov:ClauseCoverage ;
+    cov:clauseNumber "7-23-3-case-name" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:CaseName .
+
+xslfo:Coverage-7-23-4-case-title a cov:ClauseCoverage ;
+    cov:clauseNumber "7-23-4-case-title" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:CaseTitle .
+
+xslfo:Coverage-7-23-5-destination-placement-offset a cov:ClauseCoverage ;
+    cov:clauseNumber "7-23-5-destination-placement-offset" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:DestinationPlacementOffset .
+
+xslfo:Coverage-7-23-6-external-destination a cov:ClauseCoverage ;
+    cov:clauseNumber "7-23-6-external-destination" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:ExternalDestination .
+
+xslfo:Coverage-7-23-7-indicate-destination a cov:ClauseCoverage ;
+    cov:clauseNumber "7-23-7-indicate-destination" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:IndicateDestination .
+
+xslfo:Coverage-7-23-8-internal-destination a cov:ClauseCoverage ;
+    cov:clauseNumber "7-23-8-internal-destination" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:InternalDestination .
+
+xslfo:Coverage-7-23-9-show-destination a cov:ClauseCoverage ;
+    cov:clauseNumber "7-23-9-show-destination" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:ShowDestination .
+
+xslfo:Coverage-7-23-10-starting-state a cov:ClauseCoverage ;
+    cov:clauseNumber "7-23-10-starting-state" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:StartingState .
+
+xslfo:Coverage-7-23-11-switch-to a cov:ClauseCoverage ;
+    cov:clauseNumber "7-23-11-switch-to" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:SwitchTo .
+
+xslfo:Coverage-7-23-12-target-presentation-context a cov:ClauseCoverage ;
+    cov:clauseNumber "7-23-12-target-presentation-context" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:TargetPresentationContext .
+
+xslfo:Coverage-7-23-13-target-processing-context a cov:ClauseCoverage ;
+    cov:clauseNumber "7-23-13-target-processing-context" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:TargetProcessingContext .
+
+xslfo:Coverage-7-23-14-target-stylesheet a cov:ClauseCoverage ;
+    cov:clauseNumber "7-23-14-target-stylesheet" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:TargetStylesheet .
+
+xslfo:Coverage-7-24-1-index-class a cov:ClauseCoverage ;
+    cov:clauseNumber "7-24-1-index-class" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:IndexClass .
+
+xslfo:Coverage-7-24-2-index-key a cov:ClauseCoverage ;
+    cov:clauseNumber "7-24-2-index-key" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:IndexKey .
+
+xslfo:Coverage-7-24-3-page-number-treatment a cov:ClauseCoverage ;
+    cov:clauseNumber "7-24-3-page-number-treatment" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:PageNumberTreatment .
+
+xslfo:Coverage-7-24-4-merge-ranges-across-index-key-references a cov:ClauseCoverage ;
+    cov:clauseNumber "7-24-4-merge-ranges-across-index-key-references" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:MergeRangesAcrossIndexKeyReferences .
+
+xslfo:Coverage-7-24-5-merge-sequential-page-numbers a cov:ClauseCoverage ;
+    cov:clauseNumber "7-24-5-merge-sequential-page-numbers" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:MergeSequentialPageNumbers .
+
+xslfo:Coverage-7-24-6-merge-pages-across-index-key-references a cov:ClauseCoverage ;
+    cov:clauseNumber "7-24-6-merge-pages-across-index-key-references" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:MergePagesAcrossIndexKeyReferences .
+
+xslfo:Coverage-7-24-7-ref-index-key a cov:ClauseCoverage ;
+    cov:clauseNumber "7-24-7-ref-index-key" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:RefIndexKey .
+
+xslfo:Coverage-7-25-1-marker-class-name a cov:ClauseCoverage ;
+    cov:clauseNumber "7-25-1-marker-class-name" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:MarkerClassName .
+
+xslfo:Coverage-7-25-2-retrieve-boundary-within-table a cov:ClauseCoverage ;
+    cov:clauseNumber "7-25-2-retrieve-boundary-within-table" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:RetrieveBoundaryWithinTable .
+
+xslfo:Coverage-7-25-3-retrieve-class-name a cov:ClauseCoverage ;
+    cov:clauseNumber "7-25-3-retrieve-class-name" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:RetrieveClassName .
+
+xslfo:Coverage-7-25-4-retrieve-position a cov:ClauseCoverage ;
+    cov:clauseNumber "7-25-4-retrieve-position" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:RetrievePosition .
+
+xslfo:Coverage-7-25-5-retrieve-boundary a cov:ClauseCoverage ;
+    cov:clauseNumber "7-25-5-retrieve-boundary" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:RetrieveBoundary .
+
+xslfo:Coverage-7-25-6-retrieve-position-within-table a cov:ClauseCoverage ;
+    cov:clauseNumber "7-25-6-retrieve-position-within-table" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:RetrievePositionWithinTable .
+
+xslfo:Coverage-7-26-1-format a cov:ClauseCoverage ;
+    cov:clauseNumber "7-26-1-format" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:Format .
+
+xslfo:Coverage-7-26-2-grouping-separator a cov:ClauseCoverage ;
+    cov:clauseNumber "7-26-2-grouping-separator" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:GroupingSeparator .
+
+xslfo:Coverage-7-26-3-grouping-size a cov:ClauseCoverage ;
+    cov:clauseNumber "7-26-3-grouping-size" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:GroupingSize .
+
+xslfo:Coverage-7-26-4-letter-value a cov:ClauseCoverage ;
+    cov:clauseNumber "7-26-4-letter-value" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:LetterValue .
+
+xslfo:Coverage-7-27-1-blank-or-not-blank a cov:ClauseCoverage ;
+    cov:clauseNumber "7-27-1-blank-or-not-blank" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:BlankOrNotBlank .
+
+xslfo:Coverage-7-27-2-column-count a cov:ClauseCoverage ;
+    cov:clauseNumber "7-27-2-column-count" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:ColumnCount .
+
+xslfo:Coverage-7-27-3-column-gap a cov:ClauseCoverage ;
+    cov:clauseNumber "7-27-3-column-gap" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:ColumnGap .
+
+xslfo:Coverage-7-27-4-extent a cov:ClauseCoverage ;
+    cov:clauseNumber "7-27-4-extent" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:Extent .
+
+xslfo:Coverage-7-27-5-flow-name a cov:ClauseCoverage ;
+    cov:clauseNumber "7-27-5-flow-name" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:FlowName .
+
+xslfo:Coverage-7-27-6-force-page-count a cov:ClauseCoverage ;
+    cov:clauseNumber "7-27-6-force-page-count" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:ForcePageCount .
+
+xslfo:Coverage-7-27-7-initial-page-number a cov:ClauseCoverage ;
+    cov:clauseNumber "7-27-7-initial-page-number" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:InitialPageNumber .
+
+xslfo:Coverage-7-27-8-master-name a cov:ClauseCoverage ;
+    cov:clauseNumber "7-27-8-master-name" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:MasterName .
+
+xslfo:Coverage-7-27-9-master-reference a cov:ClauseCoverage ;
+    cov:clauseNumber "7-27-9-master-reference" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:MasterReference .
+
+xslfo:Coverage-7-27-10-maximum-repeats a cov:ClauseCoverage ;
+    cov:clauseNumber "7-27-10-maximum-repeats" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:MaximumRepeats .
+
+xslfo:Coverage-7-27-11-media-usage a cov:ClauseCoverage ;
+    cov:clauseNumber "7-27-11-media-usage" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:MediaUsage .
+
+xslfo:Coverage-7-27-12-odd-or-even a cov:ClauseCoverage ;
+    cov:clauseNumber "7-27-12-odd-or-even" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:OddOrEven .
+
+xslfo:Coverage-7-27-13-page-height a cov:ClauseCoverage ;
+    cov:clauseNumber "7-27-13-page-height" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:PageHeight .
+
+xslfo:Coverage-7-27-14-page-position a cov:ClauseCoverage ;
+    cov:clauseNumber "7-27-14-page-position" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:PagePosition .
+
+xslfo:Coverage-7-27-15-page-width a cov:ClauseCoverage ;
+    cov:clauseNumber "7-27-15-page-width" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:PageWidth .
+
+xslfo:Coverage-7-27-16-precedence a cov:ClauseCoverage ;
+    cov:clauseNumber "7-27-16-precedence" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:Precedence .
+
+xslfo:Coverage-7-27-17-region-name a cov:ClauseCoverage ;
+    cov:clauseNumber "7-27-17-region-name" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:RegionName .
+
+xslfo:Coverage-7-27-18-flow-map-name a cov:ClauseCoverage ;
+    cov:clauseNumber "7-27-18-flow-map-name" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:FlowMapName .
+
+xslfo:Coverage-7-27-19-flow-map-reference a cov:ClauseCoverage ;
+    cov:clauseNumber "7-27-19-flow-map-reference" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:FlowMapReference .
+
+xslfo:Coverage-7-27-20-flow-name-reference a cov:ClauseCoverage ;
+    cov:clauseNumber "7-27-20-flow-name-reference" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:FlowNameReference .
+
+xslfo:Coverage-7-27-21-region-name-reference a cov:ClauseCoverage ;
+    cov:clauseNumber "7-27-21-region-name-reference" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:RegionNameReference .
+
+xslfo:Coverage-7-28-1-border-after-precedence a cov:ClauseCoverage ;
+    cov:clauseNumber "7-28-1-border-after-precedence" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:BorderAfterPrecedence .
+
+xslfo:Coverage-7-28-2-border-before-precedence a cov:ClauseCoverage ;
+    cov:clauseNumber "7-28-2-border-before-precedence" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:BorderBeforePrecedence .
+
+xslfo:Coverage-7-28-3-border-collapse a cov:ClauseCoverage ;
+    cov:clauseNumber "7-28-3-border-collapse" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:BorderCollapse .
+
+xslfo:Coverage-7-28-4-border-end-precedence a cov:ClauseCoverage ;
+    cov:clauseNumber "7-28-4-border-end-precedence" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:BorderEndPrecedence .
+
+xslfo:Coverage-7-28-5-border-separation a cov:ClauseCoverage ;
+    cov:clauseNumber "7-28-5-border-separation" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:BorderSeparation .
+
+xslfo:Coverage-7-28-6-border-start-precedence a cov:ClauseCoverage ;
+    cov:clauseNumber "7-28-6-border-start-precedence" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:BorderStartPrecedence .
+
+xslfo:Coverage-7-28-7-caption-side a cov:ClauseCoverage ;
+    cov:clauseNumber "7-28-7-caption-side" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:CaptionSide .
+
+xslfo:Coverage-7-28-8-column-number a cov:ClauseCoverage ;
+    cov:clauseNumber "7-28-8-column-number" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:ColumnNumber .
+
+xslfo:Coverage-7-28-9-column-width a cov:ClauseCoverage ;
+    cov:clauseNumber "7-28-9-column-width" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:ColumnWidth .
+
+xslfo:Coverage-7-28-10-empty-cells a cov:ClauseCoverage ;
+    cov:clauseNumber "7-28-10-empty-cells" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:EmptyCells .
+
+xslfo:Coverage-7-28-11-ends-row a cov:ClauseCoverage ;
+    cov:clauseNumber "7-28-11-ends-row" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:EndsRow .
+
+xslfo:Coverage-7-28-12-number-columns-repeated a cov:ClauseCoverage ;
+    cov:clauseNumber "7-28-12-number-columns-repeated" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:NumberColumnsRepeated .
+
+xslfo:Coverage-7-28-13-number-columns-spanned a cov:ClauseCoverage ;
+    cov:clauseNumber "7-28-13-number-columns-spanned" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:NumberColumnsSpanned .
+
+xslfo:Coverage-7-28-14-number-rows-spanned a cov:ClauseCoverage ;
+    cov:clauseNumber "7-28-14-number-rows-spanned" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:NumberRowsSpanned .
+
+xslfo:Coverage-7-28-15-starts-row a cov:ClauseCoverage ;
+    cov:clauseNumber "7-28-15-starts-row" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:StartsRow .
+
+xslfo:Coverage-7-28-16-table-layout a cov:ClauseCoverage ;
+    cov:clauseNumber "7-28-16-table-layout" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:TableLayout .
+
+xslfo:Coverage-7-28-17-table-omit-footer-at-break a cov:ClauseCoverage ;
+    cov:clauseNumber "7-28-17-table-omit-footer-at-break" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:TableOmitFooterAtBreak .
+
+xslfo:Coverage-7-28-18-table-omit-header-at-break a cov:ClauseCoverage ;
+    cov:clauseNumber "7-28-18-table-omit-header-at-break" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:TableOmitHeaderAtBreak .
+
+xslfo:Coverage-7-29-1-direction a cov:ClauseCoverage ;
+    cov:clauseNumber "7-29-1-direction" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:Direction .
+
+xslfo:Coverage-7-29-2-glyph-orientation-horizontal a cov:ClauseCoverage ;
+    cov:clauseNumber "7-29-2-glyph-orientation-horizontal" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:GlyphOrientationHorizontal .
+
+xslfo:Coverage-7-29-3-glyph-orientation-vertical a cov:ClauseCoverage ;
+    cov:clauseNumber "7-29-3-glyph-orientation-vertical" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:GlyphOrientationVertical .
+
+xslfo:Coverage-7-29-4-text-altitude a cov:ClauseCoverage ;
+    cov:clauseNumber "7-29-4-text-altitude" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:TextAltitude .
+
+xslfo:Coverage-7-29-5-text-depth a cov:ClauseCoverage ;
+    cov:clauseNumber "7-29-5-text-depth" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:TextDepth .
+
+xslfo:Coverage-7-29-6-unicode-bidi a cov:ClauseCoverage ;
+    cov:clauseNumber "7-29-6-unicode-bidi" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:UnicodeBidi .
+
+xslfo:Coverage-7-29-7-writing-mode a cov:ClauseCoverage ;
+    cov:clauseNumber "7-29-7-writing-mode" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:WritingMode .
+
+xslfo:Coverage-7-30-1-change-bar-class a cov:ClauseCoverage ;
+    cov:clauseNumber "7-30-1-change-bar-class" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:ChangeBarClass .
+
+xslfo:Coverage-7-30-2-change-bar-color a cov:ClauseCoverage ;
+    cov:clauseNumber "7-30-2-change-bar-color" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:ChangeBarColor .
+
+xslfo:Coverage-7-30-3-change-bar-offset a cov:ClauseCoverage ;
+    cov:clauseNumber "7-30-3-change-bar-offset" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:ChangeBarOffset .
+
+xslfo:Coverage-7-30-4-change-bar-placement a cov:ClauseCoverage ;
+    cov:clauseNumber "7-30-4-change-bar-placement" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:ChangeBarPlacement .
+
+xslfo:Coverage-7-30-5-change-bar-style a cov:ClauseCoverage ;
+    cov:clauseNumber "7-30-5-change-bar-style" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:ChangeBarStyle .
+
+xslfo:Coverage-7-30-6-change-bar-width a cov:ClauseCoverage ;
+    cov:clauseNumber "7-30-6-change-bar-width" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:ChangeBarWidth .
+
+xslfo:Coverage-7-30-7-content-type a cov:ClauseCoverage ;
+    cov:clauseNumber "7-30-7-content-type" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:ContentType .
+
+xslfo:Coverage-7-30-8-id a cov:ClauseCoverage ;
+    cov:clauseNumber "7-30-8-id" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:Id .
+
+xslfo:Coverage-7-30-9-intrinsic-scale-value a cov:ClauseCoverage ;
+    cov:clauseNumber "7-30-9-intrinsic-scale-value" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:IntrinsicScaleValue .
+
+xslfo:Coverage-7-30-10-page-citation-strategy a cov:ClauseCoverage ;
+    cov:clauseNumber "7-30-10-page-citation-strategy" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:PageCitationStrategy .
+
+xslfo:Coverage-7-30-11-provisional-label-separation a cov:ClauseCoverage ;
+    cov:clauseNumber "7-30-11-provisional-label-separation" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:ProvisionalLabelSeparation .
+
+xslfo:Coverage-7-30-12-provisional-distance-between-starts a cov:ClauseCoverage ;
+    cov:clauseNumber "7-30-12-provisional-distance-between-starts" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:ProvisionalDistanceBetweenStarts .
+
+xslfo:Coverage-7-30-13-ref-id a cov:ClauseCoverage ;
+    cov:clauseNumber "7-30-13-ref-id" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:RefId .
+
+xslfo:Coverage-7-30-14-scale-option a cov:ClauseCoverage ;
+    cov:clauseNumber "7-30-14-scale-option" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:ScaleOption .
+
+xslfo:Coverage-7-30-15-score-spaces a cov:ClauseCoverage ;
+    cov:clauseNumber "7-30-15-score-spaces" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:ScoreSpaces .
+
+xslfo:Coverage-7-30-16-src a cov:ClauseCoverage ;
+    cov:clauseNumber "7-30-16-src" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:Src .
+
+xslfo:Coverage-7-30-17-visibility a cov:ClauseCoverage ;
+    cov:clauseNumber "7-30-17-visibility" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:Visibility .
+
+xslfo:Coverage-7-30-18-z-index a cov:ClauseCoverage ;
+    cov:clauseNumber "7-30-18-z-index" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:ZIndex .
+
+xslfo:Coverage-7-31-1-background a cov:ClauseCoverage ;
+    cov:clauseNumber "7-31-1-background" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:Background .
+
+xslfo:Coverage-7-31-2-background-position a cov:ClauseCoverage ;
+    cov:clauseNumber "7-31-2-background-position" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:BackgroundPosition .
+
+xslfo:Coverage-7-31-3-border a cov:ClauseCoverage ;
+    cov:clauseNumber "7-31-3-border" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:Border .
+
+xslfo:Coverage-7-31-4-border-bottom a cov:ClauseCoverage ;
+    cov:clauseNumber "7-31-4-border-bottom" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:BorderBottom .
+
+xslfo:Coverage-7-31-5-border-color a cov:ClauseCoverage ;
+    cov:clauseNumber "7-31-5-border-color" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:BorderColor .
+
+xslfo:Coverage-7-31-6-border-left a cov:ClauseCoverage ;
+    cov:clauseNumber "7-31-6-border-left" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:BorderLeft .
+
+xslfo:Coverage-7-31-7-border-right a cov:ClauseCoverage ;
+    cov:clauseNumber "7-31-7-border-right" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:BorderRight .
+
+xslfo:Coverage-7-31-8-border-style a cov:ClauseCoverage ;
+    cov:clauseNumber "7-31-8-border-style" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:BorderStyle .
+
+xslfo:Coverage-7-31-9-border-spacing a cov:ClauseCoverage ;
+    cov:clauseNumber "7-31-9-border-spacing" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:BorderSpacing .
+
+xslfo:Coverage-7-31-10-border-top a cov:ClauseCoverage ;
+    cov:clauseNumber "7-31-10-border-top" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:BorderTop .
+
+xslfo:Coverage-7-31-11-border-width a cov:ClauseCoverage ;
+    cov:clauseNumber "7-31-11-border-width" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:BorderWidth .
+
+xslfo:Coverage-7-31-12-cue a cov:ClauseCoverage ;
+    cov:clauseNumber "7-31-12-cue" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:Cue .
+
+xslfo:Coverage-7-31-13-font a cov:ClauseCoverage ;
+    cov:clauseNumber "7-31-13-font" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:Font .
+
+xslfo:Coverage-7-31-14-margin a cov:ClauseCoverage ;
+    cov:clauseNumber "7-31-14-margin" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:Margin .
+
+xslfo:Coverage-7-31-15-padding a cov:ClauseCoverage ;
+    cov:clauseNumber "7-31-15-padding" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:Padding .
+
+xslfo:Coverage-7-31-16-page-break-after a cov:ClauseCoverage ;
+    cov:clauseNumber "7-31-16-page-break-after" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:PageBreakAfter .
+
+xslfo:Coverage-7-31-17-page-break-before a cov:ClauseCoverage ;
+    cov:clauseNumber "7-31-17-page-break-before" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:PageBreakBefore .
+
+xslfo:Coverage-7-31-18-page-break-inside a cov:ClauseCoverage ;
+    cov:clauseNumber "7-31-18-page-break-inside" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:PageBreakInside .
+
+xslfo:Coverage-7-31-19-pause a cov:ClauseCoverage ;
+    cov:clauseNumber "7-31-19-pause" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:Pause .
+
+xslfo:Coverage-7-31-20-position a cov:ClauseCoverage ;
+    cov:clauseNumber "7-31-20-position" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:Position .
+
+xslfo:Coverage-7-31-21-size a cov:ClauseCoverage ;
+    cov:clauseNumber "7-31-21-size" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:Size .
+
+xslfo:Coverage-7-31-22-vertical-align a cov:ClauseCoverage ;
+    cov:clauseNumber "7-31-22-vertical-align" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:VerticalAlign .
+
+xslfo:Coverage-7-31-23-white-space a cov:ClauseCoverage ;
+    cov:clauseNumber "7-31-23-white-space" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:WhiteSpace .
+
+xslfo:Coverage-7-31-24-xml-lang a cov:ClauseCoverage ;
+    cov:clauseNumber "7-31-24-xml-lang" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:XmlLang .
+
+xslfo:Coverage-8-conformance a cov:ClauseCoverage ;
+    cov:clauseNumber "8-conformance" ;
+    cov:status "encoded" ;
+    cov:addressedBy xslfo:Conformance .
+
+xslfo:Coverage-a-1-declaration-and-pagination-and-layout-formatting-objects a cov:ClauseCoverage ;
+    cov:clauseNumber "a-1-declaration-and-pagination-and-layout-formatting-objects" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL has no class for a title, abstract, status heading, or design goal. The recommendation individual carries the edition of 5 December 2006." .
+
+xslfo:Coverage-a-2-block-formatting-objects a cov:ClauseCoverage ;
+    cov:clauseNumber "a-2-block-formatting-objects" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL has no class for a title, abstract, status heading, or design goal. The recommendation individual carries the edition of 5 December 2006." .
+
+xslfo:Coverage-a-3-inline-formatting-objects a cov:ClauseCoverage ;
+    cov:clauseNumber "a-3-inline-formatting-objects" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL has no class for a title, abstract, status heading, or design goal. The recommendation individual carries the edition of 5 December 2006." .
+
+xslfo:Coverage-a-4-table-formatting-objects a cov:ClauseCoverage ;
+    cov:clauseNumber "a-4-table-formatting-objects" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL has no class for a title, abstract, status heading, or design goal. The recommendation individual carries the edition of 5 December 2006." .
+
+xslfo:Coverage-a-5-list-formatting-objects a cov:ClauseCoverage ;
+    cov:clauseNumber "a-5-list-formatting-objects" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL has no class for a title, abstract, status heading, or design goal. The recommendation individual carries the edition of 5 December 2006." .
+
+xslfo:Coverage-a-6-link-and-multi-formatting-objects a cov:ClauseCoverage ;
+    cov:clauseNumber "a-6-link-and-multi-formatting-objects" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL has no class for a title, abstract, status heading, or design goal. The recommendation individual carries the edition of 5 December 2006." .
+
+xslfo:Coverage-a-7-out-of-line-formatting-objects a cov:ClauseCoverage ;
+    cov:clauseNumber "a-7-out-of-line-formatting-objects" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL has no class for a title, abstract, status heading, or design goal. The recommendation individual carries the edition of 5 December 2006." .
+
+xslfo:Coverage-a-8-formatting-objects-for-indexing a cov:ClauseCoverage ;
+    cov:clauseNumber "a-8-formatting-objects-for-indexing" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: a summary or index restates the vocabulary and does not add a class. Each formatting object and property is encoded from its definition section." .
+
+xslfo:Coverage-a-9-formatting-objects-for-bookmarks a cov:ClauseCoverage ;
+    cov:clauseNumber "a-9-formatting-objects-for-bookmarks" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL has no class for a title, abstract, status heading, or design goal. The recommendation individual carries the edition of 5 December 2006." .
+
+xslfo:Coverage-a-10-other-formatting-objects a cov:ClauseCoverage ;
+    cov:clauseNumber "a-10-other-formatting-objects" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL has no class for a title, abstract, status heading, or design goal. The recommendation individual carries the edition of 5 December 2006." .
+
+xslfo:Coverage-b-1-explanation-of-trait-mapping-values a cov:ClauseCoverage ;
+    cov:clauseNumber "b-1-explanation-of-trait-mapping-values" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL has no class for a title, abstract, status heading, or design goal. The recommendation individual carries the edition of 5 December 2006." .
+
+xslfo:Coverage-b-2-property-table-part-i a cov:ClauseCoverage ;
+    cov:clauseNumber "b-2-property-table-part-i" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL has no class for a title, abstract, status heading, or design goal. The recommendation individual carries the edition of 5 December 2006." .
+
+xslfo:Coverage-b-3-property-table-part-ii a cov:ClauseCoverage ;
+    cov:clauseNumber "b-3-property-table-part-ii" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL has no class for a title, abstract, status heading, or design goal. The recommendation individual carries the edition of 5 December 2006." .
+
+xslfo:Coverage-b-4-properties-and-the-fos-they-apply-to a cov:ClauseCoverage ;
+    cov:clauseNumber "b-4-properties-and-the-fos-they-apply-to" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL has no class for a title, abstract, status heading, or design goal. The recommendation individual carries the edition of 5 December 2006." .
+
+xslfo:Coverage-c-1-normative-references a cov:ClauseCoverage ;
+    cov:clauseNumber "c-1-normative-references" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Missing owner: this leaf names other documents. Their classes stay with those owners. The cited XSLT edition has no repository. The XSLT 3.0 ontology models a different edition and is not imported." .
+
+xslfo:Coverage-ICC a cov:ClauseCoverage ;
+    cov:clauseNumber "ICC" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Missing owner: this leaf names other documents. Their classes stay with those owners. The cited XSLT edition has no repository. The XSLT 3.0 ontology models a different edition and is not imported." .
+
+xslfo:Coverage-JLS a cov:ClauseCoverage ;
+    cov:clauseNumber "JLS" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: a summary or index restates the vocabulary and does not add a class. Each formatting object and property is encoded from its definition section." .
+
+xslfo:Coverage-e-changes-from-xsl-1-0-non-normative a cov:ClauseCoverage ;
+    cov:clauseNumber "e-changes-from-xsl-1-0-non-normative" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Missing owner: XSL 1.0, published 15 October 2001, is an earlier edition. It is cited and not imported. No repository models that edition. The changes are not a second formatting vocabulary." .
+
+xslfo:Coverage-f-acknowledgements-non-normative a cov:ClauseCoverage ;
+    cov:clauseNumber "f-acknowledgements-non-normative" ;
+    cov:status "recorded" ;
+    cov:nonAxiomatizationRationale "Expressivity limit: OWL 2 DL has no class for a title, abstract, status heading, or design goal. The recommendation individual carries the edition of 5 December 2006." .
+

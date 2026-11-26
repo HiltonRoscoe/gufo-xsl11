@@ -1,0 +1,67 @@
+@prefix xslfo: <https://hiltonroscoe.com/ns/gufo/xslfo#> .
+@prefix cit: <https://hiltonroscoe.com/ns/gufo/citation#> .
+@prefix markup: <https://hiltonroscoe.com/ns/gufo/markup#> .
+@prefix cq: <https://hiltonroscoe.com/ns/gufo/cq#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+<https://hiltonroscoe.com/ns/gufo/xslfo#citations-cq> a owl:Ontology ;
+    dc:title "XSL 1.1 citation competency questions"@en ;
+    rdfs:comment "The cited XSLT edition and the modeled XSLT 3.0 edition differ. Asserting the modeled string as the cited edition contradicts the functional property."@en .
+
+xslfo:cq-xslt-differs a cq:Question ;
+    cq:id "xslt-edition-differs" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX cit: <https://hiltonroscoe.com/ns/gufo/citation#>
+        SELECT ?publication WHERE {
+            ?publication cit:citedEdition ?cited ;
+                cit:modeledBy <https://hiltonroscoe.com/ns/gufo/xslt30#> .
+            <https://hiltonroscoe.com/ns/gufo/xslt30#> cit:modeledEdition ?modeled .
+            FILTER (STR(?cited) != STR(?modeled))
+        }
+        """ .
+
+xslfo:cq-xml-differs a cq:Question ;
+    cq:id "xml-edition-differs" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX cit: <https://hiltonroscoe.com/ns/gufo/citation#>
+        SELECT ?publication WHERE {
+            ?publication cit:citedEdition ?cited ;
+                cit:modeledBy <https://hiltonroscoe.com/ns/gufo/xml#> .
+            <https://hiltonroscoe.com/ns/gufo/xml#> cit:modeledEdition ?modeled .
+            FILTER (STR(?cited) != STR(?modeled))
+        }
+        """ .
+
+xslfo:cq-xsl10 a cq:Question ;
+    cq:id "xsl10-is-cited" ;
+    cq:polarity "positive" ;
+    cq:form "entailment" ;
+    cq:expectedCount 1 ;
+    cq:sparql """
+        PREFIX xslfo: <https://hiltonroscoe.com/ns/gufo/xslfo#>
+        PREFIX cit: <https://hiltonroscoe.com/ns/gufo/citation#>
+        PREFIX markup: <https://hiltonroscoe.com/ns/gufo/markup#>
+        ASK { xslfo:citedXsl10 a markup:ReferencedPublication ;
+                cit:citedEdition "Extensible Stylesheet Language (XSL) Version 1.0, 15 October 2001" }
+        """ .
+
+xslfo:cq-edition-functional a cq:Question ;
+    cq:id "cited-xslt-is-not-the-modeled-edition" ;
+    cq:polarity "negative" ;
+    cq:form "inconsistency" ;
+    cq:probe """
+        @prefix xslfo: <https://hiltonroscoe.com/ns/gufo/xslfo#> .
+        @prefix cit: <https://hiltonroscoe.com/ns/gufo/citation#> .
+        @prefix owl: <http://www.w3.org/2002/07/owl#> .
+        <https://hiltonroscoe.com/ns/gufo/xslfo#probe-edition> a owl:Ontology .
+        cit:citedEdition a owl:DatatypeProperty , owl:FunctionalProperty .
+        xslfo:citedXslt cit:citedEdition "XSL Transformations (XSLT) Version 3.0, W3C Recommendation 8 June 2017." .
+        """ .

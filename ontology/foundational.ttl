@@ -8,16 +8,36 @@
     owl:imports <http://purl.org/nemo/gufo#> , <https://hiltonroscoe.com/ns/gufo/markup#> ;
     dc:title "gUFO-XSL 1.1 spine"@en ;
     rdfs:comment """
-        Phase 1 spine. gUFO and markup are imported. No other ontology is imported.
-        No domain class is declared. Before the first axiom of a construct,
-        write the reference decision in this comment. Add classes from
-        docs/clause-map.md. Do not add a gufo:Kind of gufo:Object to give
-        the spine a class. Follow gufo-harness/docs/gufo-use-rules.md for
-        the gUFO stereotype of each class. Do not paste specification text.
+        Phase 1 spine for Extensible Stylesheet Language (XSL) Version 1.1,
+        W3C Recommendation 5 December 2006.
+        gUFO and markup are imported. No other ontology is imported.
+        No domain class is declared in this file. Classes are in ontology/formatting.ttl,
+        after the rows below.
+
+        Reference rows, fixed before any domain axiom. Catalog edges are
+        gufo-markup and gufo-xslt30. An edge is not an import.
+
+        XSLT. The bibliographic entry is XSL Transformations (XSLT),
+        W3C Recommendation, at the undated address http://www.w3.org/TR/xslt.
+        gufo-xslt30 at fb3db86aef7b8f7ea6243ddba17ce00bbc6c8b53 models
+        XSL Transformations (XSLT) Version 3.0, W3C Recommendation 8 June 2017.
+        The strings do not name the same edition and date. T2. Citation.
+        Not an import. Not a subclass. Tree construction is not redeclared.
+
+        XML. Undated XML 1.0 or undated XML 1.1. The modeled edition is
+        XML 1.0 (Fifth Edition, 26 November 2008). T2. Not an import.
+        This owner axiom is false of a formatting object: xml1:Element has
+        qualified cardinality 1 on xml1:hasElementType toward xml1:ElementType.
+        Alignment is a separate module. Not a subclass.
+
+        XSL 1.0, 15 October 2001, is an earlier edition. Citation. Not an import.
+        DSSSL area and flow-object alignment is not stated.
         Publication, formal language, constraint, violation, amends, and alignsWith
         stay in https://hiltonroscoe.com/ns/gufo/markup#.
         xslfo:specQuote is declared for local fidelity checks and must stay unused.
         Clause numbers use https://hiltonroscoe.com/ns/gufo/coverage#clauseNumber, declared below.
+        This module does not import https://hiltonroscoe.com/ns/gufo/coverage#.
+        This module does not import https://hiltonroscoe.com/ns/gufo/citation#.
     """@en .
 
 xslfo:specQuote a owl:AnnotationProperty ;

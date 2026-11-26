@@ -1,0 +1,27 @@
+@prefix xslfo: <https://hiltonroscoe.com/ns/gufo/xslfo#> .
+@prefix xml1: <https://hiltonroscoe.com/ns/gufo/xml#> .
+@prefix markup: <https://hiltonroscoe.com/ns/gufo/markup#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+# Alignment only. This module does not import XML, XSLT 3.0, or the formatting spine.
+# markup:alignsWith is the markup property. It is not redeclared.
+#
+# A formatting object is represented as an element. It aligns with xml1:Element.
+# It is not a subclass. This owner axiom is false of a formatting object:
+# xml1:Element has qualified cardinality 1 on xml1:hasElementType toward
+# xml1:ElementType, and that type categorizes Fifth Edition elements.
+# Section 2.1 allows the element-and-attribute tree to be XML 1.1, so that
+# Fifth Edition cardinality is not true of every formatting object.
+# Tree construction is not aligned to an XSLT 3.0 template: the cited XSLT
+# edition is not the modeled edition, and this ontology does not declare a template.
+
+<https://hiltonroscoe.com/ns/gufo/xslfo#alignment> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/markup#> ;
+    dc:title "XSL 1.1 alignment"@en ;
+    rdfs:comment "The formatting object aligns with an XML element. It is not a subclass of that element. XSLT 3.0 is not imported."@en .
+
+xslfo:FormattingObject markup:alignsWith xml1:Element .
+xslfo:Block markup:alignsWith xml1:Element .
+xslfo:Inline markup:alignsWith xml1:Element .
