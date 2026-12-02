@@ -1,0 +1,347 @@
+@prefix ebcov: <https://hiltonroscoe.com/ns/gufo/eventb-coverage#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xslfo: <https://hiltonroscoe.com/ns/gufo/xslfo#> .
+
+<https://hiltonroscoe.com/ns/gufo/xslfo#effective-value-eventb-coverage> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/eventb-coverage#> ;
+    rdfs:label "XSL-FO effective value Event-B coverage"@en ;
+    rdfs:comment "Shorthand level, specified individuals, and inheritance. Not imported by the formatting module."@en .
+
+xslfo:EventB-effective-value-XslEffectiveValue-FormattingProperty a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5-1-1-specified-values" ;
+    ebcov:clauseNumber "5-1-4-inheritance" ;
+    ebcov:clauseNumber "5-2-shorthand-expansion" ;
+    ebcov:clauseNumber "8-conformance" ;
+    ebcov:status "context" ;
+    ebcov:subject xslfo:FormattingProperty ;
+    ebcov:rodinComponent "XslEffectiveValue.buc" ;
+    ebcov:rodinElement "FormattingProperty" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#FormattingProperty; class: Transition; claim: carrier. Carrier set of the property whose effective value is obtained."@en ;
+    rdfs:label "EventB-effective-value-XslEffectiveValue-FormattingProperty"@en .
+
+xslfo:EventB-effective-value-XslEffectiveValue-FormattingObject a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5-1-1-specified-values" ;
+    ebcov:clauseNumber "5-1-4-inheritance" ;
+    ebcov:clauseNumber "5-2-shorthand-expansion" ;
+    ebcov:clauseNumber "8-conformance" ;
+    ebcov:status "context" ;
+    ebcov:subject xslfo:FormattingObject ;
+    ebcov:rodinComponent "XslEffectiveValue.buc" ;
+    ebcov:rodinElement "FormattingObject" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#FormattingObject; class: Transition; claim: carrier. Carrier set of the formatting object and its parent. One set, not a split of the class."@en ;
+    rdfs:label "EventB-effective-value-XslEffectiveValue-FormattingObject"@en .
+
+xslfo:EventB-effective-value-XslEffectiveValue-Processor a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5-1-1-specified-values" ;
+    ebcov:clauseNumber "5-1-4-inheritance" ;
+    ebcov:clauseNumber "5-2-shorthand-expansion" ;
+    ebcov:clauseNumber "8-conformance" ;
+    ebcov:status "context" ;
+    ebcov:subject xslfo:XslProcessor ;
+    ebcov:rodinComponent "XslEffectiveValue.buc" ;
+    ebcov:rodinElement "Processor" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#XslProcessor; class: Transition; claim: carrier. Carrier set of processors."@en ;
+    rdfs:label "EventB-effective-value-XslEffectiveValue-Processor"@en .
+
+xslfo:EventB-effective-value-XslEffectiveValue-Level a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "8-conformance" ;
+    ebcov:status "context" ;
+    ebcov:subject xslfo:ConformanceLevel ;
+    ebcov:rodinComponent "XslEffectiveValue.buc" ;
+    ebcov:rodinElement "Level" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#ConformanceLevel; class: Transition; claim: enumeration. Level is Basic, Extended, and Complete, the closed AllDifferent, with no added or dropped member."@en ;
+    rdfs:label "EventB-effective-value-XslEffectiveValue-Level"@en .
+
+xslfo:EventB-effective-value-XslEffectiveValue-Basic a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "8-conformance" ;
+    ebcov:status "context" ;
+    ebcov:subject xslfo:ConformanceLevel ;
+    ebcov:rodinComponent "XslEffectiveValue.buc" ;
+    ebcov:rodinElement "Basic" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#ConformanceLevel; class: Transition; claim: enumeration. xslfo:Basic, copied because the level guard needs the closed set."@en ;
+    rdfs:label "EventB-effective-value-XslEffectiveValue-Basic"@en .
+
+xslfo:EventB-effective-value-XslEffectiveValue-Extended a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "8-conformance" ;
+    ebcov:status "context" ;
+    ebcov:subject xslfo:ConformanceLevel ;
+    ebcov:rodinComponent "XslEffectiveValue.buc" ;
+    ebcov:rodinElement "Extended" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#ConformanceLevel; class: Transition; claim: enumeration. xslfo:Extended, copied with the other two levels."@en ;
+    rdfs:label "EventB-effective-value-XslEffectiveValue-Extended"@en .
+
+xslfo:EventB-effective-value-XslEffectiveValue-Complete a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "8-conformance" ;
+    ebcov:clauseNumber "5-2-shorthand-expansion" ;
+    ebcov:status "context" ;
+    ebcov:subject xslfo:ConformanceLevel ;
+    ebcov:rodinComponent "XslEffectiveValue.buc" ;
+    ebcov:rodinElement "Complete" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#ConformanceLevel; class: Transition; claim: enumeration. xslfo:Complete. Shorthand expansion is enabled only at this level."@en ;
+    rdfs:label "EventB-effective-value-XslEffectiveValue-Complete"@en .
+
+xslfo:EventB-effective-value-XslEffectiveValue-Phase a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5-1-1-specified-values" ;
+    ebcov:clauseNumber "5-1-4-inheritance" ;
+    ebcov:clauseNumber "5-2-shorthand-expansion" ;
+    ebcov:clauseNumber "8-conformance" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "XslEffectiveValue.buc" ;
+    ebcov:rodinElement "Phase" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: none; class: Transition; claim: machine state. raw, expanded, and inherited are machine state with carrier none."@en ;
+    rdfs:label "EventB-effective-value-XslEffectiveValue-Phase"@en .
+
+xslfo:EventB-effective-value-XslEffectiveValue-raw a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5-1-1-specified-values" ;
+    ebcov:clauseNumber "5-1-4-inheritance" ;
+    ebcov:clauseNumber "5-2-shorthand-expansion" ;
+    ebcov:clauseNumber "8-conformance" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "XslEffectiveValue.buc" ;
+    ebcov:rodinElement "raw" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: none; class: Transition; claim: machine state. Before-state. Carrier none."@en ;
+    rdfs:label "EventB-effective-value-XslEffectiveValue-raw"@en .
+
+xslfo:EventB-effective-value-XslEffectiveValue-expanded a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5-1-1-specified-values" ;
+    ebcov:clauseNumber "5-1-4-inheritance" ;
+    ebcov:clauseNumber "5-2-shorthand-expansion" ;
+    ebcov:clauseNumber "8-conformance" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "XslEffectiveValue.buc" ;
+    ebcov:rodinElement "expanded" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: none; class: Transition; claim: machine state. Value taken from a specification. Carrier none."@en ;
+    rdfs:label "EventB-effective-value-XslEffectiveValue-expanded"@en .
+
+xslfo:EventB-effective-value-XslEffectiveValue-inherited a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5-1-1-specified-values" ;
+    ebcov:clauseNumber "5-1-4-inheritance" ;
+    ebcov:clauseNumber "5-2-shorthand-expansion" ;
+    ebcov:clauseNumber "8-conformance" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "XslEffectiveValue.buc" ;
+    ebcov:rodinElement "inherited" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: none; class: Transition; claim: machine state. Value taken from a parent or the initial value. Carrier none."@en ;
+    rdfs:label "EventB-effective-value-XslEffectiveValue-inherited"@en .
+
+xslfo:EventB-effective-value-XslEffectiveValue-levels a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "8-conformance" ;
+    ebcov:status "context" ;
+    ebcov:subject xslfo:ConformanceLevel ;
+    ebcov:rodinComponent "XslEffectiveValue.buc" ;
+    ebcov:rodinElement "levels" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#ConformanceLevel; class: Transition; claim: partition(Level,{Basic},{Extended},{Complete}). The three conformance individuals are pairwise distinct and exhaust Level."@en ;
+    rdfs:label "EventB-effective-value-XslEffectiveValue-levels"@en .
+
+xslfo:EventB-effective-value-XslEffectiveValue-phases a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5-1-1-specified-values" ;
+    ebcov:clauseNumber "5-1-4-inheritance" ;
+    ebcov:clauseNumber "5-2-shorthand-expansion" ;
+    ebcov:clauseNumber "8-conformance" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "XslEffectiveValue.buc" ;
+    ebcov:rodinElement "phases" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: none; class: Transition; claim: partition(Phase,{raw},{expanded},{inherited}). The effective-value phases exhaust Phase."@en ;
+    rdfs:label "EventB-effective-value-XslEffectiveValue-phases"@en .
+
+xslfo:EventB-effective-value-XslEffectiveValue-shorthandProperties a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5-2-shorthand-expansion" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "XslEffectiveValue.buc" ;
+    ebcov:rodinElement "shorthandProperties" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: none; class: Transition; claim: machine state. shorthandProperties is a subset of the one formatting-property carrier. Carrier none. It does not split the class."@en ;
+    rdfs:label "EventB-effective-value-XslEffectiveValue-shorthandProperties"@en .
+
+xslfo:EventB-effective-value-XslEffectiveValue-individualProperties a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5-1-1-specified-values" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "XslEffectiveValue.buc" ;
+    ebcov:rodinElement "individualProperties" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: none; class: Transition; claim: machine state. individualProperties is a subset of the one formatting-property carrier. Carrier none."@en ;
+    rdfs:label "EventB-effective-value-XslEffectiveValue-individualProperties"@en .
+
+xslfo:EventB-effective-value-XslEffectiveValue-shorthand_set a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5-2-shorthand-expansion" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "XslEffectiveValue.buc" ;
+    ebcov:rodinElement "shorthand_set" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#FormattingProperty; class: Transition; claim: shorthandProperties⊆FormattingProperty. Shorthand properties are contained in the formatting-property carrier."@en ;
+    rdfs:label "EventB-effective-value-XslEffectiveValue-shorthand_set"@en .
+
+xslfo:EventB-effective-value-XslEffectiveValue-individual_set a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5-1-1-specified-values" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "XslEffectiveValue.buc" ;
+    ebcov:rodinElement "individual_set" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#FormattingProperty; class: Transition; claim: individualProperties⊆FormattingProperty. Individual properties are contained in the formatting-property carrier."@en ;
+    rdfs:label "EventB-effective-value-XslEffectiveValue-individual_set"@en .
+
+xslfo:EventB-effective-value-EffectiveValue-INITIALISATION a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5-1-1-specified-values" ;
+    ebcov:clauseNumber "5-1-4-inheritance" ;
+    ebcov:clauseNumber "5-2-shorthand-expansion" ;
+    ebcov:clauseNumber "8-conformance" ;
+    ebcov:status "machine" ;
+    ebcov:subject xslfo:Formatting ;
+    ebcov:subject xslfo:FormattingProperty ;
+    ebcov:subject xslfo:ConformanceLevel ;
+    ebcov:rodinComponent "EffectiveValue.bum" ;
+    ebcov:rodinElement "INITIALISATION" ;
+    ebcov:action "phase ≔ raw" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#FormattingProperty; class: Transition; claim: phase ≔ raw. The property starts before an effective value is chosen."@en ;
+    rdfs:label "EventB-effective-value-EffectiveValue-INITIALISATION"@en .
+
+xslfo:EventB-effective-value-EffectiveValue-obtain a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5-1-1-specified-values" ;
+    ebcov:clauseNumber "5-1-4-inheritance" ;
+    ebcov:clauseNumber "5-2-shorthand-expansion" ;
+    ebcov:clauseNumber "8-conformance" ;
+    ebcov:status "machine" ;
+    ebcov:subject xslfo:Formatting ;
+    ebcov:subject xslfo:FormattingProperty ;
+    ebcov:subject xslfo:ConformanceLevel ;
+    ebcov:rodinComponent "EffectiveValue.bum" ;
+    ebcov:rodinElement "obtain" ;
+    ebcov:guard "phase=raw" ;
+    ebcov:guard "prop∈FormattingProperty" ;
+    ebcov:guard "fo∈FormattingObject" ;
+    ebcov:guard "level∈Level" ;
+    ebcov:guard "proc∈Processor" ;
+    ebcov:action "phase:∈{expanded,inherited}" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#FormattingProperty; class: Transition; claim: phase=raw to phase:∈{expanded,inherited}. The effective value is either specified or inherited. Section 5 does not require the shorthand steps as separate phases."@en ;
+    rdfs:label "EventB-effective-value-EffectiveValue-obtain"@en .
+
+xslfo:EventB-effective-value-EffectiveValue_flag-INITIALISATION a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5-1-1-specified-values" ;
+    ebcov:clauseNumber "5-1-4-inheritance" ;
+    ebcov:clauseNumber "5-2-shorthand-expansion" ;
+    ebcov:clauseNumber "8-conformance" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xslfo:Formatting ;
+    ebcov:subject xslfo:FormattingProperty ;
+    ebcov:subject xslfo:ConformanceLevel ;
+    ebcov:rodinComponent "EffectiveValue_flag.bum" ;
+    ebcov:rodinElement "INITIALISATION" ;
+    ebcov:action "phase ≔ raw" ;
+    ebcov:action "inheritedFlag ≔ FALSE" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#FormattingProperty; class: Transition; claim: inheritedFlag ≔ FALSE. The inherited flag starts false."@en ;
+    rdfs:label "EventB-effective-value-EffectiveValue_flag-INITIALISATION"@en .
+
+xslfo:EventB-effective-value-EffectiveValue_flag-expand a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5-2-shorthand-expansion" ;
+    ebcov:clauseNumber "8-conformance" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xslfo:Formatting ;
+    ebcov:subject xslfo:FormattingProperty ;
+    ebcov:subject xslfo:ConformanceLevel ;
+    ebcov:rodinComponent "EffectiveValue_flag.bum" ;
+    ebcov:rodinElement "expand" ;
+    ebcov:guard "phase=raw" ;
+    ebcov:guard "prop∈FormattingProperty" ;
+    ebcov:guard "fo∈FormattingObject" ;
+    ebcov:guard "level∈Level" ;
+    ebcov:guard "proc∈Processor" ;
+    ebcov:guard "level=Complete" ;
+    ebcov:guard "prop∈shorthandProperties" ;
+    ebcov:action "phase ≔ expanded" ;
+    ebcov:action "inheritedFlag ≔ FALSE" ;
+    ebcov:refines "obtain" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#ConformanceLevel; class: Transition; claim: level=Complete to phase ≔ expanded. Clause 5.2 includes shorthand expansion only at the complete conformance level."@en ;
+    rdfs:label "EventB-effective-value-EffectiveValue_flag-expand"@en .
+
+xslfo:EventB-effective-value-EffectiveValue_flag-applyIndividual a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5-1-1-specified-values" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xslfo:Formatting ;
+    ebcov:subject xslfo:FormattingProperty ;
+    ebcov:subject xslfo:ConformanceLevel ;
+    ebcov:rodinComponent "EffectiveValue_flag.bum" ;
+    ebcov:rodinElement "applyIndividual" ;
+    ebcov:guard "phase=raw" ;
+    ebcov:guard "prop∈FormattingProperty" ;
+    ebcov:guard "fo∈FormattingObject" ;
+    ebcov:guard "level∈Level" ;
+    ebcov:guard "proc∈Processor" ;
+    ebcov:guard "prop∈individualProperties" ;
+    ebcov:action "phase ≔ expanded" ;
+    ebcov:action "inheritedFlag ≔ FALSE" ;
+    ebcov:refines "obtain" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#FormattingProperty; class: Transition; claim: phase ≔ expanded. An explicit individual property becomes the effective value at every conformance level."@en ;
+    rdfs:label "EventB-effective-value-EffectiveValue_flag-applyIndividual"@en .
+
+xslfo:EventB-effective-value-EffectiveValue_flag-fromParent a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5-1-4-inheritance" ;
+    ebcov:clauseNumber "5-9-10-1-inherit" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xslfo:Formatting ;
+    ebcov:subject xslfo:FormattingProperty ;
+    ebcov:subject xslfo:FormattingObject ;
+    ebcov:rodinComponent "EffectiveValue_flag.bum" ;
+    ebcov:rodinElement "fromParent" ;
+    ebcov:guard "phase=raw" ;
+    ebcov:guard "prop∈FormattingProperty" ;
+    ebcov:guard "fo∈FormattingObject" ;
+    ebcov:guard "level∈Level" ;
+    ebcov:guard "proc∈Processor" ;
+    ebcov:guard "source∈FormattingObject" ;
+    ebcov:guard "inheritable∈BOOL" ;
+    ebcov:guard "fromParent∈BOOL" ;
+    ebcov:guard "inheritable=TRUE" ;
+    ebcov:guard "fromParent=TRUE" ;
+    ebcov:action "phase ≔ inherited" ;
+    ebcov:action "inheritedFlag ≔ TRUE" ;
+    ebcov:refines "obtain" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#FormattingProperty; class: Transition; claim: fromParent=TRUE to phase ≔ inherited. Clause 5.1.4 uses the parent value when the property is inheritable and was not specified. The parent stays a distinct formatting object. A parent function is not emitted, because this development does not need one to state the after-state."@en ;
+    rdfs:label "EventB-effective-value-EffectiveValue_flag-fromParent"@en .
+
+xslfo:EventB-effective-value-EffectiveValue_flag-fromInitial a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5-1-1-specified-values" ;
+    ebcov:clauseNumber "5-1-4-inheritance" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xslfo:Formatting ;
+    ebcov:subject xslfo:FormattingProperty ;
+    ebcov:subject xslfo:ConformanceLevel ;
+    ebcov:rodinComponent "EffectiveValue_flag.bum" ;
+    ebcov:rodinElement "fromInitial" ;
+    ebcov:guard "phase=raw" ;
+    ebcov:guard "prop∈FormattingProperty" ;
+    ebcov:guard "fo∈FormattingObject" ;
+    ebcov:guard "level∈Level" ;
+    ebcov:guard "proc∈Processor" ;
+    ebcov:guard "useInitial∈BOOL" ;
+    ebcov:guard "useInitial=TRUE" ;
+    ebcov:action "phase ≔ inherited" ;
+    ebcov:action "inheritedFlag ≔ TRUE" ;
+    ebcov:refines "obtain" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#FormattingProperty; class: Transition; claim: useInitial=TRUE to phase ≔ inherited. When no parent value applies, including at the root, the initial value is the effective value."@en ;
+    rdfs:label "EventB-effective-value-EffectiveValue_flag-fromInitial"@en .
+
+xslfo:EventB-effective-value-EffectiveValue_flag-glue a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5-1-1-specified-values" ;
+    ebcov:clauseNumber "5-1-4-inheritance" ;
+    ebcov:clauseNumber "5-2-shorthand-expansion" ;
+    ebcov:clauseNumber "8-conformance" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xslfo:Formatting ;
+    ebcov:subject xslfo:FormattingProperty ;
+    ebcov:subject xslfo:ConformanceLevel ;
+    ebcov:rodinComponent "EffectiveValue_flag.bum" ;
+    ebcov:rodinElement "glue" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#FormattingProperty; class: Transition; claim: phase=inherited⇔inheritedFlag=TRUE. The retained phase is inherited exactly when the flag is true."@en ;
+    rdfs:label "EventB-effective-value-EffectiveValue_flag-glue"@en .
+
+xslfo:EventB-effective-value-EffectiveValue_flag-inheritedFlag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5-1-1-specified-values" ;
+    ebcov:clauseNumber "5-1-4-inheritance" ;
+    ebcov:clauseNumber "5-2-shorthand-expansion" ;
+    ebcov:clauseNumber "8-conformance" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xslfo:Formatting ;
+    ebcov:subject xslfo:FormattingProperty ;
+    ebcov:subject xslfo:ConformanceLevel ;
+    ebcov:rodinComponent "EffectiveValue_flag.bum" ;
+    ebcov:rodinElement "inheritedFlag" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: none; class: Transition; claim: inheritedFlag. Machine flag. Carrier none. Not a second property."@en ;
+    rdfs:label "EventB-effective-value-EffectiveValue_flag-inheritedFlag"@en .
+

@@ -1,0 +1,20 @@
+context XslMarkerRetrieval /* Carriers for marker retrieval. Boundary values are machine state, not OWL individuals. */
+
+sets
+  FormattingObject /* The marker, a formatting object. */
+  Processor /* Individuals of xslfo:XslProcessor. */
+  Boundary /* Machine state for page, page-sequence, and document. */
+  Phase /* Machine state. */
+
+constants
+  pending
+  retrieved
+  pageScope
+  sequenceScope
+  documentScope
+
+axioms
+  @phases partition(Phase,{pending},{retrieved}) /* Retrieval phases. */
+  @bounds partition(Boundary,{pageScope},{sequenceScope},{documentScope}) /* The three retrieve-boundary values. Machine state. */
+
+end

@@ -1,0 +1,27 @@
+machine Fallback /* Section 8 requires the basic objects and defines a fallback for the others. */
+
+sees XslFallback
+
+variables
+  phase
+
+invariants
+  @typing_phase phase∈Phase
+
+events
+  event INITIALISATION
+  then
+  @init_phase phase ≔ pending
+  end
+
+  event treat /* An object is processed as specified or by its fallback. */
+  any o proc
+  where
+  @grd_phase phase=pending
+  @grd_o o∈FormattingObject
+  @grd_proc proc∈Processor
+  then
+  @act_phase phase:∈{processed,ignored,indicated,placed,promoted,masterSelected}
+  end
+
+end

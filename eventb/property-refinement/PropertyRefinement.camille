@@ -1,0 +1,27 @@
+machine PropertyRefinement /* Refinement reaches a computed or actual value directly from the open state. */
+
+sees XslPropertyRefinement
+
+variables
+  phase
+
+invariants
+  @typing_phase phase∈Phase
+
+events
+  event INITIALISATION
+  then
+  @init_phase phase ≔ open
+  end
+
+  event refine /* A specified value becomes computed or actual in one step. */
+  any prop proc
+  where
+  @grd_phase phase=open
+  @grd_prop prop∈FormattingProperty
+  @grd_proc proc∈Processor
+  then
+  @act_phase phase:∈{computed,actual}
+  end
+
+end

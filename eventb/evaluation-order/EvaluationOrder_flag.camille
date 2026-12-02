@@ -1,0 +1,67 @@
+machine EvaluationOrder_flag /* The first step is restricted to font-size properties. Later steps stay or finish. */
+
+refines EvaluationOrder
+
+sees XslEvaluationOrder
+
+variables
+  phase
+  sizedFlag
+  doneFlag
+
+invariants
+  @typing_phase phase∈Phase
+  @typing_sized sizedFlag∈BOOL
+  @typing_done doneFlag∈BOOL
+  @glue_sized phase=sized⇔sizedFlag=TRUE /* Gluing invariant. */
+  @glue_done phase=done⇔doneFlag=TRUE /* Gluing invariant. */
+
+events
+  event INITIALISATION
+  then
+  @init_phase phase ≔ pending
+  @init_sizedFlag sizedFlag ≔ FALSE
+  @init_doneFlag doneFlag ≔ FALSE
+  end
+
+  event size /* The first step is a font-size property. */
+  refines size
+  any prop proc
+  where
+  @grd_phase phase=pending
+  @grd_prop prop∈FormattingProperty
+  @grd_proc proc∈Processor
+  @grd_m0 prop∈fontSizes
+  then
+  @act_phase phase ≔ sized
+  @act_sizedFlag sizedFlag ≔ TRUE
+  @act_doneFlag doneFlag ≔ FALSE
+  end
+
+  event again /* Another property may be evaluated while others remain. */
+  refines rest
+  any prop proc
+  where
+  @grd_phase phase=sized
+  @grd_prop prop∈FormattingProperty
+  @grd_proc proc∈Processor
+  then
+  @act_phase phase ≔ sized
+  @act_sizedFlag sizedFlag ≔ TRUE
+  @act_doneFlag doneFlag ≔ FALSE
+  end
+
+  event finish /* The remaining properties have been evaluated. */
+  refines rest
+  any prop proc
+  where
+  @grd_phase phase=sized
+  @grd_prop prop∈FormattingProperty
+  @grd_proc proc∈Processor
+  then
+  @act_phase phase ≔ done
+  @act_sizedFlag sizedFlag ≔ FALSE
+  @act_doneFlag doneFlag ≔ TRUE
+  end
+
+end

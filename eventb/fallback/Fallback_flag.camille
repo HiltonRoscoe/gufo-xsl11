@@ -1,0 +1,112 @@
+machine Fallback_flag /* inLevel and the treatment subset choose the outcome. */
+
+refines Fallback
+
+sees XslFallback
+
+variables
+  phase
+  processedFlag
+
+invariants
+  @typing_phase phase∈Phase
+  @typing_flag processedFlag∈BOOL
+  @glue phase=processed⇔processedFlag=TRUE /* Gluing invariant. */
+
+events
+  event INITIALISATION
+  then
+  @init_phase phase ≔ pending
+  @init_processedFlag processedFlag ≔ FALSE
+  end
+
+  event processSpecified /* An object in the implemented level is processed as specified. */
+  refines treat
+  any o proc inLevel
+  where
+  @grd_phase phase=pending
+  @grd_o o∈FormattingObject
+  @grd_proc proc∈Processor
+  @grd_inLevel inLevel∈BOOL
+  @grd_m0 inLevel=TRUE
+  then
+  @act_phase phase ≔ processed
+  @act_processedFlag processedFlag ≔ TRUE
+  end
+
+  event ignoreObject /* The fallback drops the object. */
+  refines treat
+  any o proc inLevel
+  where
+  @grd_phase phase=pending
+  @grd_o o∈FormattingObject
+  @grd_proc proc∈Processor
+  @grd_inLevel inLevel∈BOOL
+  @grd_m0 inLevel=FALSE
+  @grd_m1 o∈ignoring
+  then
+  @act_phase phase ≔ ignored
+  @act_processedFlag processedFlag ≔ FALSE
+  end
+
+  event indicateObject /* The fallback produces an indication that the content was not rendered as specified. */
+  refines treat
+  any o proc inLevel
+  where
+  @grd_phase phase=pending
+  @grd_o o∈FormattingObject
+  @grd_proc proc∈Processor
+  @grd_inLevel inLevel∈BOOL
+  @grd_m0 inLevel=FALSE
+  @grd_m1 o∈indicating
+  then
+  @act_phase phase ≔ indicated
+  @act_processedFlag processedFlag ≔ FALSE
+  end
+
+  event placeObject /* The fallback keeps the content and places it. */
+  refines treat
+  any o proc inLevel
+  where
+  @grd_phase phase=pending
+  @grd_o o∈FormattingObject
+  @grd_proc proc∈Processor
+  @grd_inLevel inLevel∈BOOL
+  @grd_m0 inLevel=FALSE
+  @grd_m1 o∈placing
+  then
+  @act_phase phase ≔ placed
+  @act_processedFlag processedFlag ≔ FALSE
+  end
+
+  event promoteObject /* The fallback promotes the content and drops the wrapper. */
+  refines treat
+  any o proc inLevel
+  where
+  @grd_phase phase=pending
+  @grd_o o∈FormattingObject
+  @grd_proc proc∈Processor
+  @grd_inLevel inLevel∈BOOL
+  @grd_m0 inLevel=FALSE
+  @grd_m1 o∈promoting
+  then
+  @act_phase phase ≔ promoted
+  @act_processedFlag processedFlag ≔ FALSE
+  end
+
+  event selectMaster /* The fallback uses the first conditional page master. */
+  refines treat
+  any o proc inLevel
+  where
+  @grd_phase phase=pending
+  @grd_o o∈FormattingObject
+  @grd_proc proc∈Processor
+  @grd_inLevel inLevel∈BOOL
+  @grd_m0 inLevel=FALSE
+  @grd_m1 o∈mastering
+  then
+  @act_phase phase ≔ masterSelected
+  @act_processedFlag processedFlag ≔ FALSE
+  end
+
+end

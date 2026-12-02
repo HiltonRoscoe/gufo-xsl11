@@ -1,0 +1,28 @@
+machine PageGeneration /* Generation continues or finishes. Clause 6.4.5 and clause 3.1. */
+
+sees XslPageGeneration
+
+variables
+  phase
+
+invariants
+  @typing_phase phase∈Phase
+
+events
+  event INITIALISATION
+  then
+  @init_phase phase ≔ generating
+  end
+
+  event step /* A page sequence keeps generating or finishes. */
+  any flow area proc
+  where
+  @grd_phase phase=generating
+  @grd_flow flow∈FormattingObject
+  @grd_area area∈Area
+  @grd_proc proc∈Processor
+  then
+  @act_phase phase:∈{generating,finished}
+  end
+
+end

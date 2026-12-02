@@ -1,0 +1,372 @@
+@prefix ebcov: <https://hiltonroscoe.com/ns/gufo/eventb-coverage#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xslfo: <https://hiltonroscoe.com/ns/gufo/xslfo#> .
+
+<https://hiltonroscoe.com/ns/gufo/xslfo#fallback-eventb-coverage> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/eventb-coverage#> ;
+    rdfs:label "XSL-FO fallback Event-B coverage"@en ;
+    rdfs:comment "Specified processing and appendix fallbacks. Not imported by the formatting module."@en .
+
+xslfo:EventB-fallback-XslFallback-FormattingObject a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "8-conformance" ;
+    ebcov:status "context" ;
+    ebcov:subject xslfo:FormattingObject ;
+    ebcov:rodinComponent "XslFallback.buc" ;
+    ebcov:rodinElement "FormattingObject" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#FormattingObject; class: Transition; claim: carrier. One carrier. Treatment subsets are not a split of the class and are not an owl:oneOf."@en ;
+    rdfs:label "EventB-fallback-XslFallback-FormattingObject"@en .
+
+xslfo:EventB-fallback-XslFallback-Processor a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "8-conformance" ;
+    ebcov:status "context" ;
+    ebcov:subject xslfo:XslProcessor ;
+    ebcov:rodinComponent "XslFallback.buc" ;
+    ebcov:rodinElement "Processor" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#XslProcessor; class: Transition; claim: carrier. Carrier set of processors."@en ;
+    rdfs:label "EventB-fallback-XslFallback-Processor"@en .
+
+xslfo:EventB-fallback-XslFallback-Phase a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "8-conformance" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "XslFallback.buc" ;
+    ebcov:rodinElement "Phase" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: none; class: Transition; claim: machine state. The fallback outcomes are machine state. Carrier none."@en ;
+    rdfs:label "EventB-fallback-XslFallback-Phase"@en .
+
+xslfo:EventB-fallback-XslFallback-pending a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "8-conformance" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "XslFallback.buc" ;
+    ebcov:rodinElement "pending" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: none; class: Transition; claim: machine state. Not yet processed. Carrier none."@en ;
+    rdfs:label "EventB-fallback-XslFallback-pending"@en .
+
+xslfo:EventB-fallback-XslFallback-processed a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "8-conformance" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "XslFallback.buc" ;
+    ebcov:rodinElement "processed" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: none; class: Transition; claim: machine state. Processed as specified. Carrier none."@en ;
+    rdfs:label "EventB-fallback-XslFallback-processed"@en .
+
+xslfo:EventB-fallback-XslFallback-ignored a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "8-conformance" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "XslFallback.buc" ;
+    ebcov:rodinElement "ignored" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: none; class: Transition; claim: machine state. Fallback drops the object. Carrier none."@en ;
+    rdfs:label "EventB-fallback-XslFallback-ignored"@en .
+
+xslfo:EventB-fallback-XslFallback-indicated a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "8-conformance" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "XslFallback.buc" ;
+    ebcov:rodinElement "indicated" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: none; class: Transition; claim: machine state. Fallback gives an indication. Carrier none."@en ;
+    rdfs:label "EventB-fallback-XslFallback-indicated"@en .
+
+xslfo:EventB-fallback-XslFallback-placed a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "8-conformance" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "XslFallback.buc" ;
+    ebcov:rodinElement "placed" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: none; class: Transition; claim: machine state. Fallback keeps and places the content. Carrier none."@en ;
+    rdfs:label "EventB-fallback-XslFallback-placed"@en .
+
+xslfo:EventB-fallback-XslFallback-promoted a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "8-conformance" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "XslFallback.buc" ;
+    ebcov:rodinElement "promoted" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: none; class: Transition; claim: machine state. Fallback promotes the content. Carrier none."@en ;
+    rdfs:label "EventB-fallback-XslFallback-promoted"@en .
+
+xslfo:EventB-fallback-XslFallback-masterSelected a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "8-conformance" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "XslFallback.buc" ;
+    ebcov:rodinElement "masterSelected" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: none; class: Transition; claim: machine state. Fallback selects the first conditional page master. Carrier none."@en ;
+    rdfs:label "EventB-fallback-XslFallback-masterSelected"@en .
+
+xslfo:EventB-fallback-XslFallback-ignoring a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "8-conformance" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "XslFallback.buc" ;
+    ebcov:rodinElement "ignoring" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: none; class: Transition; claim: machine state. ignoring is a machine subset of formatting objects. Carrier none."@en ;
+    rdfs:label "EventB-fallback-XslFallback-ignoring"@en .
+
+xslfo:EventB-fallback-XslFallback-indicating a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "8-conformance" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "XslFallback.buc" ;
+    ebcov:rodinElement "indicating" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: none; class: Transition; claim: machine state. indicating is a machine subset of formatting objects. Carrier none."@en ;
+    rdfs:label "EventB-fallback-XslFallback-indicating"@en .
+
+xslfo:EventB-fallback-XslFallback-placing a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "8-conformance" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "XslFallback.buc" ;
+    ebcov:rodinElement "placing" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: none; class: Transition; claim: machine state. placing is a machine subset of formatting objects. Carrier none."@en ;
+    rdfs:label "EventB-fallback-XslFallback-placing"@en .
+
+xslfo:EventB-fallback-XslFallback-promoting a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "8-conformance" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "XslFallback.buc" ;
+    ebcov:rodinElement "promoting" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: none; class: Transition; claim: machine state. promoting is a machine subset of formatting objects. Carrier none."@en ;
+    rdfs:label "EventB-fallback-XslFallback-promoting"@en .
+
+xslfo:EventB-fallback-XslFallback-mastering a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "8-conformance" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "XslFallback.buc" ;
+    ebcov:rodinElement "mastering" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: none; class: Transition; claim: machine state. mastering is a machine subset of formatting objects. Carrier none."@en ;
+    rdfs:label "EventB-fallback-XslFallback-mastering"@en .
+
+xslfo:EventB-fallback-XslFallback-phases a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "8-conformance" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "XslFallback.buc" ;
+    ebcov:rodinElement "phases" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: none; class: Transition; claim: partition(Phase,{pending},{processed},{ignored},{indicated},{placed},{promoted},{masterSelected}). The processing and fallback outcomes exhaust Phase."@en ;
+    rdfs:label "EventB-fallback-XslFallback-phases"@en .
+
+xslfo:EventB-fallback-XslFallback-sub_ignoring a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "8-conformance" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "XslFallback.buc" ;
+    ebcov:rodinElement "sub_ignoring" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#FormattingObject; class: Transition; claim: ignoring⊆FormattingObject. The ignoring treatment is a subset of the one formatting-object carrier."@en ;
+    rdfs:label "EventB-fallback-XslFallback-sub_ignoring"@en .
+
+xslfo:EventB-fallback-XslFallback-sub_indicating a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "8-conformance" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "XslFallback.buc" ;
+    ebcov:rodinElement "sub_indicating" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#FormattingObject; class: Transition; claim: indicating⊆FormattingObject. The indicating treatment is a subset of the one formatting-object carrier."@en ;
+    rdfs:label "EventB-fallback-XslFallback-sub_indicating"@en .
+
+xslfo:EventB-fallback-XslFallback-sub_placing a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "8-conformance" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "XslFallback.buc" ;
+    ebcov:rodinElement "sub_placing" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#FormattingObject; class: Transition; claim: placing⊆FormattingObject. The placing treatment is a subset of the one formatting-object carrier."@en ;
+    rdfs:label "EventB-fallback-XslFallback-sub_placing"@en .
+
+xslfo:EventB-fallback-XslFallback-sub_promoting a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "8-conformance" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "XslFallback.buc" ;
+    ebcov:rodinElement "sub_promoting" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#FormattingObject; class: Transition; claim: promoting⊆FormattingObject. The promoting treatment is a subset of the one formatting-object carrier."@en ;
+    rdfs:label "EventB-fallback-XslFallback-sub_promoting"@en .
+
+xslfo:EventB-fallback-XslFallback-sub_mastering a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "8-conformance" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "XslFallback.buc" ;
+    ebcov:rodinElement "sub_mastering" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#FormattingObject; class: Transition; claim: mastering⊆FormattingObject. The mastering treatment is a subset of the one formatting-object carrier."@en ;
+    rdfs:label "EventB-fallback-XslFallback-sub_mastering"@en .
+
+xslfo:EventB-fallback-Fallback-INITIALISATION a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "8-conformance" ;
+    ebcov:status "machine" ;
+    ebcov:subject xslfo:Formatting ;
+    ebcov:subject xslfo:FormattingObject ;
+    ebcov:subject xslfo:XslProcessor ;
+    ebcov:subject xslfo:Conformance ;
+    ebcov:rodinComponent "Fallback.bum" ;
+    ebcov:rodinElement "INITIALISATION" ;
+    ebcov:action "phase ≔ pending" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#FormattingObject; class: Transition; claim: phase ≔ pending. An object starts before the processor chooses specified processing or a fallback."@en ;
+    rdfs:label "EventB-fallback-Fallback-INITIALISATION"@en .
+
+xslfo:EventB-fallback-Fallback-treat a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "8-conformance" ;
+    ebcov:status "machine" ;
+    ebcov:subject xslfo:Formatting ;
+    ebcov:subject xslfo:FormattingObject ;
+    ebcov:subject xslfo:XslProcessor ;
+    ebcov:subject xslfo:Conformance ;
+    ebcov:rodinComponent "Fallback.bum" ;
+    ebcov:rodinElement "treat" ;
+    ebcov:guard "phase=pending" ;
+    ebcov:guard "o∈FormattingObject" ;
+    ebcov:guard "proc∈Processor" ;
+    ebcov:action "phase:∈{processed,ignored,indicated,placed,promoted,masterSelected}" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#FormattingObject; class: Transition; claim: phase=pending to phase:∈{processed,ignored,indicated,placed,promoted,masterSelected}. Clause 8 requires specified processing for the implemented level and a fallback otherwise. Fallback alone does not make the processor conformant."@en ;
+    rdfs:label "EventB-fallback-Fallback-treat"@en .
+
+xslfo:EventB-fallback-Fallback_flag-INITIALISATION a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "8-conformance" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xslfo:Formatting ;
+    ebcov:subject xslfo:FormattingObject ;
+    ebcov:subject xslfo:XslProcessor ;
+    ebcov:subject xslfo:Conformance ;
+    ebcov:rodinComponent "Fallback_flag.bum" ;
+    ebcov:rodinElement "INITIALISATION" ;
+    ebcov:action "phase ≔ pending" ;
+    ebcov:action "processedFlag ≔ FALSE" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#FormattingObject; class: Transition; claim: processedFlag ≔ FALSE. The processed flag starts false."@en ;
+    rdfs:label "EventB-fallback-Fallback_flag-INITIALISATION"@en .
+
+xslfo:EventB-fallback-Fallback_flag-processSpecified a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "8-conformance" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xslfo:Formatting ;
+    ebcov:subject xslfo:FormattingObject ;
+    ebcov:subject xslfo:XslProcessor ;
+    ebcov:subject xslfo:Conformance ;
+    ebcov:rodinComponent "Fallback_flag.bum" ;
+    ebcov:rodinElement "processSpecified" ;
+    ebcov:guard "phase=pending" ;
+    ebcov:guard "o∈FormattingObject" ;
+    ebcov:guard "proc∈Processor" ;
+    ebcov:guard "inLevel∈BOOL" ;
+    ebcov:guard "inLevel=TRUE" ;
+    ebcov:action "phase ≔ processed" ;
+    ebcov:action "processedFlag ≔ TRUE" ;
+    ebcov:refines "treat" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#FormattingObject; class: Transition; claim: phase ≔ processed. An object in the implemented level is processed as specified."@en ;
+    rdfs:label "EventB-fallback-Fallback_flag-processSpecified"@en .
+
+xslfo:EventB-fallback-Fallback_flag-ignoreObject a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "8-conformance" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xslfo:Formatting ;
+    ebcov:subject xslfo:FormattingObject ;
+    ebcov:subject xslfo:XslProcessor ;
+    ebcov:subject xslfo:Conformance ;
+    ebcov:rodinComponent "Fallback_flag.bum" ;
+    ebcov:rodinElement "ignoreObject" ;
+    ebcov:guard "phase=pending" ;
+    ebcov:guard "o∈FormattingObject" ;
+    ebcov:guard "proc∈Processor" ;
+    ebcov:guard "inLevel∈BOOL" ;
+    ebcov:guard "inLevel=FALSE" ;
+    ebcov:guard "o∈ignoring" ;
+    ebcov:action "phase ≔ ignored" ;
+    ebcov:action "processedFlag ≔ FALSE" ;
+    ebcov:refines "treat" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#FormattingObject; class: Transition; claim: phase ≔ ignored. The fallback drops the object."@en ;
+    rdfs:label "EventB-fallback-Fallback_flag-ignoreObject"@en .
+
+xslfo:EventB-fallback-Fallback_flag-indicateObject a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "8-conformance" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xslfo:Formatting ;
+    ebcov:subject xslfo:FormattingObject ;
+    ebcov:subject xslfo:XslProcessor ;
+    ebcov:subject xslfo:Conformance ;
+    ebcov:rodinComponent "Fallback_flag.bum" ;
+    ebcov:rodinElement "indicateObject" ;
+    ebcov:guard "phase=pending" ;
+    ebcov:guard "o∈FormattingObject" ;
+    ebcov:guard "proc∈Processor" ;
+    ebcov:guard "inLevel∈BOOL" ;
+    ebcov:guard "inLevel=FALSE" ;
+    ebcov:guard "o∈indicating" ;
+    ebcov:action "phase ≔ indicated" ;
+    ebcov:action "processedFlag ≔ FALSE" ;
+    ebcov:refines "treat" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#FormattingObject; class: Transition; claim: phase ≔ indicated. The fallback produces an indication that the content was not rendered as specified."@en ;
+    rdfs:label "EventB-fallback-Fallback_flag-indicateObject"@en .
+
+xslfo:EventB-fallback-Fallback_flag-placeObject a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "8-conformance" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xslfo:Formatting ;
+    ebcov:subject xslfo:FormattingObject ;
+    ebcov:subject xslfo:XslProcessor ;
+    ebcov:subject xslfo:Conformance ;
+    ebcov:rodinComponent "Fallback_flag.bum" ;
+    ebcov:rodinElement "placeObject" ;
+    ebcov:guard "phase=pending" ;
+    ebcov:guard "o∈FormattingObject" ;
+    ebcov:guard "proc∈Processor" ;
+    ebcov:guard "inLevel∈BOOL" ;
+    ebcov:guard "inLevel=FALSE" ;
+    ebcov:guard "o∈placing" ;
+    ebcov:action "phase ≔ placed" ;
+    ebcov:action "processedFlag ≔ FALSE" ;
+    ebcov:refines "treat" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#FormattingObject; class: Transition; claim: phase ≔ placed. The fallback keeps the content and places it."@en ;
+    rdfs:label "EventB-fallback-Fallback_flag-placeObject"@en .
+
+xslfo:EventB-fallback-Fallback_flag-promoteObject a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "8-conformance" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xslfo:Formatting ;
+    ebcov:subject xslfo:FormattingObject ;
+    ebcov:subject xslfo:XslProcessor ;
+    ebcov:subject xslfo:Conformance ;
+    ebcov:rodinComponent "Fallback_flag.bum" ;
+    ebcov:rodinElement "promoteObject" ;
+    ebcov:guard "phase=pending" ;
+    ebcov:guard "o∈FormattingObject" ;
+    ebcov:guard "proc∈Processor" ;
+    ebcov:guard "inLevel∈BOOL" ;
+    ebcov:guard "inLevel=FALSE" ;
+    ebcov:guard "o∈promoting" ;
+    ebcov:action "phase ≔ promoted" ;
+    ebcov:action "processedFlag ≔ FALSE" ;
+    ebcov:refines "treat" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#FormattingObject; class: Transition; claim: phase ≔ promoted. The fallback promotes the content and drops the wrapper."@en ;
+    rdfs:label "EventB-fallback-Fallback_flag-promoteObject"@en .
+
+xslfo:EventB-fallback-Fallback_flag-selectMaster a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "8-conformance" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xslfo:Formatting ;
+    ebcov:subject xslfo:FormattingObject ;
+    ebcov:subject xslfo:XslProcessor ;
+    ebcov:subject xslfo:Conformance ;
+    ebcov:rodinComponent "Fallback_flag.bum" ;
+    ebcov:rodinElement "selectMaster" ;
+    ebcov:guard "phase=pending" ;
+    ebcov:guard "o∈FormattingObject" ;
+    ebcov:guard "proc∈Processor" ;
+    ebcov:guard "inLevel∈BOOL" ;
+    ebcov:guard "inLevel=FALSE" ;
+    ebcov:guard "o∈mastering" ;
+    ebcov:action "phase ≔ masterSelected" ;
+    ebcov:action "processedFlag ≔ FALSE" ;
+    ebcov:refines "treat" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#FormattingObject; class: Transition; claim: phase ≔ masterSelected. The fallback uses the first conditional page master."@en ;
+    rdfs:label "EventB-fallback-Fallback_flag-selectMaster"@en .
+
+xslfo:EventB-fallback-Fallback_flag-glue a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "8-conformance" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xslfo:Formatting ;
+    ebcov:subject xslfo:FormattingObject ;
+    ebcov:subject xslfo:XslProcessor ;
+    ebcov:subject xslfo:Conformance ;
+    ebcov:rodinComponent "Fallback_flag.bum" ;
+    ebcov:rodinElement "glue" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#FormattingObject; class: Transition; claim: phase=processed⇔processedFlag=TRUE. The retained phase is processed exactly when the flag is true. The other outcomes stay on the phase."@en ;
+    rdfs:label "EventB-fallback-Fallback_flag-glue"@en .
+
+xslfo:EventB-fallback-Fallback_flag-processedFlag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "8-conformance" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xslfo:Formatting ;
+    ebcov:subject xslfo:FormattingObject ;
+    ebcov:subject xslfo:XslProcessor ;
+    ebcov:subject xslfo:Conformance ;
+    ebcov:rodinComponent "Fallback_flag.bum" ;
+    ebcov:rodinElement "processedFlag" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: none; class: Transition; claim: processedFlag. Machine flag. Carrier none."@en ;
+    rdfs:label "EventB-fallback-Fallback_flag-processedFlag"@en .
+

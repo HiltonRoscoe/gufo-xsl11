@@ -1,0 +1,37 @@
+machine EvaluationOrder /* Font-size is evaluated before other properties. Other properties have no required mutual order. */
+
+sees XslEvaluationOrder
+
+variables
+  phase
+
+invariants
+  @typing_phase phase∈Phase
+
+events
+  event INITIALISATION
+  then
+  @init_phase phase ≔ pending
+  end
+
+  event size /* The first evaluation step. */
+  any prop proc
+  where
+  @grd_phase phase=pending
+  @grd_prop prop∈FormattingProperty
+  @grd_proc proc∈Processor
+  then
+  @act_phase phase ≔ sized
+  end
+
+  event rest /* Later properties are evaluated only after that step, in any order. */
+  any prop proc
+  where
+  @grd_phase phase=sized
+  @grd_prop prop∈FormattingProperty
+  @grd_proc proc∈Processor
+  then
+  @act_phase phase:∈{sized,done}
+  end
+
+end

@@ -1,0 +1,67 @@
+machine PropertyRefinement_flag /* Concrete compute, evaluate, and realize events. Both computed and actual start from open. */
+
+refines PropertyRefinement
+
+sees XslPropertyRefinement
+
+variables
+  phase
+  computedFlag
+  actualFlag
+
+invariants
+  @typing_phase phase∈Phase
+  @typing_computed computedFlag∈BOOL
+  @typing_actual actualFlag∈BOOL
+  @glue_computed phase=computed⇔computedFlag=TRUE /* Gluing invariant. */
+  @glue_actual phase=actual⇔actualFlag=TRUE /* Gluing invariant. */
+
+events
+  event INITIALISATION
+  then
+  @init_phase phase ≔ open
+  @init_computedFlag computedFlag ≔ FALSE
+  @init_actualFlag actualFlag ≔ FALSE
+  end
+
+  event compute /* An absolute specified value becomes the computed value. */
+  refines refine
+  any prop proc
+  where
+  @grd_phase phase=open
+  @grd_prop prop∈FormattingProperty
+  @grd_proc proc∈Processor
+  then
+  @act_phase phase ≔ computed
+  @act_computedFlag computedFlag ≔ TRUE
+  @act_actualFlag actualFlag ≔ FALSE
+  end
+
+  event evaluate /* A property expression becomes the computed value. */
+  refines refine
+  any prop proc expr
+  where
+  @grd_phase phase=open
+  @grd_prop prop∈FormattingProperty
+  @grd_proc proc∈Processor
+  @grd_expr expr∈PropertyExpression
+  then
+  @act_phase phase ≔ computed
+  @act_computedFlag computedFlag ≔ TRUE
+  @act_actualFlag actualFlag ≔ FALSE
+  end
+
+  event realize /* A value is adjusted to the actual value used for rendering. */
+  refines refine
+  any prop proc
+  where
+  @grd_phase phase=open
+  @grd_prop prop∈FormattingProperty
+  @grd_proc proc∈Processor
+  then
+  @act_phase phase ≔ actual
+  @act_computedFlag computedFlag ≔ FALSE
+  @act_actualFlag actualFlag ≔ TRUE
+  end
+
+end

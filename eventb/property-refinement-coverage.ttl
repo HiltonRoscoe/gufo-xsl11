@@ -1,0 +1,246 @@
+@prefix ebcov: <https://hiltonroscoe.com/ns/gufo/eventb-coverage#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xslfo: <https://hiltonroscoe.com/ns/gufo/xslfo#> .
+
+<https://hiltonroscoe.com/ns/gufo/xslfo#property-refinement-eventb-coverage> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/eventb-coverage#> ;
+    rdfs:label "XSL-FO property refinement Event-B coverage"@en ;
+    rdfs:comment "Computed and actual values. Not imported by the formatting module."@en .
+
+xslfo:EventB-property-refinement-XslPropertyRefinement-FormattingProperty a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5-1-2-computed-values" ;
+    ebcov:clauseNumber "5-1-3-actual-values" ;
+    ebcov:clauseNumber "5-property-refinement-resolution" ;
+    ebcov:status "context" ;
+    ebcov:subject xslfo:FormattingProperty ;
+    ebcov:rodinComponent "XslPropertyRefinement.buc" ;
+    ebcov:rodinElement "FormattingProperty" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#FormattingProperty; class: Transition; claim: carrier. Carrier set of formatting properties. hasPropertyValue stays a datatype link."@en ;
+    rdfs:label "EventB-property-refinement-XslPropertyRefinement-FormattingProperty"@en .
+
+xslfo:EventB-property-refinement-XslPropertyRefinement-PropertyExpression a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5-9-1-property-context" ;
+    ebcov:status "context" ;
+    ebcov:subject xslfo:PropertyExpression ;
+    ebcov:rodinComponent "XslPropertyRefinement.buc" ;
+    ebcov:rodinElement "PropertyExpression" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#PropertyExpression; class: Transition; claim: carrier. Carrier set of property expressions. This is not an XPath expression class."@en ;
+    rdfs:label "EventB-property-refinement-XslPropertyRefinement-PropertyExpression"@en .
+
+xslfo:EventB-property-refinement-XslPropertyRefinement-Processor a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5-1-2-computed-values" ;
+    ebcov:clauseNumber "5-1-3-actual-values" ;
+    ebcov:clauseNumber "5-property-refinement-resolution" ;
+    ebcov:status "context" ;
+    ebcov:subject xslfo:XslProcessor ;
+    ebcov:rodinComponent "XslPropertyRefinement.buc" ;
+    ebcov:rodinElement "Processor" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#XslProcessor; class: Transition; claim: carrier. Carrier set of processors."@en ;
+    rdfs:label "EventB-property-refinement-XslPropertyRefinement-Processor"@en .
+
+xslfo:EventB-property-refinement-XslPropertyRefinement-Phase a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5-1-2-computed-values" ;
+    ebcov:clauseNumber "5-1-3-actual-values" ;
+    ebcov:clauseNumber "5-property-refinement-resolution" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "XslPropertyRefinement.buc" ;
+    ebcov:rodinElement "Phase" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: none; class: Transition; claim: machine state. Phase constants open, computed, and actual are machine state with carrier none. specifiedValue, computedValue, and actualValue stay OWL individuals and are not copied, because they are not a closed oneOf or AllDifferent."@en ;
+    rdfs:label "EventB-property-refinement-XslPropertyRefinement-Phase"@en .
+
+xslfo:EventB-property-refinement-XslPropertyRefinement-open a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5-1-2-computed-values" ;
+    ebcov:clauseNumber "5-1-3-actual-values" ;
+    ebcov:clauseNumber "5-property-refinement-resolution" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "XslPropertyRefinement.buc" ;
+    ebcov:rodinElement "open" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: none; class: Transition; claim: machine state. Before-state. Carrier none."@en ;
+    rdfs:label "EventB-property-refinement-XslPropertyRefinement-open"@en .
+
+xslfo:EventB-property-refinement-XslPropertyRefinement-computed a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5-1-2-computed-values" ;
+    ebcov:clauseNumber "5-1-3-actual-values" ;
+    ebcov:clauseNumber "5-property-refinement-resolution" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "XslPropertyRefinement.buc" ;
+    ebcov:rodinElement "computed" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: none; class: Transition; claim: machine state. Computed after-state. Carrier none."@en ;
+    rdfs:label "EventB-property-refinement-XslPropertyRefinement-computed"@en .
+
+xslfo:EventB-property-refinement-XslPropertyRefinement-actual a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5-1-2-computed-values" ;
+    ebcov:clauseNumber "5-1-3-actual-values" ;
+    ebcov:clauseNumber "5-property-refinement-resolution" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "XslPropertyRefinement.buc" ;
+    ebcov:rodinElement "actual" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: none; class: Transition; claim: machine state. Actual after-state. Carrier none."@en ;
+    rdfs:label "EventB-property-refinement-XslPropertyRefinement-actual"@en .
+
+xslfo:EventB-property-refinement-XslPropertyRefinement-phases a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5-1-2-computed-values" ;
+    ebcov:clauseNumber "5-1-3-actual-values" ;
+    ebcov:clauseNumber "5-property-refinement-resolution" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "XslPropertyRefinement.buc" ;
+    ebcov:rodinElement "phases" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: none; class: Transition; claim: partition(Phase,{open},{computed},{actual}). The three machine phases are distinct and exhaust Phase."@en ;
+    rdfs:label "EventB-property-refinement-XslPropertyRefinement-phases"@en .
+
+xslfo:EventB-property-refinement-PropertyRefinement-INITIALISATION a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5-1-2-computed-values" ;
+    ebcov:clauseNumber "5-1-3-actual-values" ;
+    ebcov:clauseNumber "5-property-refinement-resolution" ;
+    ebcov:status "machine" ;
+    ebcov:subject xslfo:Formatting ;
+    ebcov:subject xslfo:FormattingProperty ;
+    ebcov:subject xslfo:XslProcessor ;
+    ebcov:rodinComponent "PropertyRefinement.bum" ;
+    ebcov:rodinElement "INITIALISATION" ;
+    ebcov:action "phase ≔ open" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#FormattingProperty; class: Transition; claim: phase ≔ open. Refinement starts before a computed or actual value is chosen."@en ;
+    rdfs:label "EventB-property-refinement-PropertyRefinement-INITIALISATION"@en .
+
+xslfo:EventB-property-refinement-PropertyRefinement-refine a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5-1-2-computed-values" ;
+    ebcov:clauseNumber "5-1-3-actual-values" ;
+    ebcov:clauseNumber "5-property-refinement-resolution" ;
+    ebcov:status "machine" ;
+    ebcov:subject xslfo:Formatting ;
+    ebcov:subject xslfo:FormattingProperty ;
+    ebcov:subject xslfo:XslProcessor ;
+    ebcov:rodinComponent "PropertyRefinement.bum" ;
+    ebcov:rodinElement "refine" ;
+    ebcov:guard "phase=open" ;
+    ebcov:guard "prop∈FormattingProperty" ;
+    ebcov:guard "proc∈Processor" ;
+    ebcov:action "phase:∈{computed,actual}" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#FormattingProperty; class: Transition; claim: phase=open to phase:∈{computed,actual}. Clause 5 distinguishes a computed value from an actual value. The exposition note in section 5 does not require a separate phase between them, so both are reached from open."@en ;
+    rdfs:label "EventB-property-refinement-PropertyRefinement-refine"@en .
+
+xslfo:EventB-property-refinement-PropertyRefinement_flag-INITIALISATION a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5-1-2-computed-values" ;
+    ebcov:clauseNumber "5-1-3-actual-values" ;
+    ebcov:clauseNumber "5-property-refinement-resolution" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xslfo:Formatting ;
+    ebcov:subject xslfo:FormattingProperty ;
+    ebcov:subject xslfo:XslProcessor ;
+    ebcov:rodinComponent "PropertyRefinement_flag.bum" ;
+    ebcov:rodinElement "INITIALISATION" ;
+    ebcov:action "phase ≔ open" ;
+    ebcov:action "computedFlag ≔ FALSE" ;
+    ebcov:action "actualFlag ≔ FALSE" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#FormattingProperty; class: Transition; claim: flags false. Both outcome flags start false."@en ;
+    rdfs:label "EventB-property-refinement-PropertyRefinement_flag-INITIALISATION"@en .
+
+xslfo:EventB-property-refinement-PropertyRefinement_flag-compute a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5-1-2-computed-values" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xslfo:Formatting ;
+    ebcov:subject xslfo:FormattingProperty ;
+    ebcov:subject xslfo:XslProcessor ;
+    ebcov:rodinComponent "PropertyRefinement_flag.bum" ;
+    ebcov:rodinElement "compute" ;
+    ebcov:guard "phase=open" ;
+    ebcov:guard "prop∈FormattingProperty" ;
+    ebcov:guard "proc∈Processor" ;
+    ebcov:action "phase ≔ computed" ;
+    ebcov:action "computedFlag ≔ TRUE" ;
+    ebcov:action "actualFlag ≔ FALSE" ;
+    ebcov:refines "refine" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#FormattingProperty; class: Transition; claim: phase ≔ computed. An absolute specified value needs no further expression and becomes the computed value."@en ;
+    rdfs:label "EventB-property-refinement-PropertyRefinement_flag-compute"@en .
+
+xslfo:EventB-property-refinement-PropertyRefinement_flag-evaluate a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5-1-2-computed-values" ;
+    ebcov:clauseNumber "5-9-1-property-context" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xslfo:Formatting ;
+    ebcov:subject xslfo:FormattingProperty ;
+    ebcov:subject xslfo:PropertyExpression ;
+    ebcov:rodinComponent "PropertyRefinement_flag.bum" ;
+    ebcov:rodinElement "evaluate" ;
+    ebcov:guard "phase=open" ;
+    ebcov:guard "prop∈FormattingProperty" ;
+    ebcov:guard "proc∈Processor" ;
+    ebcov:guard "expr∈PropertyExpression" ;
+    ebcov:action "phase ≔ computed" ;
+    ebcov:action "computedFlag ≔ TRUE" ;
+    ebcov:action "actualFlag ≔ FALSE" ;
+    ebcov:refines "refine" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#PropertyExpression; class: Transition; claim: expr∈PropertyExpression to phase ≔ computed. When the specified value is an expression, evaluation reaches the computed value. The numeric product is not this assignment."@en ;
+    rdfs:label "EventB-property-refinement-PropertyRefinement_flag-evaluate"@en .
+
+xslfo:EventB-property-refinement-PropertyRefinement_flag-realize a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5-1-3-actual-values" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xslfo:Formatting ;
+    ebcov:subject xslfo:FormattingProperty ;
+    ebcov:subject xslfo:XslProcessor ;
+    ebcov:rodinComponent "PropertyRefinement_flag.bum" ;
+    ebcov:rodinElement "realize" ;
+    ebcov:guard "phase=open" ;
+    ebcov:guard "prop∈FormattingProperty" ;
+    ebcov:guard "proc∈Processor" ;
+    ebcov:action "phase ≔ actual" ;
+    ebcov:action "computedFlag ≔ FALSE" ;
+    ebcov:action "actualFlag ≔ TRUE" ;
+    ebcov:refines "refine" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#FormattingProperty; class: Transition; claim: phase ≔ actual. The actual value is the computed value adjusted to the medium. It is reached from open, not through a required computed phase."@en ;
+    rdfs:label "EventB-property-refinement-PropertyRefinement_flag-realize"@en .
+
+xslfo:EventB-property-refinement-PropertyRefinement_flag-glue_computed a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5-1-2-computed-values" ;
+    ebcov:clauseNumber "5-1-3-actual-values" ;
+    ebcov:clauseNumber "5-property-refinement-resolution" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xslfo:Formatting ;
+    ebcov:subject xslfo:FormattingProperty ;
+    ebcov:subject xslfo:XslProcessor ;
+    ebcov:rodinComponent "PropertyRefinement_flag.bum" ;
+    ebcov:rodinElement "glue_computed" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#FormattingProperty; class: Transition; claim: phase=computed⇔computedFlag=TRUE. The retained phase is computed exactly when the computed flag is true."@en ;
+    rdfs:label "EventB-property-refinement-PropertyRefinement_flag-glue_computed"@en .
+
+xslfo:EventB-property-refinement-PropertyRefinement_flag-glue_actual a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5-1-2-computed-values" ;
+    ebcov:clauseNumber "5-1-3-actual-values" ;
+    ebcov:clauseNumber "5-property-refinement-resolution" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xslfo:Formatting ;
+    ebcov:subject xslfo:FormattingProperty ;
+    ebcov:subject xslfo:XslProcessor ;
+    ebcov:rodinComponent "PropertyRefinement_flag.bum" ;
+    ebcov:rodinElement "glue_actual" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#FormattingProperty; class: Transition; claim: phase=actual⇔actualFlag=TRUE. The retained phase is actual exactly when the actual flag is true."@en ;
+    rdfs:label "EventB-property-refinement-PropertyRefinement_flag-glue_actual"@en .
+
+xslfo:EventB-property-refinement-PropertyRefinement_flag-computedFlag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5-1-2-computed-values" ;
+    ebcov:clauseNumber "5-1-3-actual-values" ;
+    ebcov:clauseNumber "5-property-refinement-resolution" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xslfo:Formatting ;
+    ebcov:subject xslfo:FormattingProperty ;
+    ebcov:subject xslfo:XslProcessor ;
+    ebcov:rodinComponent "PropertyRefinement_flag.bum" ;
+    ebcov:rodinElement "computedFlag" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: none; class: Transition; claim: computedFlag. Machine flag for the computed outcome. Carrier none. Not an OWL individual."@en ;
+    rdfs:label "EventB-property-refinement-PropertyRefinement_flag-computedFlag"@en .
+
+xslfo:EventB-property-refinement-PropertyRefinement_flag-actualFlag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5-1-2-computed-values" ;
+    ebcov:clauseNumber "5-1-3-actual-values" ;
+    ebcov:clauseNumber "5-property-refinement-resolution" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xslfo:Formatting ;
+    ebcov:subject xslfo:FormattingProperty ;
+    ebcov:subject xslfo:XslProcessor ;
+    ebcov:rodinComponent "PropertyRefinement_flag.bum" ;
+    ebcov:rodinElement "actualFlag" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: none; class: Transition; claim: actualFlag. Machine flag for the actual outcome. Carrier none."@en ;
+    rdfs:label "EventB-property-refinement-PropertyRefinement_flag-actualFlag"@en .
+

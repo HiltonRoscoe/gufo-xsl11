@@ -1,0 +1,15 @@
+context XslAutoRestore /* Carrier for auto-restore. The switch is a formatting object. Not the formatting event. */
+
+sets
+  FormattingObject /* The multi-switch. */
+  Phase /* Machine state. */
+
+constants
+  active
+  restored
+  retained
+
+axioms
+  @phases partition(Phase,{active},{restored},{retained}) /* Restore outcomes. */
+
+end

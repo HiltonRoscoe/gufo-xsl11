@@ -1,0 +1,651 @@
+@prefix ebcov: <https://hiltonroscoe.com/ns/gufo/eventb-coverage#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xslfo: <https://hiltonroscoe.com/ns/gufo/xslfo#> .
+
+<https://hiltonroscoe.com/ns/gufo/xslfo#remaining-eventb-coverage> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/eventb-coverage#> ;
+    rdfs:label "XSL-FO remaining Event-B coverage"@en ;
+    rdfs:comment "Sentences that stay in OWL or are not discharged. This document does not import the formatting module."@en .
+
+xslfo:EventB-remaining-tree a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "1-1-1-tree-transformations" ;
+    ebcov:clauseNumber "1-2-2-selectors-and-tree-construction" ;
+    ebcov:clauseNumber "2-xsl-transformation" ;
+    ebcov:clauseNumber "2-1-tree-construction" ;
+    ebcov:status "recorded" ;
+    ebcov:rationale "event: none; carrier: none; class: Not imported; claim: not-imported https://hiltonroscoe.com/ns/gufo/xslt30#. Tree construction is the cited XSLT edition. This ontology does not import xslt30, and xslfo:Formatting is the area-producing event, so the construction event is not a carrier here."@en ;
+    rdfs:label "EventB-remaining-tree"@en .
+
+xslfo:EventB-remaining-render a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "1-1-2-formatting" ;
+    ebcov:clauseNumber "4-9-1-geometry" ;
+    ebcov:status "recorded" ;
+    ebcov:subject xslfo:Formatting ;
+    ebcov:subject xslfo:Area ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#Area; class: Undetermined; claim: unresolved. Clause 1.1.2 says rendering is not described in detail, so it names no single after-state."@en ;
+    rdfs:label "EventB-remaining-render"@en .
+
+xslfo:EventB-remaining-character a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "6-6-3-fo-character" ;
+    ebcov:status "recorded" ;
+    ebcov:subject xslfo:Character ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#Character; class: Undetermined; claim: unresolved. An illegal fo:character is an error and the clause does not choose one recovery."@en ;
+    rdfs:label "EventB-remaining-character"@en .
+
+xslfo:EventB-remaining-foreign a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "6-6-6-fo-instream-foreign-object" ;
+    ebcov:status "recorded" ;
+    ebcov:subject xslfo:InstreamForeignObject ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: none; class: Not imported; claim: not-imported https://hiltonroscoe.com/ns/gufo/xml#. The instream foreign object carries a child in another vocabulary. That child is an XML node, and this ontology does not import xml."@en ;
+    rdfs:label "EventB-remaining-foreign"@en .
+
+xslfo:EventB-remaining-dsssl a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "4-2-1-area-types" ;
+    ebcov:status "recorded" ;
+    ebcov:subject xslfo:Area ;
+    ebcov:rationale "event: none; carrier: none; class: Not imported; claim: not-imported https://hiltonroscoe.com/ns/gufo/dsssl#flow-objects. A DSSSL flow object is not a carrier. The formatting module does not import the DSSSL flow-object ontology, and the alignment is not stated."@en ;
+    rdfs:label "EventB-remaining-dsssl"@en .
+
+xslfo:EventB-remaining-relax-impl a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3-introduction-to-formatting" ;
+    ebcov:status "recorded" ;
+    ebcov:subject xslfo:Formatting ;
+    ebcov:subject xslfo:Area ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#Area; class: Undetermined; claim: unresolved. Clause 3 leaves to the implementation which constraints it may relax, so there is no single after-state."@en ;
+    rdfs:label "EventB-remaining-relax-impl"@en .
+
+xslfo:EventB-remaining-interleave a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "3-introduction-to-formatting" ;
+    ebcov:clauseNumber "3-1-conceptual-procedure" ;
+    ebcov:status "recorded" ;
+    ebcov:subject xslfo:Formatting ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: none; class: Undetermined; claim: unresolved. Clause 3 allows the refinement and area steps to be interleaved and does not require one total order. The developments are not guarded against each other."@en ;
+    rdfs:label "EventB-remaining-interleave"@en .
+
+xslfo:EventB-remaining-exposition a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5-property-refinement-resolution" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:rationale "event: none; carrier: none; class: Shape; claim: order. The section 5 note lists refinement steps for exposition and says a conforming implementation need only achieve the effect. The list is not a required phase. The shape stays in the ontology."@en ;
+    rdfs:label "EventB-remaining-exposition"@en .
+
+xslfo:EventB-remaining-precision a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5-2-shorthand-expansion" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject xslfo:FormattingProperty ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#FormattingProperty; class: Shape; claim: order. Increasing precision, from border through border-top to border-top-color, orders co-existing shorthand specifications. The effective-value machine does not make that list a required phase."@en ;
+    rdfs:label "EventB-remaining-precision"@en .
+
+xslfo:EventB-remaining-stack a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "4-2-5-stacking-constraints" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject xslfo:Area ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#Area; class: Shape; claim: order. Stacking constraints order areas that are present together. The order is not a phase."@en ;
+    rdfs:label "EventB-remaining-stack"@en .
+
+xslfo:EventB-remaining-tree-order a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "4-2-4-tree-ordering" ;
+    ebcov:clauseNumber "6-12-1-1-floats" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject xslfo:Area ;
+    ebcov:subject xslfo:Float ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#Area; class: Shape; claim: order. The area-tree order, including the float exceptions, orders areas that co-exist. Producing an area is the area-production machine."@en ;
+    rdfs:label "EventB-remaining-tree-order"@en .
+
+xslfo:EventB-remaining-line-algo a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "4-7-2-line-building" ;
+    ebcov:clauseNumber "3-1-conceptual-procedure" ;
+    ebcov:status "recorded" ;
+    ebcov:subject xslfo:LineArea ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#LineArea; class: Undetermined; claim: unresolved. Clause 4.7.2 does not specify the line-breaking algorithm, so the line that is chosen has no single after-state."@en ;
+    rdfs:label "EventB-remaining-line-algo"@en .
+
+xslfo:EventB-remaining-line-order a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "4-7-2-line-building" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject xslfo:LineArea ;
+    ebcov:subject xslfo:InlineArea ;
+    ebcov:subject xslfo:GlyphArea ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#GlyphArea; class: Shape; claim: order. The ordering constraints on a line relate areas that are present together. They are not a phase."@en ;
+    rdfs:label "EventB-remaining-line-order"@en .
+
+xslfo:EventB-remaining-keeps a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "4-8-keeps-and-breaks" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject xslfo:Area ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#Area; class: Shape; claim: order. Keeps and breaks constrain co-existing areas. They do not replace a phase value."@en ;
+    rdfs:label "EventB-remaining-keeps"@en .
+
+xslfo:EventB-remaining-grammar a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5-9-1-property-context" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject xslfo:PropertyExpression ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#PropertyExpression; class: Shape; claim: order. The expression grammar lists co-existing parts of one property expression. It is not a phase. Reaching a computed value is the property-refinement machine."@en ;
+    rdfs:label "EventB-remaining-grammar"@en .
+
+xslfo:EventB-remaining-levels a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "8-conformance" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject xslfo:ConformanceLevel ;
+    ebcov:subject xslfo:Basic ;
+    ebcov:subject xslfo:Extended ;
+    ebcov:subject xslfo:Complete ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#ConformanceLevel; class: Classification; claim: enumeration. Basic, Extended, and Complete are the closed AllDifferent. The effective-value machine copies them and adds no member. The enumeration stays in OWL."@en ;
+    rdfs:label "EventB-remaining-levels"@en .
+
+xslfo:EventB-remaining-conformance-situation a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "8-conformance" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject xslfo:Conformance ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#Conformance; class: Classification; claim: inherence. Conformance is a situation. Processing only the fallback does not make that situation obtain. It is not a phase."@en ;
+    rdfs:label "EventB-remaining-conformance-situation"@en .
+
+xslfo:EventB-remaining-may-level a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "8-conformance" ;
+    ebcov:status "recorded" ;
+    ebcov:subject xslfo:XslProcessor ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#XslProcessor; class: Undetermined; claim: unresolved. An implementation may process objects outside its level. The permission does not choose one after-state."@en ;
+    rdfs:label "EventB-remaining-may-level"@en .
+
+xslfo:EventB-remaining-writing-mode a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "8-conformance" ;
+    ebcov:clauseNumber "7-29-7-writing-mode" ;
+    ebcov:status "recorded" ;
+    ebcov:subject xslfo:Area ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#Area; class: Undetermined; claim: unresolved. An unsupported writing mode should show a missing-glyph message or some indication. The clause offers both and does not choose."@en ;
+    rdfs:label "EventB-remaining-writing-mode"@en .
+
+xslfo:EventB-remaining-indication-text a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "8-conformance" ;
+    ebcov:status "recorded" ;
+    ebcov:subject xslfo:FormattingObject ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#FormattingObject; class: Undetermined; claim: unresolved. The fallback phase indicated is the fallback machine. The wording of the indication is not a single after-state."@en ;
+    rdfs:label "EventB-remaining-indication-text"@en .
+
+xslfo:EventB-remaining-marker-order a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "7-25-4-retrieve-position" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject xslfo:Marker ;
+    ebcov:subject xslfo:RetrieveMarker ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#Marker; class: Shape; claim: order. first-starting, first-including-carryover, last-starting, and last-ending order co-existing markers. Retrieval completing is the marker-retrieval machine."@en ;
+    rdfs:label "EventB-remaining-marker-order"@en .
+
+xslfo:EventB-remaining-case-order a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "6-9-4-fo-multi-case" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject xslfo:MultiCase ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#MultiCase; class: Shape; claim: order. The child order of multi-case objects is an order of co-existing cases. It is not a phase."@en ;
+    rdfs:label "EventB-remaining-case-order"@en .
+
+xslfo:EventB-remaining-one-case a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "6-9-3-fo-multi-switch" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject xslfo:MultiSwitch ;
+    ebcov:subject xslfo:MultiCase ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#MultiSwitch; class: Classification; claim: cardinality. At most one case of a switch is visible. That cardinality stays in OWL. The visibility change is the case-switch machine."@en ;
+    rdfs:label "EventB-remaining-one-case"@en .
+
+xslfo:EventB-remaining-master-order a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "6-4-12-fo-conditional-page-master-reference" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject xslfo:FormattingObject ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#FormattingObject; class: Shape; claim: order. The first matching conditional page master is an order of co-existing alternatives. Selecting it as a fallback outcome is the fallback machine."@en ;
+    rdfs:label "EventB-remaining-master-order"@en .
+
+xslfo:EventB-remaining-css a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "4-2-1-area-types" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject xslfo:Area ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#Area; class: Classification; claim: disjoint. Areas are not CSS boxes. No CSS ontology is imported, so this row names no CSS class. The disjointness stays with Area."@en ;
+    rdfs:label "EventB-remaining-css"@en .
+
+xslfo:EventB-remaining-bidi a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "7-29-6-unicode-bidi" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject xslfo:GlyphArea ;
+    ebcov:subject xslfo:BidiOverride ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#GlyphArea; class: Shape; claim: order. The bidirectional reordering is an order of co-existing glyph areas. The Unicode algorithm is not a phase and no ontology of that annex is imported."@en ;
+    rdfs:label "EventB-remaining-bidi"@en .
+
+xslfo:EventB-remaining-change-bar a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "6-13-3-fo-change-bar-end" ;
+    ebcov:status "recorded" ;
+    ebcov:subject xslfo:ChangeBarEnd ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#ChangeBarEnd; class: Undetermined; claim: unresolved. An unmatched change-bar end should be ignored. The recommendation does not fix one required after-state."@en ;
+    rdfs:label "EventB-remaining-change-bar"@en .
+
+xslfo:EventB-remaining-space-arithmetic a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "4-3-1-space-resolution-rules" ;
+    ebcov:status "recorded" ;
+    ebcov:subject xslfo:Trait ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#Trait; class: Transition; claim: resolved minimum optimum and maximum. The merged space takes the common optimum, the greatest minimum, and the least maximum. This family's Event-B checker rejects a numeric literal and an arithmetic operator, so the length assignment is not emitted. Suppression and keeping are the space-resolution machine. hasTraitValue stays the lexical link."@en ;
+    rdfs:label "EventB-remaining-space-arithmetic"@en .
+
+xslfo:EventB-remaining-lengths a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5-9-7-1-percents" ;
+    ebcov:clauseNumber "5-9-7-2-relative-lengths" ;
+    ebcov:clauseNumber "5-9-13-1-pixels" ;
+    ebcov:status "recorded" ;
+    ebcov:subject xslfo:PropertyExpression ;
+    ebcov:subject xslfo:FormattingProperty ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#PropertyExpression; class: Transition; claim: numeric length. A percent, an em, and a pixel are products of a reference length. The Event-B checker rejects the operator and the numeric literal, so the product is not emitted. The computed phase is the property-refinement machine."@en ;
+    rdfs:label "EventB-remaining-lengths"@en .
+
+xslfo:EventB-remaining-border-zero a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5-1-2-computed-values" ;
+    ebcov:status "recorded" ;
+    ebcov:subject xslfo:FormattingProperty ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#FormattingProperty; class: Transition; claim: border width zero. A border whose style is none has computed width zero. The checker rejects that numeric literal, so the width is not an assignment. The computed phase is already the property-refinement machine."@en ;
+    rdfs:label "EventB-remaining-border-zero"@en .
+
+xslfo:EventB-remaining-functions a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5-10-1-number-functions" ;
+    ebcov:clauseNumber "5-10-2-color-functions" ;
+    ebcov:clauseNumber "5-10-3-font-functions" ;
+    ebcov:clauseNumber "5-10-4-property-value-functions" ;
+    ebcov:status "recorded" ;
+    ebcov:subject xslfo:PropertyExpression ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#PropertyExpression; class: Transition; claim: function result. Number, color, font, and property-value functions return a computed result. The checker rejects the arithmetic and the literals, so those results are not assignments."@en ;
+    rdfs:label "EventB-remaining-functions"@en .
+
+xslfo:EventB-remaining-properties a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "7-formatting-properties" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject xslfo:FormattingProperty ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#FormattingProperty; class: Classification; claim: inherence. Each property value inheres in one formatting object through hasPropertyValue. The tables in section 7 restate that inherence and are not phases. Unit arithmetic is not the class."@en ;
+    rdfs:label "EventB-remaining-properties"@en .
+
+xslfo:EventB-remaining-fo-subclass a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "6-1-1-definitions-common-to-many-formatting-objects" ;
+    ebcov:clauseNumber "6.4" ;
+    ebcov:clauseNumber "6.5" ;
+    ebcov:clauseNumber "6.6" ;
+    ebcov:clauseNumber "6.7" ;
+    ebcov:clauseNumber "6.8" ;
+    ebcov:clauseNumber "6.9" ;
+    ebcov:clauseNumber "6.10" ;
+    ebcov:clauseNumber "6.11" ;
+    ebcov:clauseNumber "6.12" ;
+    ebcov:clauseNumber "6.13" ;
+    ebcov:clauseNumber "6-4-2-fo-root" ;
+    ebcov:clauseNumber "6-4-3-fo-declarations" ;
+    ebcov:clauseNumber "6-4-4-fo-color-profile" ;
+    ebcov:clauseNumber "6-4-5-fo-page-sequence" ;
+    ebcov:clauseNumber "6-4-6-fo-page-sequence-wrapper" ;
+    ebcov:clauseNumber "6-4-7-fo-layout-master-set" ;
+    ebcov:clauseNumber "6-4-8-fo-page-sequence-master" ;
+    ebcov:clauseNumber "6-4-9-fo-single-page-master-reference" ;
+    ebcov:clauseNumber "6-4-10-fo-repeatable-page-master-reference" ;
+    ebcov:clauseNumber "6-4-11-fo-repeatable-page-master-alternatives" ;
+    ebcov:clauseNumber "6-4-12-fo-conditional-page-master-reference" ;
+    ebcov:clauseNumber "6-4-13-fo-simple-page-master" ;
+    ebcov:clauseNumber "6-4-14-fo-region-body" ;
+    ebcov:clauseNumber "6-4-15-fo-region-before" ;
+    ebcov:clauseNumber "6-4-16-fo-region-after" ;
+    ebcov:clauseNumber "6-4-17-fo-region-start" ;
+    ebcov:clauseNumber "6-4-18-fo-region-end" ;
+    ebcov:clauseNumber "6-4-19-fo-flow" ;
+    ebcov:clauseNumber "6-4-20-fo-static-content" ;
+    ebcov:clauseNumber "6-4-21-fo-title" ;
+    ebcov:clauseNumber "6-4-22-fo-flow-map" ;
+    ebcov:clauseNumber "6-4-23-fo-flow-assignment" ;
+    ebcov:clauseNumber "6-4-24-fo-flow-source-list" ;
+    ebcov:clauseNumber "6-4-25-fo-flow-name-specifier" ;
+    ebcov:clauseNumber "6-4-26-fo-flow-target-list" ;
+    ebcov:clauseNumber "6-4-27-fo-region-name-specifier" ;
+    ebcov:clauseNumber "6-5-2-fo-block" ;
+    ebcov:clauseNumber "6-5-3-fo-block-container" ;
+    ebcov:clauseNumber "N43" ;
+    ebcov:clauseNumber "6-6-3-fo-character" ;
+    ebcov:clauseNumber "6-6-4-fo-initial-property-set" ;
+    ebcov:clauseNumber "6-6-5-fo-external-graphic" ;
+    ebcov:clauseNumber "6-6-6-fo-instream-foreign-object" ;
+    ebcov:clauseNumber "6-6-7-fo-inline" ;
+    ebcov:clauseNumber "6-6-8-fo-inline-container" ;
+    ebcov:clauseNumber "6-6-9-fo-leader" ;
+    ebcov:clauseNumber "6-6-10-fo-page-number" ;
+    ebcov:clauseNumber "6-6-11-fo-page-number-citation" ;
+    ebcov:clauseNumber "6-6-12-fo-page-number-citation-last" ;
+    ebcov:clauseNumber "6-6-13-fo-folio-prefix" ;
+    ebcov:clauseNumber "6-6-14-fo-folio-suffix" ;
+    ebcov:clauseNumber "6-6-15-fo-scaling-value-citation" ;
+    ebcov:clauseNumber "6-7-2-fo-table-and-caption" ;
+    ebcov:clauseNumber "6-7-3-fo-table" ;
+    ebcov:clauseNumber "6-7-4-fo-table-column" ;
+    ebcov:clauseNumber "6-7-5-fo-table-caption" ;
+    ebcov:clauseNumber "6-7-6-fo-table-header" ;
+    ebcov:clauseNumber "6-7-7-fo-table-footer" ;
+    ebcov:clauseNumber "6-7-8-fo-table-body" ;
+    ebcov:clauseNumber "6-7-9-fo-table-row" ;
+    ebcov:clauseNumber "6-7-10-fo-table-cell" ;
+    ebcov:clauseNumber "6-8-2-fo-list-block" ;
+    ebcov:clauseNumber "6-8-3-fo-list-item" ;
+    ebcov:clauseNumber "6-8-4-fo-list-item-body" ;
+    ebcov:clauseNumber "6-8-5-fo-list-item-label" ;
+    ebcov:clauseNumber "6-9-2-fo-basic-link" ;
+    ebcov:clauseNumber "6-9-3-fo-multi-switch" ;
+    ebcov:clauseNumber "6-9-4-fo-multi-case" ;
+    ebcov:clauseNumber "6-9-5-fo-multi-toggle" ;
+    ebcov:clauseNumber "6-9-6-fo-multi-properties" ;
+    ebcov:clauseNumber "6-9-7-fo-multi-property-set" ;
+    ebcov:clauseNumber "6-10-2-fo-index-page-number-prefix" ;
+    ebcov:clauseNumber "6-10-3-fo-index-page-number-suffix" ;
+    ebcov:clauseNumber "6-10-4-fo-index-range-begin" ;
+    ebcov:clauseNumber "6-10-5-fo-index-range-end" ;
+    ebcov:clauseNumber "6-10-6-fo-index-key-reference" ;
+    ebcov:clauseNumber "6-10-7-fo-index-page-citation-list" ;
+    ebcov:clauseNumber "6-10-8-fo-index-page-citation-list-separator" ;
+    ebcov:clauseNumber "6-10-9-fo-index-page-citation-range-separator" ;
+    ebcov:clauseNumber "6-11-1-fo-bookmark-tree" ;
+    ebcov:clauseNumber "6-11-2-fo-bookmark" ;
+    ebcov:clauseNumber "6-11-3-fo-bookmark-title" ;
+    ebcov:clauseNumber "6-12-2-fo-float" ;
+    ebcov:clauseNumber "6-12-3-fo-footnote" ;
+    ebcov:clauseNumber "6-12-4-fo-footnote-body" ;
+    ebcov:clauseNumber "6-13-2-fo-change-bar-begin" ;
+    ebcov:clauseNumber "6-13-3-fo-change-bar-end" ;
+    ebcov:clauseNumber "6-13-4-fo-wrapper" ;
+    ebcov:clauseNumber "6-13-5-fo-marker" ;
+    ebcov:clauseNumber "6-13-6-fo-retrieve-marker" ;
+    ebcov:clauseNumber "6-13-7-fo-retrieve-table-marker" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject xslfo:FormattingObject ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#FormattingObject; class: Classification; claim: subclass. Each formatting-object class is a subclass of formatting object and stays disjoint from Area. Generating an area is the area-production machine, not this row."@en ;
+    rdfs:label "EventB-remaining-fo-subclass"@en .
+
+xslfo:EventB-remaining-property-subclass a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "7-formatting-properties" ;
+    ebcov:clauseNumber "7-5-1-source-document" ;
+    ebcov:clauseNumber "7-5-2-role" ;
+    ebcov:clauseNumber "7-6-1-absolute-position" ;
+    ebcov:clauseNumber "7-6-2-top" ;
+    ebcov:clauseNumber "7-6-3-right" ;
+    ebcov:clauseNumber "7-6-4-bottom" ;
+    ebcov:clauseNumber "7-6-5-left" ;
+    ebcov:clauseNumber "7-7-1-azimuth" ;
+    ebcov:clauseNumber "7-7-2-cue-after" ;
+    ebcov:clauseNumber "7-7-3-cue-before" ;
+    ebcov:clauseNumber "7-7-4-elevation" ;
+    ebcov:clauseNumber "7-7-5-pause-after" ;
+    ebcov:clauseNumber "7-7-6-pause-before" ;
+    ebcov:clauseNumber "7-7-7-pitch" ;
+    ebcov:clauseNumber "7-7-8-pitch-range" ;
+    ebcov:clauseNumber "7-7-9-play-during" ;
+    ebcov:clauseNumber "7-7-10-richness" ;
+    ebcov:clauseNumber "7-7-11-speak" ;
+    ebcov:clauseNumber "7-7-12-speak-header" ;
+    ebcov:clauseNumber "7-7-13-speak-numeral" ;
+    ebcov:clauseNumber "7-7-14-speak-punctuation" ;
+    ebcov:clauseNumber "7-7-15-speech-rate" ;
+    ebcov:clauseNumber "7-7-16-stress" ;
+    ebcov:clauseNumber "7-7-17-voice-family" ;
+    ebcov:clauseNumber "7-7-18-volume" ;
+    ebcov:clauseNumber "7-8-1-background-attachment" ;
+    ebcov:clauseNumber "7-8-2-background-color" ;
+    ebcov:clauseNumber "7-8-3-background-image" ;
+    ebcov:clauseNumber "7-8-4-background-repeat" ;
+    ebcov:clauseNumber "7-8-5-background-position-horizontal" ;
+    ebcov:clauseNumber "7-8-6-background-position-vertical" ;
+    ebcov:clauseNumber "7-8-7-border-before-color" ;
+    ebcov:clauseNumber "7-8-8-border-before-style" ;
+    ebcov:clauseNumber "7-8-9-border-before-width" ;
+    ebcov:clauseNumber "7-8-10-border-after-color" ;
+    ebcov:clauseNumber "7-8-11-border-after-style" ;
+    ebcov:clauseNumber "7-8-12-border-after-width" ;
+    ebcov:clauseNumber "7-8-13-border-start-color" ;
+    ebcov:clauseNumber "7-8-14-border-start-style" ;
+    ebcov:clauseNumber "7-8-15-border-start-width" ;
+    ebcov:clauseNumber "7-8-16-border-end-color" ;
+    ebcov:clauseNumber "7-8-17-border-end-style" ;
+    ebcov:clauseNumber "7-8-18-border-end-width" ;
+    ebcov:clauseNumber "7-8-19-border-top-color" ;
+    ebcov:clauseNumber "7-8-20-border-top-style" ;
+    ebcov:clauseNumber "7-8-21-border-top-width" ;
+    ebcov:clauseNumber "7-8-22-border-bottom-color" ;
+    ebcov:clauseNumber "7-8-23-border-bottom-style" ;
+    ebcov:clauseNumber "7-8-24-border-bottom-width" ;
+    ebcov:clauseNumber "7-8-25-border-left-color" ;
+    ebcov:clauseNumber "7-8-26-border-left-style" ;
+    ebcov:clauseNumber "7-8-27-border-left-width" ;
+    ebcov:clauseNumber "7-8-28-border-right-color" ;
+    ebcov:clauseNumber "7-8-29-border-right-style" ;
+    ebcov:clauseNumber "7-8-30-border-right-width" ;
+    ebcov:clauseNumber "7-8-31-padding-before" ;
+    ebcov:clauseNumber "7-8-32-padding-after" ;
+    ebcov:clauseNumber "7-8-33-padding-start" ;
+    ebcov:clauseNumber "7-8-34-padding-end" ;
+    ebcov:clauseNumber "7-8-35-padding-top" ;
+    ebcov:clauseNumber "7-8-36-padding-bottom" ;
+    ebcov:clauseNumber "7-8-37-padding-left" ;
+    ebcov:clauseNumber "7-8-38-padding-right" ;
+    ebcov:clauseNumber "7-9-2-font-family" ;
+    ebcov:clauseNumber "7-9-3-font-selection-strategy" ;
+    ebcov:clauseNumber "7-9-4-font-size" ;
+    ebcov:clauseNumber "7-9-5-font-stretch" ;
+    ebcov:clauseNumber "7-9-6-font-size-adjust" ;
+    ebcov:clauseNumber "7-9-7-font-style" ;
+    ebcov:clauseNumber "7-9-8-font-variant" ;
+    ebcov:clauseNumber "7-9-9-font-weight" ;
+    ebcov:clauseNumber "7-10-1-country" ;
+    ebcov:clauseNumber "7-10-2-language" ;
+    ebcov:clauseNumber "7-10-3-script" ;
+    ebcov:clauseNumber "7-10-4-hyphenate" ;
+    ebcov:clauseNumber "7-10-5-hyphenation-character" ;
+    ebcov:clauseNumber "7-10-6-hyphenation-push-character-count" ;
+    ebcov:clauseNumber "7-10-7-hyphenation-remain-character-count" ;
+    ebcov:clauseNumber "7-11-1-margin-top" ;
+    ebcov:clauseNumber "7-11-2-margin-bottom" ;
+    ebcov:clauseNumber "7-11-3-margin-left" ;
+    ebcov:clauseNumber "7-11-4-margin-right" ;
+    ebcov:clauseNumber "7-11-5-space-before" ;
+    ebcov:clauseNumber "7-11-6-space-after" ;
+    ebcov:clauseNumber "7-11-7-start-indent" ;
+    ebcov:clauseNumber "7-11-8-end-indent" ;
+    ebcov:clauseNumber "7-12-5-space-end" ;
+    ebcov:clauseNumber "7-12-6-space-start" ;
+    ebcov:clauseNumber "7-13-5-relative-position" ;
+    ebcov:clauseNumber "7-14-1-alignment-adjust" ;
+    ebcov:clauseNumber "7-14-2-alignment-baseline" ;
+    ebcov:clauseNumber "7-14-3-baseline-shift" ;
+    ebcov:clauseNumber "7-14-4-display-align" ;
+    ebcov:clauseNumber "7-14-5-dominant-baseline" ;
+    ebcov:clauseNumber "7-14-6-relative-align" ;
+    ebcov:clauseNumber "7-15-1-allowed-height-scale" ;
+    ebcov:clauseNumber "7-15-2-allowed-width-scale" ;
+    ebcov:clauseNumber "7-15-3-block-progression-dimension" ;
+    ebcov:clauseNumber "7-15-4-content-height" ;
+    ebcov:clauseNumber "7-15-5-content-width" ;
+    ebcov:clauseNumber "7-15-6-height" ;
+    ebcov:clauseNumber "7-15-7-inline-progression-dimension" ;
+    ebcov:clauseNumber "7-15-8-max-height" ;
+    ebcov:clauseNumber "7-15-9-max-width" ;
+    ebcov:clauseNumber "7-15-10-min-height" ;
+    ebcov:clauseNumber "7-15-11-min-width" ;
+    ebcov:clauseNumber "7-15-12-scaling" ;
+    ebcov:clauseNumber "7-15-13-scaling-method" ;
+    ebcov:clauseNumber "7-15-14-width" ;
+    ebcov:clauseNumber "7-16-1-hyphenation-keep" ;
+    ebcov:clauseNumber "7-16-2-hyphenation-ladder-count" ;
+    ebcov:clauseNumber "7-16-3-last-line-end-indent" ;
+    ebcov:clauseNumber "7-16-4-line-height" ;
+    ebcov:clauseNumber "7-16-5-line-height-shift-adjustment" ;
+    ebcov:clauseNumber "7-16-6-line-stacking-strategy" ;
+    ebcov:clauseNumber "7-16-7-linefeed-treatment" ;
+    ebcov:clauseNumber "7-16-8-white-space-treatment" ;
+    ebcov:clauseNumber "7-16-9-text-align" ;
+    ebcov:clauseNumber "7-16-10-text-align-last" ;
+    ebcov:clauseNumber "7-16-11-text-indent" ;
+    ebcov:clauseNumber "7-16-12-white-space-collapse" ;
+    ebcov:clauseNumber "7-16-13-wrap-option" ;
+    ebcov:clauseNumber "7-17-1-character" ;
+    ebcov:clauseNumber "7-17-2-letter-spacing" ;
+    ebcov:clauseNumber "7-17-3-suppress-at-line-break" ;
+    ebcov:clauseNumber "7-17-4-text-decoration" ;
+    ebcov:clauseNumber "7-17-5-text-shadow" ;
+    ebcov:clauseNumber "7-17-6-text-transform" ;
+    ebcov:clauseNumber "7-17-7-treat-as-word-space" ;
+    ebcov:clauseNumber "7-17-8-word-spacing" ;
+    ebcov:clauseNumber "7-18-1-color" ;
+    ebcov:clauseNumber "7-18-2-color-profile-name" ;
+    ebcov:clauseNumber "7-18-3-rendering-intent" ;
+    ebcov:clauseNumber "7-19-1-clear" ;
+    ebcov:clauseNumber "7-19-2-float" ;
+    ebcov:clauseNumber "7-19-3-intrusion-displace" ;
+    ebcov:clauseNumber "7-20-1-break-after" ;
+    ebcov:clauseNumber "7-20-2-break-before" ;
+    ebcov:clauseNumber "7-20-3-keep-together" ;
+    ebcov:clauseNumber "7-20-4-keep-with-next" ;
+    ebcov:clauseNumber "7-20-5-keep-with-previous" ;
+    ebcov:clauseNumber "7-20-6-orphans" ;
+    ebcov:clauseNumber "7-20-7-widows" ;
+    ebcov:clauseNumber "7-21-1-clip" ;
+    ebcov:clauseNumber "7-21-2-overflow" ;
+    ebcov:clauseNumber "7-21-3-reference-orientation" ;
+    ebcov:clauseNumber "7-21-4-span" ;
+    ebcov:clauseNumber "7-22-1-leader-alignment" ;
+    ebcov:clauseNumber "7-22-2-leader-pattern" ;
+    ebcov:clauseNumber "7-22-3-leader-pattern-width" ;
+    ebcov:clauseNumber "7-22-4-leader-length" ;
+    ebcov:clauseNumber "7-22-5-rule-style" ;
+    ebcov:clauseNumber "7-22-6-rule-thickness" ;
+    ebcov:clauseNumber "7-23-1-active-state" ;
+    ebcov:clauseNumber "7-23-2-auto-restore" ;
+    ebcov:clauseNumber "7-23-3-case-name" ;
+    ebcov:clauseNumber "7-23-4-case-title" ;
+    ebcov:clauseNumber "7-23-5-destination-placement-offset" ;
+    ebcov:clauseNumber "7-23-6-external-destination" ;
+    ebcov:clauseNumber "7-23-7-indicate-destination" ;
+    ebcov:clauseNumber "7-23-8-internal-destination" ;
+    ebcov:clauseNumber "7-23-9-show-destination" ;
+    ebcov:clauseNumber "7-23-10-starting-state" ;
+    ebcov:clauseNumber "7-23-11-switch-to" ;
+    ebcov:clauseNumber "7-23-12-target-presentation-context" ;
+    ebcov:clauseNumber "7-23-13-target-processing-context" ;
+    ebcov:clauseNumber "7-23-14-target-stylesheet" ;
+    ebcov:clauseNumber "7-24-1-index-class" ;
+    ebcov:clauseNumber "7-24-2-index-key" ;
+    ebcov:clauseNumber "7-24-3-page-number-treatment" ;
+    ebcov:clauseNumber "7-24-4-merge-ranges-across-index-key-references" ;
+    ebcov:clauseNumber "7-24-5-merge-sequential-page-numbers" ;
+    ebcov:clauseNumber "7-24-6-merge-pages-across-index-key-references" ;
+    ebcov:clauseNumber "7-24-7-ref-index-key" ;
+    ebcov:clauseNumber "7-25-1-marker-class-name" ;
+    ebcov:clauseNumber "7-25-2-retrieve-boundary-within-table" ;
+    ebcov:clauseNumber "7-25-3-retrieve-class-name" ;
+    ebcov:clauseNumber "7-25-4-retrieve-position" ;
+    ebcov:clauseNumber "7-25-5-retrieve-boundary" ;
+    ebcov:clauseNumber "7-25-6-retrieve-position-within-table" ;
+    ebcov:clauseNumber "7-26-1-format" ;
+    ebcov:clauseNumber "7-26-2-grouping-separator" ;
+    ebcov:clauseNumber "7-26-3-grouping-size" ;
+    ebcov:clauseNumber "7-26-4-letter-value" ;
+    ebcov:clauseNumber "7-27-1-blank-or-not-blank" ;
+    ebcov:clauseNumber "7-27-2-column-count" ;
+    ebcov:clauseNumber "7-27-3-column-gap" ;
+    ebcov:clauseNumber "7-27-4-extent" ;
+    ebcov:clauseNumber "7-27-5-flow-name" ;
+    ebcov:clauseNumber "7-27-6-force-page-count" ;
+    ebcov:clauseNumber "7-27-7-initial-page-number" ;
+    ebcov:clauseNumber "7-27-8-master-name" ;
+    ebcov:clauseNumber "7-27-9-master-reference" ;
+    ebcov:clauseNumber "7-27-10-maximum-repeats" ;
+    ebcov:clauseNumber "7-27-11-media-usage" ;
+    ebcov:clauseNumber "7-27-12-odd-or-even" ;
+    ebcov:clauseNumber "7-27-13-page-height" ;
+    ebcov:clauseNumber "7-27-14-page-position" ;
+    ebcov:clauseNumber "7-27-15-page-width" ;
+    ebcov:clauseNumber "7-27-16-precedence" ;
+    ebcov:clauseNumber "7-27-17-region-name" ;
+    ebcov:clauseNumber "7-27-18-flow-map-name" ;
+    ebcov:clauseNumber "7-27-19-flow-map-reference" ;
+    ebcov:clauseNumber "7-27-20-flow-name-reference" ;
+    ebcov:clauseNumber "7-27-21-region-name-reference" ;
+    ebcov:clauseNumber "7-28-1-border-after-precedence" ;
+    ebcov:clauseNumber "7-28-2-border-before-precedence" ;
+    ebcov:clauseNumber "7-28-3-border-collapse" ;
+    ebcov:clauseNumber "7-28-4-border-end-precedence" ;
+    ebcov:clauseNumber "7-28-5-border-separation" ;
+    ebcov:clauseNumber "7-28-6-border-start-precedence" ;
+    ebcov:clauseNumber "7-28-7-caption-side" ;
+    ebcov:clauseNumber "7-28-8-column-number" ;
+    ebcov:clauseNumber "7-28-9-column-width" ;
+    ebcov:clauseNumber "7-28-10-empty-cells" ;
+    ebcov:clauseNumber "7-28-11-ends-row" ;
+    ebcov:clauseNumber "7-28-12-number-columns-repeated" ;
+    ebcov:clauseNumber "7-28-13-number-columns-spanned" ;
+    ebcov:clauseNumber "7-28-14-number-rows-spanned" ;
+    ebcov:clauseNumber "7-28-15-starts-row" ;
+    ebcov:clauseNumber "7-28-16-table-layout" ;
+    ebcov:clauseNumber "7-28-17-table-omit-footer-at-break" ;
+    ebcov:clauseNumber "7-28-18-table-omit-header-at-break" ;
+    ebcov:clauseNumber "7-29-1-direction" ;
+    ebcov:clauseNumber "7-29-2-glyph-orientation-horizontal" ;
+    ebcov:clauseNumber "7-29-3-glyph-orientation-vertical" ;
+    ebcov:clauseNumber "7-29-4-text-altitude" ;
+    ebcov:clauseNumber "7-29-5-text-depth" ;
+    ebcov:clauseNumber "7-29-6-unicode-bidi" ;
+    ebcov:clauseNumber "7-29-7-writing-mode" ;
+    ebcov:clauseNumber "7-30-1-change-bar-class" ;
+    ebcov:clauseNumber "7-30-2-change-bar-color" ;
+    ebcov:clauseNumber "7-30-3-change-bar-offset" ;
+    ebcov:clauseNumber "7-30-4-change-bar-placement" ;
+    ebcov:clauseNumber "7-30-5-change-bar-style" ;
+    ebcov:clauseNumber "7-30-6-change-bar-width" ;
+    ebcov:clauseNumber "7-30-7-content-type" ;
+    ebcov:clauseNumber "7-30-8-id" ;
+    ebcov:clauseNumber "7-30-9-intrinsic-scale-value" ;
+    ebcov:clauseNumber "7-30-10-page-citation-strategy" ;
+    ebcov:clauseNumber "7-30-11-provisional-label-separation" ;
+    ebcov:clauseNumber "7-30-12-provisional-distance-between-starts" ;
+    ebcov:clauseNumber "7-30-13-ref-id" ;
+    ebcov:clauseNumber "7-30-14-scale-option" ;
+    ebcov:clauseNumber "7-30-15-score-spaces" ;
+    ebcov:clauseNumber "7-30-16-src" ;
+    ebcov:clauseNumber "7-30-17-visibility" ;
+    ebcov:clauseNumber "7-30-18-z-index" ;
+    ebcov:clauseNumber "7-31-1-background" ;
+    ebcov:clauseNumber "7-31-2-background-position" ;
+    ebcov:clauseNumber "7-31-3-border" ;
+    ebcov:clauseNumber "7-31-4-border-bottom" ;
+    ebcov:clauseNumber "7-31-5-border-color" ;
+    ebcov:clauseNumber "7-31-6-border-left" ;
+    ebcov:clauseNumber "7-31-7-border-right" ;
+    ebcov:clauseNumber "7-31-8-border-style" ;
+    ebcov:clauseNumber "7-31-9-border-spacing" ;
+    ebcov:clauseNumber "7-31-10-border-top" ;
+    ebcov:clauseNumber "7-31-11-border-width" ;
+    ebcov:clauseNumber "7-31-12-cue" ;
+    ebcov:clauseNumber "7-31-13-font" ;
+    ebcov:clauseNumber "7-31-14-margin" ;
+    ebcov:clauseNumber "7-31-15-padding" ;
+    ebcov:clauseNumber "7-31-16-page-break-after" ;
+    ebcov:clauseNumber "7-31-17-page-break-before" ;
+    ebcov:clauseNumber "7-31-18-page-break-inside" ;
+    ebcov:clauseNumber "7-31-19-pause" ;
+    ebcov:clauseNumber "7-31-20-position" ;
+    ebcov:clauseNumber "7-31-21-size" ;
+    ebcov:clauseNumber "7-31-22-vertical-align" ;
+    ebcov:clauseNumber "7-31-23-white-space" ;
+    ebcov:clauseNumber "7-31-24-xml-lang" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject xslfo:FormattingProperty ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#FormattingProperty; class: Classification; claim: subclass. Each formatting-property class is a subclass of formatting property. The value link stays functional inherence, not a before and after in OWL."@en ;
+    rdfs:label "EventB-remaining-property-subclass"@en .
+
+xslfo:EventB-remaining-area-subclass a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "4-2-1-area-types" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject xslfo:Area ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#Area; class: Classification; claim: subclass. Block, line, inline, and glyph areas are subclasses of area. Traits inhere in areas. Those relationships are not phases."@en ;
+    rdfs:label "EventB-remaining-area-subclass"@en .
+
+xslfo:EventB-remaining-disjoint-run a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "1-1-2-formatting" ;
+    ebcov:clauseNumber "8-conformance" ;
+    ebcov:status "left-in-owl" ;
+    ebcov:subject xslfo:Formatting ;
+    ebcov:subject xslfo:XslProcessor ;
+    ebcov:subject xslfo:XslFoLanguage ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; class: Classification; claim: disjoint. Formatting stays disjoint from the processor and from the language. The machines keep them as distinct carriers."@en ;
+    rdfs:label "EventB-remaining-disjoint-run"@en .
+

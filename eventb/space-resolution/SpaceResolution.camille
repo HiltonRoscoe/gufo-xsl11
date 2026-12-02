@@ -1,0 +1,26 @@
+machine SpaceResolution /* One resolution step suppresses, keeps, or relaxes a space specifier. */
+
+sees XslSpaceResolution
+
+variables
+  phase
+
+invariants
+  @typing_phase phase∈Phase
+
+events
+  event INITIALISATION
+  then
+  @init_phase phase ≔ open
+  end
+
+  event resolve /* A space specifier is suppressed, kept, or relaxed. */
+  any trait
+  where
+  @grd_phase phase=open
+  @grd_trait trait∈Trait
+  then
+  @act_phase phase:∈{suppressed,kept,relaxed}
+  end
+
+end

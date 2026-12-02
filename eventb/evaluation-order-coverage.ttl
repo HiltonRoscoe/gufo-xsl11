@@ -1,0 +1,228 @@
+@prefix ebcov: <https://hiltonroscoe.com/ns/gufo/eventb-coverage#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xslfo: <https://hiltonroscoe.com/ns/gufo/xslfo#> .
+
+<https://hiltonroscoe.com/ns/gufo/xslfo#evaluation-order-eventb-coverage> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/eventb-coverage#> ;
+    rdfs:label "XSL-FO evaluation order Event-B coverage"@en ;
+    rdfs:comment "Font-size before other properties. Not imported by the formatting module."@en .
+
+xslfo:EventB-evaluation-order-XslEvaluationOrder-FormattingProperty a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5-9-2-evaluation-order" ;
+    ebcov:status "context" ;
+    ebcov:subject xslfo:FormattingProperty ;
+    ebcov:rodinComponent "XslEvaluationOrder.buc" ;
+    ebcov:rodinElement "FormattingProperty" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#FormattingProperty; class: Transition; claim: carrier. One carrier set. FontSize stays a subclass and is not a second carrier."@en ;
+    rdfs:label "EventB-evaluation-order-XslEvaluationOrder-FormattingProperty"@en .
+
+xslfo:EventB-evaluation-order-XslEvaluationOrder-Processor a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5-9-2-evaluation-order" ;
+    ebcov:status "context" ;
+    ebcov:subject xslfo:XslProcessor ;
+    ebcov:rodinComponent "XslEvaluationOrder.buc" ;
+    ebcov:rodinElement "Processor" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#XslProcessor; class: Transition; claim: carrier. Carrier set of processors."@en ;
+    rdfs:label "EventB-evaluation-order-XslEvaluationOrder-Processor"@en .
+
+xslfo:EventB-evaluation-order-XslEvaluationOrder-Phase a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5-9-2-evaluation-order" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "XslEvaluationOrder.buc" ;
+    ebcov:rodinElement "Phase" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: none; class: Transition; claim: machine state. pending, sized, and done are the order phases. Carrier none. They are not computed or actual."@en ;
+    rdfs:label "EventB-evaluation-order-XslEvaluationOrder-Phase"@en .
+
+xslfo:EventB-evaluation-order-XslEvaluationOrder-pending a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5-9-2-evaluation-order" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "XslEvaluationOrder.buc" ;
+    ebcov:rodinElement "pending" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: none; class: Transition; claim: machine state. Before font-size is evaluated. Carrier none."@en ;
+    rdfs:label "EventB-evaluation-order-XslEvaluationOrder-pending"@en .
+
+xslfo:EventB-evaluation-order-XslEvaluationOrder-sized a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5-9-2-evaluation-order" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "XslEvaluationOrder.buc" ;
+    ebcov:rodinElement "sized" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: none; class: Transition; claim: machine state. Font-size evaluation has happened. Carrier none."@en ;
+    rdfs:label "EventB-evaluation-order-XslEvaluationOrder-sized"@en .
+
+xslfo:EventB-evaluation-order-XslEvaluationOrder-done a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5-9-2-evaluation-order" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "XslEvaluationOrder.buc" ;
+    ebcov:rodinElement "done" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: none; class: Transition; claim: machine state. The other properties have been evaluated. Carrier none."@en ;
+    rdfs:label "EventB-evaluation-order-XslEvaluationOrder-done"@en .
+
+xslfo:EventB-evaluation-order-XslEvaluationOrder-fontSizes a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5-9-2-evaluation-order" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "XslEvaluationOrder.buc" ;
+    ebcov:rodinElement "fontSizes" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: none; class: Transition; claim: machine state. fontSizes is a subset of the one formatting-property carrier. Carrier none. It does not split out xslfo:FontSize."@en ;
+    rdfs:label "EventB-evaluation-order-XslEvaluationOrder-fontSizes"@en .
+
+xslfo:EventB-evaluation-order-XslEvaluationOrder-phases a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5-9-2-evaluation-order" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "XslEvaluationOrder.buc" ;
+    ebcov:rodinElement "phases" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: none; class: Transition; claim: partition(Phase,{pending},{sized},{done}). The order phases exhaust Phase."@en ;
+    rdfs:label "EventB-evaluation-order-XslEvaluationOrder-phases"@en .
+
+xslfo:EventB-evaluation-order-XslEvaluationOrder-font_sizes a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5-9-2-evaluation-order" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "XslEvaluationOrder.buc" ;
+    ebcov:rodinElement "font_sizes" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: none; class: Transition; claim: fontSizes⊆FormattingProperty. The font-size subset is contained in the formatting-property carrier."@en ;
+    rdfs:label "EventB-evaluation-order-XslEvaluationOrder-font_sizes"@en .
+
+xslfo:EventB-evaluation-order-EvaluationOrder-INITIALISATION a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5-9-2-evaluation-order" ;
+    ebcov:status "machine" ;
+    ebcov:subject xslfo:Formatting ;
+    ebcov:subject xslfo:FormattingProperty ;
+    ebcov:rodinComponent "EvaluationOrder.bum" ;
+    ebcov:rodinElement "INITIALISATION" ;
+    ebcov:action "phase ≔ pending" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#FormattingProperty; class: Transition; claim: phase ≔ pending. Evaluation starts before font-size."@en ;
+    rdfs:label "EventB-evaluation-order-EvaluationOrder-INITIALISATION"@en .
+
+xslfo:EventB-evaluation-order-EvaluationOrder-size a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5-9-2-evaluation-order" ;
+    ebcov:status "machine" ;
+    ebcov:subject xslfo:Formatting ;
+    ebcov:subject xslfo:FormattingProperty ;
+    ebcov:rodinComponent "EvaluationOrder.bum" ;
+    ebcov:rodinElement "size" ;
+    ebcov:guard "phase=pending" ;
+    ebcov:guard "prop∈FormattingProperty" ;
+    ebcov:guard "proc∈Processor" ;
+    ebcov:action "phase ≔ sized" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#FormattingProperty; class: Transition; claim: phase=pending to phase ≔ sized. Clause 5.9.2 evaluates font-size before the other properties."@en ;
+    rdfs:label "EventB-evaluation-order-EvaluationOrder-size"@en .
+
+xslfo:EventB-evaluation-order-EvaluationOrder-rest a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5-9-2-evaluation-order" ;
+    ebcov:status "machine" ;
+    ebcov:subject xslfo:Formatting ;
+    ebcov:subject xslfo:FormattingProperty ;
+    ebcov:rodinComponent "EvaluationOrder.bum" ;
+    ebcov:rodinElement "rest" ;
+    ebcov:guard "phase=sized" ;
+    ebcov:guard "prop∈FormattingProperty" ;
+    ebcov:guard "proc∈Processor" ;
+    ebcov:action "phase:∈{sized,done}" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#FormattingProperty; class: Transition; claim: phase=sized to phase:∈{sized,done}. After font-size, the other properties may be evaluated in any order. The edition does not pick one order among them."@en ;
+    rdfs:label "EventB-evaluation-order-EvaluationOrder-rest"@en .
+
+xslfo:EventB-evaluation-order-EvaluationOrder_flag-INITIALISATION a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5-9-2-evaluation-order" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xslfo:Formatting ;
+    ebcov:subject xslfo:FormattingProperty ;
+    ebcov:rodinComponent "EvaluationOrder_flag.bum" ;
+    ebcov:rodinElement "INITIALISATION" ;
+    ebcov:action "phase ≔ pending" ;
+    ebcov:action "sizedFlag ≔ FALSE" ;
+    ebcov:action "doneFlag ≔ FALSE" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#FormattingProperty; class: Transition; claim: flags false. Both order flags start false."@en ;
+    rdfs:label "EventB-evaluation-order-EvaluationOrder_flag-INITIALISATION"@en .
+
+xslfo:EventB-evaluation-order-EvaluationOrder_flag-size a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5-9-2-evaluation-order" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xslfo:Formatting ;
+    ebcov:subject xslfo:FormattingProperty ;
+    ebcov:rodinComponent "EvaluationOrder_flag.bum" ;
+    ebcov:rodinElement "size" ;
+    ebcov:guard "phase=pending" ;
+    ebcov:guard "prop∈FormattingProperty" ;
+    ebcov:guard "proc∈Processor" ;
+    ebcov:guard "prop∈fontSizes" ;
+    ebcov:action "phase ≔ sized" ;
+    ebcov:action "sizedFlag ≔ TRUE" ;
+    ebcov:action "doneFlag ≔ FALSE" ;
+    ebcov:refines "size" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#FormattingProperty; class: Transition; claim: prop∈fontSizes to phase ≔ sized. The first step is strengthened to a font-size property."@en ;
+    rdfs:label "EventB-evaluation-order-EvaluationOrder_flag-size"@en .
+
+xslfo:EventB-evaluation-order-EvaluationOrder_flag-again a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5-9-2-evaluation-order" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xslfo:Formatting ;
+    ebcov:subject xslfo:FormattingProperty ;
+    ebcov:rodinComponent "EvaluationOrder_flag.bum" ;
+    ebcov:rodinElement "again" ;
+    ebcov:guard "phase=sized" ;
+    ebcov:guard "prop∈FormattingProperty" ;
+    ebcov:guard "proc∈Processor" ;
+    ebcov:action "phase ≔ sized" ;
+    ebcov:action "sizedFlag ≔ TRUE" ;
+    ebcov:action "doneFlag ≔ FALSE" ;
+    ebcov:refines "rest" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#FormattingProperty; class: Transition; claim: phase ≔ sized. A later property stays in the sized phase while others remain."@en ;
+    rdfs:label "EventB-evaluation-order-EvaluationOrder_flag-again"@en .
+
+xslfo:EventB-evaluation-order-EvaluationOrder_flag-finish a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5-9-2-evaluation-order" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xslfo:Formatting ;
+    ebcov:subject xslfo:FormattingProperty ;
+    ebcov:rodinComponent "EvaluationOrder_flag.bum" ;
+    ebcov:rodinElement "finish" ;
+    ebcov:guard "phase=sized" ;
+    ebcov:guard "prop∈FormattingProperty" ;
+    ebcov:guard "proc∈Processor" ;
+    ebcov:action "phase ≔ done" ;
+    ebcov:action "sizedFlag ≔ FALSE" ;
+    ebcov:action "doneFlag ≔ TRUE" ;
+    ebcov:refines "rest" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#FormattingProperty; class: Transition; claim: phase ≔ done. The last of the unordered properties finishes evaluation."@en ;
+    rdfs:label "EventB-evaluation-order-EvaluationOrder_flag-finish"@en .
+
+xslfo:EventB-evaluation-order-EvaluationOrder_flag-glue_sized a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5-9-2-evaluation-order" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xslfo:Formatting ;
+    ebcov:subject xslfo:FormattingProperty ;
+    ebcov:rodinComponent "EvaluationOrder_flag.bum" ;
+    ebcov:rodinElement "glue_sized" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#FormattingProperty; class: Transition; claim: phase=sized⇔sizedFlag=TRUE. The sized phase is exactly the sized flag."@en ;
+    rdfs:label "EventB-evaluation-order-EvaluationOrder_flag-glue_sized"@en .
+
+xslfo:EventB-evaluation-order-EvaluationOrder_flag-glue_done a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5-9-2-evaluation-order" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xslfo:Formatting ;
+    ebcov:subject xslfo:FormattingProperty ;
+    ebcov:rodinComponent "EvaluationOrder_flag.bum" ;
+    ebcov:rodinElement "glue_done" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#FormattingProperty; class: Transition; claim: phase=done⇔doneFlag=TRUE. The done phase is exactly the done flag."@en ;
+    rdfs:label "EventB-evaluation-order-EvaluationOrder_flag-glue_done"@en .
+
+xslfo:EventB-evaluation-order-EvaluationOrder_flag-sizedFlag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5-9-2-evaluation-order" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xslfo:Formatting ;
+    ebcov:subject xslfo:FormattingProperty ;
+    ebcov:rodinComponent "EvaluationOrder_flag.bum" ;
+    ebcov:rodinElement "sizedFlag" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: none; class: Transition; claim: sizedFlag. Machine flag. Carrier none."@en ;
+    rdfs:label "EventB-evaluation-order-EvaluationOrder_flag-sizedFlag"@en .
+
+xslfo:EventB-evaluation-order-EvaluationOrder_flag-doneFlag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "5-9-2-evaluation-order" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xslfo:Formatting ;
+    ebcov:subject xslfo:FormattingProperty ;
+    ebcov:rodinComponent "EvaluationOrder_flag.bum" ;
+    ebcov:rodinElement "doneFlag" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: none; class: Transition; claim: doneFlag. Machine flag. Carrier none."@en ;
+    rdfs:label "EventB-evaluation-order-EvaluationOrder_flag-doneFlag"@en .
+
