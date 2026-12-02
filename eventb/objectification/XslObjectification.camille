@@ -1,0 +1,15 @@
+context XslObjectification /* Carriers for turning a source tree into a formatting-object tree. Clause 1.1.2. */
+
+sets
+  FormattingObject /* Individuals of xslfo:FormattingObject. */
+  Processor /* Individuals of xslfo:XslProcessor. */
+  Phase /* Machine state. Not an OWL class. */
+
+constants
+  raw
+  objectified
+
+axioms
+  @phases partition(Phase,{raw},{objectified}) /* The two phases exhaust Phase. */
+
+end

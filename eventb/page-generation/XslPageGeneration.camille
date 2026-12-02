@@ -1,0 +1,16 @@
+context XslPageGeneration /* Carriers for page-sequence generation. The flow stays a formatting object. */
+
+sets
+  FormattingObject /* The flow, a formatting object. */
+  Area /* The page area. */
+  Processor /* Individuals of xslfo:XslProcessor. */
+  Phase /* Machine state. */
+
+constants
+  generating
+  finished
+
+axioms
+  @phases partition(Phase,{generating},{finished}) /* Page-sequence phases. */
+
+end

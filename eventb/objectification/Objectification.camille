@@ -1,0 +1,27 @@
+machine Objectification /* The processor objectifies the source into formatting objects. */
+
+sees XslObjectification
+
+variables
+  phase
+
+invariants
+  @typing_phase phase∈Phase
+
+events
+  event INITIALISATION
+  then
+  @init_phase phase ≔ raw
+  end
+
+  event objectify /* The processor objectifies the source into formatting objects. */
+  any fo proc
+  where
+  @grd_phase phase=raw
+  @grd_fo fo∈FormattingObject
+  @grd_proc proc∈Processor
+  then
+  @act_phase phase ≔ objectified
+  end
+
+end

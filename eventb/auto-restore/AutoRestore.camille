@@ -1,0 +1,27 @@
+machine AutoRestore /* When an ancestor hides the switch, the initial case is restored or the current case is retained. */
+
+sees XslAutoRestore
+
+variables
+  phase
+
+invariants
+  @typing_phase phase∈Phase
+
+events
+  event INITIALISATION
+  then
+  @init_phase phase ≔ active
+  end
+
+  event choose /* Hiding the switch restores or retains its case. */
+  any sw restore
+  where
+  @grd_phase phase=active
+  @grd_sw sw∈FormattingObject
+  @grd_restore restore∈BOOL
+  then
+  @act_phase phase:∈{restored,retained}
+  end
+
+end

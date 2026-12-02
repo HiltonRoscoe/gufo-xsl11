@@ -1,0 +1,89 @@
+machine EffectiveValue_flag /* Level, parent, and initial value strengthen the effective-value step. No intermediate phase is required. */
+
+refines EffectiveValue
+
+sees XslEffectiveValue
+
+variables
+  phase
+  inheritedFlag
+
+invariants
+  @typing_phase phase∈Phase
+  @typing_flag inheritedFlag∈BOOL
+  @glue phase=inherited⇔inheritedFlag=TRUE /* Gluing invariant. */
+
+events
+  event INITIALISATION
+  then
+  @init_phase phase ≔ raw
+  @init_inheritedFlag inheritedFlag ≔ FALSE
+  end
+
+  event expand /* Shorthand expansion is only at the complete level. */
+  refines obtain
+  any prop fo level proc
+  where
+  @grd_phase phase=raw
+  @grd_prop prop∈FormattingProperty
+  @grd_fo fo∈FormattingObject
+  @grd_level level∈Level
+  @grd_proc proc∈Processor
+  @grd_m0 level=Complete
+  @grd_m1 prop∈shorthandProperties
+  then
+  @act_phase phase ≔ expanded
+  @act_inheritedFlag inheritedFlag ≔ FALSE
+  end
+
+  event applyIndividual /* A specified individual property supplies the effective value at every level. */
+  refines obtain
+  any prop fo level proc
+  where
+  @grd_phase phase=raw
+  @grd_prop prop∈FormattingProperty
+  @grd_fo fo∈FormattingObject
+  @grd_level level∈Level
+  @grd_proc proc∈Processor
+  @grd_m0 prop∈individualProperties
+  then
+  @act_phase phase ≔ expanded
+  @act_inheritedFlag inheritedFlag ≔ FALSE
+  end
+
+  event fromParent /* An inheritable property with a parent takes that parent's value. */
+  refines obtain
+  any prop fo level proc source inheritable fromParent
+  where
+  @grd_phase phase=raw
+  @grd_prop prop∈FormattingProperty
+  @grd_fo fo∈FormattingObject
+  @grd_level level∈Level
+  @grd_proc proc∈Processor
+  @grd_source source∈FormattingObject
+  @grd_inheritable inheritable∈BOOL
+  @grd_fromParent fromParent∈BOOL
+  @grd_m0 inheritable=TRUE
+  @grd_m1 fromParent=TRUE
+  then
+  @act_phase phase ≔ inherited
+  @act_inheritedFlag inheritedFlag ≔ TRUE
+  end
+
+  event fromInitial /* Otherwise the initial value is used, including at the root. */
+  refines obtain
+  any prop fo level proc useInitial
+  where
+  @grd_phase phase=raw
+  @grd_prop prop∈FormattingProperty
+  @grd_fo fo∈FormattingObject
+  @grd_level level∈Level
+  @grd_proc proc∈Processor
+  @grd_useInitial useInitial∈BOOL
+  @grd_m0 useInitial=TRUE
+  then
+  @act_phase phase ≔ inherited
+  @act_inheritedFlag inheritedFlag ≔ TRUE
+  end
+
+end

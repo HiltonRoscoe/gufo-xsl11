@@ -1,0 +1,16 @@
+context XslAreaProduction /* Carriers for producing an area tree. An area stays disjoint from a formatting object. */
+
+sets
+  FormattingObject /* Individuals of xslfo:FormattingObject. */
+  Area /* Individuals of xslfo:Area. */
+  Processor /* Individuals of xslfo:XslProcessor. */
+  Phase /* Machine state. Not an OWL class. */
+
+constants
+  pending
+  produced
+
+axioms
+  @phases partition(Phase,{pending},{produced}) /* The two phases exhaust Phase. */
+
+end

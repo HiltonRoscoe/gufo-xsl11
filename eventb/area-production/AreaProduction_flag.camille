@@ -1,0 +1,36 @@
+machine AreaProduction_flag /* The concrete event records that the area has been produced. */
+
+refines AreaProduction
+
+sees XslAreaProduction
+
+variables
+  phase
+  producedFlag
+
+invariants
+  @typing_phase phase∈Phase
+  @typing_flag producedFlag∈BOOL
+  @glue phase=produced⇔producedFlag=TRUE /* Gluing invariant. */
+
+events
+  event INITIALISATION
+  then
+  @init_phase phase ≔ pending
+  @init_producedFlag producedFlag ≔ FALSE
+  end
+
+  event produce /* The concrete event records that the area has been produced. */
+  refines produce
+  any fo area proc
+  where
+  @grd_phase phase=pending
+  @grd_fo fo∈FormattingObject
+  @grd_area area∈Area
+  @grd_proc proc∈Processor
+  then
+  @act_phase phase ≔ produced
+  @act_producedFlag producedFlag ≔ TRUE
+  end
+
+end

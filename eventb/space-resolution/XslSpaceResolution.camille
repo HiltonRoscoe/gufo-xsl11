@@ -1,0 +1,16 @@
+context XslSpaceResolution /* Carrier for space-specifier resolution. The length stays on the trait. */
+
+sets
+  Trait /* Individuals of xslfo:Trait. */
+  Phase /* Machine state. */
+
+constants
+  open
+  suppressed
+  kept
+  relaxed
+
+axioms
+  @phases partition(Phase,{open},{suppressed},{kept},{relaxed}) /* Space outcomes. */
+
+end

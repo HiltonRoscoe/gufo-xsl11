@@ -1,0 +1,35 @@
+machine Objectification_flag /* The concrete event records that objectification has happened. */
+
+refines Objectification
+
+sees XslObjectification
+
+variables
+  phase
+  objectifiedFlag
+
+invariants
+  @typing_phase phase∈Phase
+  @typing_flag objectifiedFlag∈BOOL
+  @glue phase=objectified⇔objectifiedFlag=TRUE /* Gluing invariant. */
+
+events
+  event INITIALISATION
+  then
+  @init_phase phase ≔ raw
+  @init_objectifiedFlag objectifiedFlag ≔ FALSE
+  end
+
+  event objectify /* The concrete event records that objectification has happened. */
+  refines objectify
+  any fo proc
+  where
+  @grd_phase phase=raw
+  @grd_fo fo∈FormattingObject
+  @grd_proc proc∈Processor
+  then
+  @act_phase phase ≔ objectified
+  @act_objectifiedFlag objectifiedFlag ≔ TRUE
+  end
+
+end

@@ -1,0 +1,358 @@
+@prefix ebcov: <https://hiltonroscoe.com/ns/gufo/eventb-coverage#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xslfo: <https://hiltonroscoe.com/ns/gufo/xslfo#> .
+
+<https://hiltonroscoe.com/ns/gufo/xslfo#space-resolution-eventb-coverage> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/eventb-coverage#> ;
+    rdfs:label "XSL-FO space resolution Event-B coverage"@en ;
+    rdfs:comment "Space suppression, keeping, and relaxing. Not imported by the formatting module."@en .
+
+xslfo:EventB-space-resolution-XslSpaceResolution-Trait a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "4-3-1-space-resolution-rules" ;
+    ebcov:clauseNumber "4-3-2-overconstrained-space-specifiers" ;
+    ebcov:status "context" ;
+    ebcov:subject xslfo:Trait ;
+    ebcov:rodinComponent "XslSpaceResolution.buc" ;
+    ebcov:rodinElement "Trait" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#Trait; class: Transition; claim: carrier. Carrier set of traits. hasTraitValue stays the lexical link."@en ;
+    rdfs:label "EventB-space-resolution-XslSpaceResolution-Trait"@en .
+
+xslfo:EventB-space-resolution-XslSpaceResolution-Phase a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "4-3-1-space-resolution-rules" ;
+    ebcov:clauseNumber "4-3-2-overconstrained-space-specifiers" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "XslSpaceResolution.buc" ;
+    ebcov:rodinElement "Phase" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: none; class: Transition; claim: machine state. open, suppressed, kept, and relaxed are machine state. Carrier none."@en ;
+    rdfs:label "EventB-space-resolution-XslSpaceResolution-Phase"@en .
+
+xslfo:EventB-space-resolution-XslSpaceResolution-open a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "4-3-1-space-resolution-rules" ;
+    ebcov:clauseNumber "4-3-2-overconstrained-space-specifiers" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "XslSpaceResolution.buc" ;
+    ebcov:rodinElement "open" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: none; class: Transition; claim: machine state. Unresolved specifier. Carrier none."@en ;
+    rdfs:label "EventB-space-resolution-XslSpaceResolution-open"@en .
+
+xslfo:EventB-space-resolution-XslSpaceResolution-suppressed a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "4-3-1-space-resolution-rules" ;
+    ebcov:clauseNumber "4-3-2-overconstrained-space-specifiers" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "XslSpaceResolution.buc" ;
+    ebcov:rodinElement "suppressed" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: none; class: Transition; claim: machine state. Resolved by suppression. Carrier none."@en ;
+    rdfs:label "EventB-space-resolution-XslSpaceResolution-suppressed"@en .
+
+xslfo:EventB-space-resolution-XslSpaceResolution-kept a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "4-3-1-space-resolution-rules" ;
+    ebcov:clauseNumber "4-3-2-overconstrained-space-specifiers" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "XslSpaceResolution.buc" ;
+    ebcov:rodinElement "kept" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: none; class: Transition; claim: machine state. Kept as a resolved specifier. Carrier none."@en ;
+    rdfs:label "EventB-space-resolution-XslSpaceResolution-kept"@en .
+
+xslfo:EventB-space-resolution-XslSpaceResolution-relaxed a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "4-3-1-space-resolution-rules" ;
+    ebcov:clauseNumber "4-3-2-overconstrained-space-specifiers" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "XslSpaceResolution.buc" ;
+    ebcov:rodinElement "relaxed" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: none; class: Transition; claim: machine state. Selected for overconstraint relaxing. Carrier none."@en ;
+    rdfs:label "EventB-space-resolution-XslSpaceResolution-relaxed"@en .
+
+xslfo:EventB-space-resolution-XslSpaceResolution-phases a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "4-3-1-space-resolution-rules" ;
+    ebcov:clauseNumber "4-3-2-overconstrained-space-specifiers" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "XslSpaceResolution.buc" ;
+    ebcov:rodinElement "phases" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: none; class: Transition; claim: partition(Phase,{open},{suppressed},{kept},{relaxed}). The space outcomes exhaust Phase."@en ;
+    rdfs:label "EventB-space-resolution-XslSpaceResolution-phases"@en .
+
+xslfo:EventB-space-resolution-SpaceResolution-INITIALISATION a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "4-3-1-space-resolution-rules" ;
+    ebcov:clauseNumber "4-3-2-overconstrained-space-specifiers" ;
+    ebcov:status "machine" ;
+    ebcov:subject xslfo:Formatting ;
+    ebcov:subject xslfo:Trait ;
+    ebcov:rodinComponent "SpaceResolution.bum" ;
+    ebcov:rodinElement "INITIALISATION" ;
+    ebcov:action "phase ≔ open" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#Trait; class: Transition; claim: phase ≔ open. A space specifier starts unresolved."@en ;
+    rdfs:label "EventB-space-resolution-SpaceResolution-INITIALISATION"@en .
+
+xslfo:EventB-space-resolution-SpaceResolution-resolve a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "4-3-1-space-resolution-rules" ;
+    ebcov:clauseNumber "4-3-2-overconstrained-space-specifiers" ;
+    ebcov:status "machine" ;
+    ebcov:subject xslfo:Formatting ;
+    ebcov:subject xslfo:Trait ;
+    ebcov:rodinComponent "SpaceResolution.bum" ;
+    ebcov:rodinElement "resolve" ;
+    ebcov:guard "phase=open" ;
+    ebcov:guard "trait∈Trait" ;
+    ebcov:action "phase:∈{suppressed,kept,relaxed}" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#Trait; class: Transition; claim: phase=open to phase:∈{suppressed,kept,relaxed}. Clause 4.3.1 resolves a space specifier by suppression or by keeping it, and clause 4.3.2 may relax it."@en ;
+    rdfs:label "EventB-space-resolution-SpaceResolution-resolve"@en .
+
+xslfo:EventB-space-resolution-SpaceResolution_flag-INITIALISATION a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "4-3-1-space-resolution-rules" ;
+    ebcov:clauseNumber "4-3-2-overconstrained-space-specifiers" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xslfo:Formatting ;
+    ebcov:subject xslfo:Trait ;
+    ebcov:rodinComponent "SpaceResolution_flag.bum" ;
+    ebcov:rodinElement "INITIALISATION" ;
+    ebcov:action "phase ≔ open" ;
+    ebcov:action "suppressedFlag ≔ FALSE" ;
+    ebcov:action "keptFlag ≔ FALSE" ;
+    ebcov:action "relaxedFlag ≔ FALSE" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#Trait; class: Transition; claim: flags false. The three outcome flags start false."@en ;
+    rdfs:label "EventB-space-resolution-SpaceResolution_flag-INITIALISATION"@en .
+
+xslfo:EventB-space-resolution-SpaceResolution_flag-suppressBegin a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "4-3-1-space-resolution-rules" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xslfo:Formatting ;
+    ebcov:subject xslfo:Trait ;
+    ebcov:rodinComponent "SpaceResolution_flag.bum" ;
+    ebcov:rodinElement "suppressBegin" ;
+    ebcov:guard "phase=open" ;
+    ebcov:guard "trait∈Trait" ;
+    ebcov:guard "conditional∈BOOL" ;
+    ebcov:guard "atBegin∈BOOL" ;
+    ebcov:guard "conditional=TRUE" ;
+    ebcov:guard "atBegin=TRUE" ;
+    ebcov:action "phase ≔ suppressed" ;
+    ebcov:action "suppressedFlag ≔ TRUE" ;
+    ebcov:action "keptFlag ≔ FALSE" ;
+    ebcov:action "relaxedFlag ≔ FALSE" ;
+    ebcov:refines "resolve" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#Trait; class: Transition; claim: phase ≔ suppressed. A conditional specifier at the start of a reference area or line area is suppressed to zero."@en ;
+    rdfs:label "EventB-space-resolution-SpaceResolution_flag-suppressBegin"@en .
+
+xslfo:EventB-space-resolution-SpaceResolution_flag-suppressEnd a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "4-3-1-space-resolution-rules" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xslfo:Formatting ;
+    ebcov:subject xslfo:Trait ;
+    ebcov:rodinComponent "SpaceResolution_flag.bum" ;
+    ebcov:rodinElement "suppressEnd" ;
+    ebcov:guard "phase=open" ;
+    ebcov:guard "trait∈Trait" ;
+    ebcov:guard "conditional∈BOOL" ;
+    ebcov:guard "atEnd∈BOOL" ;
+    ebcov:guard "conditional=TRUE" ;
+    ebcov:guard "atEnd=TRUE" ;
+    ebcov:action "phase ≔ suppressed" ;
+    ebcov:action "suppressedFlag ≔ TRUE" ;
+    ebcov:action "keptFlag ≔ FALSE" ;
+    ebcov:action "relaxedFlag ≔ FALSE" ;
+    ebcov:refines "resolve" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#Trait; class: Transition; claim: phase ≔ suppressed. A conditional specifier at the end of a reference area or line area is suppressed."@en ;
+    rdfs:label "EventB-space-resolution-SpaceResolution_flag-suppressEnd"@en .
+
+xslfo:EventB-space-resolution-SpaceResolution_flag-suppressFollow a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "4-3-1-space-resolution-rules" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xslfo:Formatting ;
+    ebcov:subject xslfo:Trait ;
+    ebcov:rodinComponent "SpaceResolution_flag.bum" ;
+    ebcov:rodinElement "suppressFollow" ;
+    ebcov:guard "phase=open" ;
+    ebcov:guard "trait∈Trait" ;
+    ebcov:guard "followsSuppressed∈BOOL" ;
+    ebcov:guard "followsSuppressed=TRUE" ;
+    ebcov:action "phase ≔ suppressed" ;
+    ebcov:action "suppressedFlag ≔ TRUE" ;
+    ebcov:action "keptFlag ≔ FALSE" ;
+    ebcov:action "relaxedFlag ≔ FALSE" ;
+    ebcov:refines "resolve" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#Trait; class: Transition; claim: phase ≔ suppressed. Conditional specifiers that consecutively follow a suppressed specifier are suppressed."@en ;
+    rdfs:label "EventB-space-resolution-SpaceResolution_flag-suppressFollow"@en .
+
+xslfo:EventB-space-resolution-SpaceResolution_flag-suppressPrecede a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "4-3-1-space-resolution-rules" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xslfo:Formatting ;
+    ebcov:subject xslfo:Trait ;
+    ebcov:rodinComponent "SpaceResolution_flag.bum" ;
+    ebcov:rodinElement "suppressPrecede" ;
+    ebcov:guard "phase=open" ;
+    ebcov:guard "trait∈Trait" ;
+    ebcov:guard "precedesSuppressed∈BOOL" ;
+    ebcov:guard "precedesSuppressed=TRUE" ;
+    ebcov:action "phase ≔ suppressed" ;
+    ebcov:action "suppressedFlag ≔ TRUE" ;
+    ebcov:action "keptFlag ≔ FALSE" ;
+    ebcov:action "relaxedFlag ≔ FALSE" ;
+    ebcov:refines "resolve" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#Trait; class: Transition; claim: phase ≔ suppressed. Conditional specifiers that consecutively precede a suppressed ending specifier are suppressed."@en ;
+    rdfs:label "EventB-space-resolution-SpaceResolution_flag-suppressPrecede"@en .
+
+xslfo:EventB-space-resolution-SpaceResolution_flag-suppressNonForcing a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "4-3-1-space-resolution-rules" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xslfo:Formatting ;
+    ebcov:subject xslfo:Trait ;
+    ebcov:rodinComponent "SpaceResolution_flag.bum" ;
+    ebcov:rodinElement "suppressNonForcing" ;
+    ebcov:guard "phase=open" ;
+    ebcov:guard "trait∈Trait" ;
+    ebcov:guard "forcing∈BOOL" ;
+    ebcov:guard "someForcing∈BOOL" ;
+    ebcov:guard "forcing=FALSE" ;
+    ebcov:guard "someForcing=TRUE" ;
+    ebcov:action "phase ≔ suppressed" ;
+    ebcov:action "suppressedFlag ≔ TRUE" ;
+    ebcov:action "keptFlag ≔ FALSE" ;
+    ebcov:action "relaxedFlag ≔ FALSE" ;
+    ebcov:refines "resolve" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#Trait; class: Transition; claim: phase ≔ suppressed. When a forcing specifier remains, the non-forcing specifiers are suppressed."@en ;
+    rdfs:label "EventB-space-resolution-SpaceResolution_flag-suppressNonForcing"@en .
+
+xslfo:EventB-space-resolution-SpaceResolution_flag-keepForcing a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "4-3-1-space-resolution-rules" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xslfo:Formatting ;
+    ebcov:subject xslfo:Trait ;
+    ebcov:rodinComponent "SpaceResolution_flag.bum" ;
+    ebcov:rodinElement "keepForcing" ;
+    ebcov:guard "phase=open" ;
+    ebcov:guard "trait∈Trait" ;
+    ebcov:guard "forcing∈BOOL" ;
+    ebcov:guard "forcing=TRUE" ;
+    ebcov:action "phase ≔ kept" ;
+    ebcov:action "suppressedFlag ≔ FALSE" ;
+    ebcov:action "keptFlag ≔ TRUE" ;
+    ebcov:action "relaxedFlag ≔ FALSE" ;
+    ebcov:refines "resolve" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#Trait; class: Transition; claim: phase ≔ kept. Each forcing specifier that remains is kept as its resolved value."@en ;
+    rdfs:label "EventB-space-resolution-SpaceResolution_flag-keepForcing"@en .
+
+xslfo:EventB-space-resolution-SpaceResolution_flag-suppressLower a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "4-3-1-space-resolution-rules" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xslfo:Formatting ;
+    ebcov:subject xslfo:Trait ;
+    ebcov:rodinComponent "SpaceResolution_flag.bum" ;
+    ebcov:rodinElement "suppressLower" ;
+    ebcov:guard "phase=open" ;
+    ebcov:guard "trait∈Trait" ;
+    ebcov:guard "highest∈BOOL" ;
+    ebcov:guard "highest=FALSE" ;
+    ebcov:action "phase ≔ suppressed" ;
+    ebcov:action "suppressedFlag ≔ TRUE" ;
+    ebcov:action "keptFlag ≔ FALSE" ;
+    ebcov:action "relaxedFlag ≔ FALSE" ;
+    ebcov:refines "resolve" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#Trait; class: Transition; claim: phase ≔ suppressed. Among non-forcing specifiers, one below the highest precedence is suppressed."@en ;
+    rdfs:label "EventB-space-resolution-SpaceResolution_flag-suppressLower"@en .
+
+xslfo:EventB-space-resolution-SpaceResolution_flag-keepHighest a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "4-3-1-space-resolution-rules" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xslfo:Formatting ;
+    ebcov:subject xslfo:Trait ;
+    ebcov:rodinComponent "SpaceResolution_flag.bum" ;
+    ebcov:rodinElement "keepHighest" ;
+    ebcov:guard "phase=open" ;
+    ebcov:guard "trait∈Trait" ;
+    ebcov:guard "highest∈BOOL" ;
+    ebcov:guard "highest=TRUE" ;
+    ebcov:action "phase ≔ kept" ;
+    ebcov:action "suppressedFlag ≔ FALSE" ;
+    ebcov:action "keptFlag ≔ TRUE" ;
+    ebcov:action "relaxedFlag ≔ FALSE" ;
+    ebcov:refines "resolve" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#Trait; class: Transition; claim: phase ≔ kept. Among non-forcing specifiers, a highest-precedence specifier is kept."@en ;
+    rdfs:label "EventB-space-resolution-SpaceResolution_flag-keepHighest"@en .
+
+xslfo:EventB-space-resolution-SpaceResolution_flag-relaxMax a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "4-3-2-overconstrained-space-specifiers" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xslfo:Formatting ;
+    ebcov:subject xslfo:Trait ;
+    ebcov:rodinComponent "SpaceResolution_flag.bum" ;
+    ebcov:rodinElement "relaxMax" ;
+    ebcov:guard "phase=open" ;
+    ebcov:guard "trait∈Trait" ;
+    ebcov:guard "relax∈BOOL" ;
+    ebcov:guard "relax=TRUE" ;
+    ebcov:action "phase ≔ relaxed" ;
+    ebcov:action "suppressedFlag ≔ FALSE" ;
+    ebcov:action "keptFlag ≔ FALSE" ;
+    ebcov:action "relaxedFlag ≔ TRUE" ;
+    ebcov:refines "resolve" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#Trait; class: Transition; claim: phase ≔ relaxed. Clause 4.3.2 subjects the before or after space to overconstraint relaxing when display-align says so."@en ;
+    rdfs:label "EventB-space-resolution-SpaceResolution_flag-relaxMax"@en .
+
+xslfo:EventB-space-resolution-SpaceResolution_flag-glue_suppressed a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "4-3-1-space-resolution-rules" ;
+    ebcov:clauseNumber "4-3-2-overconstrained-space-specifiers" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xslfo:Formatting ;
+    ebcov:subject xslfo:Trait ;
+    ebcov:rodinComponent "SpaceResolution_flag.bum" ;
+    ebcov:rodinElement "glue_suppressed" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#Trait; class: Transition; claim: phase=suppressed⇔suppressedFlag=TRUE. Gluing invariant for one space outcome."@en ;
+    rdfs:label "EventB-space-resolution-SpaceResolution_flag-glue_suppressed"@en .
+
+xslfo:EventB-space-resolution-SpaceResolution_flag-glue_kept a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "4-3-1-space-resolution-rules" ;
+    ebcov:clauseNumber "4-3-2-overconstrained-space-specifiers" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xslfo:Formatting ;
+    ebcov:subject xslfo:Trait ;
+    ebcov:rodinComponent "SpaceResolution_flag.bum" ;
+    ebcov:rodinElement "glue_kept" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#Trait; class: Transition; claim: phase=kept⇔keptFlag=TRUE. Gluing invariant for one space outcome."@en ;
+    rdfs:label "EventB-space-resolution-SpaceResolution_flag-glue_kept"@en .
+
+xslfo:EventB-space-resolution-SpaceResolution_flag-glue_relaxed a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "4-3-1-space-resolution-rules" ;
+    ebcov:clauseNumber "4-3-2-overconstrained-space-specifiers" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xslfo:Formatting ;
+    ebcov:subject xslfo:Trait ;
+    ebcov:rodinComponent "SpaceResolution_flag.bum" ;
+    ebcov:rodinElement "glue_relaxed" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#Trait; class: Transition; claim: phase=relaxed⇔relaxedFlag=TRUE. Gluing invariant for one space outcome."@en ;
+    rdfs:label "EventB-space-resolution-SpaceResolution_flag-glue_relaxed"@en .
+
+xslfo:EventB-space-resolution-SpaceResolution_flag-suppressedFlag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "4-3-1-space-resolution-rules" ;
+    ebcov:clauseNumber "4-3-2-overconstrained-space-specifiers" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xslfo:Formatting ;
+    ebcov:subject xslfo:Trait ;
+    ebcov:rodinComponent "SpaceResolution_flag.bum" ;
+    ebcov:rodinElement "suppressedFlag" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: none; class: Transition; claim: suppressedFlag. Machine flag. Carrier none."@en ;
+    rdfs:label "EventB-space-resolution-SpaceResolution_flag-suppressedFlag"@en .
+
+xslfo:EventB-space-resolution-SpaceResolution_flag-keptFlag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "4-3-1-space-resolution-rules" ;
+    ebcov:clauseNumber "4-3-2-overconstrained-space-specifiers" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xslfo:Formatting ;
+    ebcov:subject xslfo:Trait ;
+    ebcov:rodinComponent "SpaceResolution_flag.bum" ;
+    ebcov:rodinElement "keptFlag" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: none; class: Transition; claim: keptFlag. Machine flag. Carrier none."@en ;
+    rdfs:label "EventB-space-resolution-SpaceResolution_flag-keptFlag"@en .
+
+xslfo:EventB-space-resolution-SpaceResolution_flag-relaxedFlag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "4-3-1-space-resolution-rules" ;
+    ebcov:clauseNumber "4-3-2-overconstrained-space-specifiers" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xslfo:Formatting ;
+    ebcov:subject xslfo:Trait ;
+    ebcov:rodinComponent "SpaceResolution_flag.bum" ;
+    ebcov:rodinElement "relaxedFlag" ;
+    ebcov:rationale "event: https://hiltonroscoe.com/ns/gufo/xslfo#Formatting; carrier: none; class: Transition; claim: relaxedFlag. Machine flag. Carrier none."@en ;
+    rdfs:label "EventB-space-resolution-SpaceResolution_flag-relaxedFlag"@en .
+

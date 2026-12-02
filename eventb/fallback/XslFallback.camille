@@ -1,0 +1,30 @@
+context XslFallback /* Fallback treatments are subsets of one formatting-object carrier. They are not an OWL enumeration. */
+
+sets
+  FormattingObject /* Individuals of xslfo:FormattingObject. */
+  Processor /* Individuals of xslfo:XslProcessor. */
+  Phase /* Machine state. */
+
+constants
+  pending
+  processed
+  ignored
+  indicated
+  placed
+  promoted
+  masterSelected
+  ignoring
+  indicating
+  placing
+  promoting
+  mastering
+
+axioms
+  @phases partition(Phase,{pending},{processed},{ignored},{indicated},{placed},{promoted},{masterSelected}) /* Processing and fallback outcomes. */
+  @sub_ignoring ignoring⊆FormattingObject /* Objects whose fallback is ignoring. */
+  @sub_indicating indicating⊆FormattingObject /* Objects whose fallback is indicating. */
+  @sub_placing placing⊆FormattingObject /* Objects whose fallback is placing. */
+  @sub_promoting promoting⊆FormattingObject /* Objects whose fallback is promoting. */
+  @sub_mastering mastering⊆FormattingObject /* Objects whose fallback is mastering. */
+
+end

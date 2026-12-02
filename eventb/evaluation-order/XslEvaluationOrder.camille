@@ -1,0 +1,18 @@
+context XslEvaluationOrder /* Carriers for the font-size-first evaluation order. Clause 5.9.2. */
+
+sets
+  FormattingProperty /* Individuals of xslfo:FormattingProperty. */
+  Processor /* Individuals of xslfo:XslProcessor. */
+  Phase /* Machine state for the order, not the computed stage. */
+
+constants
+  pending
+  sized
+  done
+  fontSizes
+
+axioms
+  @phases partition(Phase,{pending},{sized},{done}) /* Order phases. */
+  @font_sizes fontSizes⊆FormattingProperty /* Font-size properties, one carrier set. */
+
+end

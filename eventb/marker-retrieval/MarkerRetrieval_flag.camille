@@ -1,0 +1,65 @@
+machine MarkerRetrieval_flag /* Each boundary value is a stronger guard of the same completion. */
+
+refines MarkerRetrieval
+
+sees XslMarkerRetrieval
+
+variables
+  phase
+  retrievedFlag
+
+invariants
+  @typing_phase phase∈Phase
+  @typing_flag retrievedFlag∈BOOL
+  @glue phase=retrieved⇔retrievedFlag=TRUE /* Gluing invariant. */
+
+events
+  event INITIALISATION
+  then
+  @init_phase phase ≔ pending
+  @init_retrievedFlag retrievedFlag ≔ FALSE
+  end
+
+  event withinPage /* The page boundary limits which markers may be retrieved. */
+  refines retrieve
+  any marker proc boundary
+  where
+  @grd_phase phase=pending
+  @grd_marker marker∈FormattingObject
+  @grd_proc proc∈Processor
+  @grd_boundary boundary∈Boundary
+  @grd_m0 boundary=pageScope
+  then
+  @act_phase phase ≔ retrieved
+  @act_retrievedFlag retrievedFlag ≔ TRUE
+  end
+
+  event withinSequence /* The page-sequence boundary limits which markers may be retrieved. */
+  refines retrieve
+  any marker proc boundary
+  where
+  @grd_phase phase=pending
+  @grd_marker marker∈FormattingObject
+  @grd_proc proc∈Processor
+  @grd_boundary boundary∈Boundary
+  @grd_m0 boundary=sequenceScope
+  then
+  @act_phase phase ≔ retrieved
+  @act_retrievedFlag retrievedFlag ≔ TRUE
+  end
+
+  event withinDocument /* The document boundary limits which markers may be retrieved. */
+  refines retrieve
+  any marker proc boundary
+  where
+  @grd_phase phase=pending
+  @grd_marker marker∈FormattingObject
+  @grd_proc proc∈Processor
+  @grd_boundary boundary∈Boundary
+  @grd_m0 boundary=documentScope
+  then
+  @act_phase phase ≔ retrieved
+  @act_retrievedFlag retrievedFlag ≔ TRUE
+  end
+
+end
