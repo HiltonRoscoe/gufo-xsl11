@@ -1,0 +1,49 @@
+machine AutoRestore_flag /* The property value chooses restore or retain. */
+
+refines AutoRestore
+
+sees XslAutoRestore
+
+variables
+  phase
+  restoredFlag
+
+invariants
+  @typing_phase phase∈Phase
+  @typing_flag restoredFlag∈BOOL
+  @glue phase=restored⇔restoredFlag=TRUE /* Gluing invariant. */
+
+events
+  event INITIALISATION
+  then
+  @init_phase phase ≔ active
+  @init_restoredFlag restoredFlag ≔ FALSE
+  end
+
+  event doRestore /* auto-restore true restores the initial case. */
+  refines choose
+  any sw restore
+  where
+  @grd_phase phase=active
+  @grd_sw sw∈FormattingObject
+  @grd_restore restore∈BOOL
+  @grd_m0 restore=TRUE
+  then
+  @act_phase phase ≔ restored
+  @act_restoredFlag restoredFlag ≔ TRUE
+  end
+
+  event doRetain /* auto-restore false retains the current case. */
+  refines choose
+  any sw restore
+  where
+  @grd_phase phase=active
+  @grd_sw sw∈FormattingObject
+  @grd_restore restore∈BOOL
+  @grd_m0 restore=FALSE
+  then
+  @act_phase phase ≔ retained
+  @act_restoredFlag restoredFlag ≔ FALSE
+  end
+
+end

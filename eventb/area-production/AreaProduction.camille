@@ -1,0 +1,28 @@
+machine AreaProduction /* The processor produces an area from a formatting object. */
+
+sees XslAreaProduction
+
+variables
+  phase
+
+invariants
+  @typing_phase phase∈Phase
+
+events
+  event INITIALISATION
+  then
+  @init_phase phase ≔ pending
+  end
+
+  event produce /* The processor produces an area from a formatting object. */
+  any fo area proc
+  where
+  @grd_phase phase=pending
+  @grd_fo fo∈FormattingObject
+  @grd_area area∈Area
+  @grd_proc proc∈Processor
+  then
+  @act_phase phase ≔ produced
+  end
+
+end

@@ -8,6 +8,10 @@ The catalog edges are `gufo-markup` and `gufo-xslt30`. The spine imports gUFO an
 
 The gate is `com.hiltonroscoe.gufo:gufo-harness`. Pinned copy: `references/REC-xsl11-20061205.html`. Clause map: `docs/clause-map.md`.
 
+## Event-B
+
+Behavioral transitions of the pinned edition are Camille text under `eventb/`. The closure document is `ontology/formatting.ttl` (`https://hiltonroscoe.com/ns/gufo/xslfo#formatting`), which imports gUFO and markup. A carrier is a class in that closure. Tree construction stays the cited XSLT edition and is not a carrier. The registry imports `https://hiltonroscoe.com/ns/gufo/eventb-coverage#` and is not part of the reasoned ontology. The Event-B workflow discharges the proofs. Rodin saves are not committed.
+
 ```powershell
 .\ci\gate.ps1
 ```

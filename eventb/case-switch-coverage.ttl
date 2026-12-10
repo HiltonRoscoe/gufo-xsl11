@@ -1,0 +1,186 @@
+@prefix ebcov: <https://hiltonroscoe.com/ns/gufo/eventb-coverage#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xslfo: <https://hiltonroscoe.com/ns/gufo/xslfo#> .
+
+<https://hiltonroscoe.com/ns/gufo/xslfo#case-switch-eventb-coverage> a owl:Ontology ;
+    owl:imports <https://hiltonroscoe.com/ns/gufo/eventb-coverage#> ;
+    rdfs:label "XSL-FO multi-switch Event-B coverage"@en ;
+    rdfs:comment "Case visibility. Not a formatting event. Not imported by the formatting module."@en .
+
+xslfo:EventB-case-switch-XslCaseSwitch-FormattingObject a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "6-9-3-fo-multi-switch" ;
+    ebcov:clauseNumber "6-9-4-fo-multi-case" ;
+    ebcov:clauseNumber "6-9-5-fo-multi-toggle" ;
+    ebcov:status "context" ;
+    ebcov:subject xslfo:FormattingObject ;
+    ebcov:rodinComponent "XslCaseSwitch.buc" ;
+    ebcov:rodinElement "FormattingObject" ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#FormattingObject; class: Transition; claim: carrier. One carrier. MultiSwitch, MultiCase, and MultiToggle stay subclasses and are not split into carrier sets."@en ;
+    rdfs:label "EventB-case-switch-XslCaseSwitch-FormattingObject"@en .
+
+xslfo:EventB-case-switch-XslCaseSwitch-Phase a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "6-9-3-fo-multi-switch" ;
+    ebcov:clauseNumber "6-9-4-fo-multi-case" ;
+    ebcov:clauseNumber "6-9-5-fo-multi-toggle" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "XslCaseSwitch.buc" ;
+    ebcov:rodinElement "Phase" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: machine state. hidden and shown are machine state. Carrier none."@en ;
+    rdfs:label "EventB-case-switch-XslCaseSwitch-Phase"@en .
+
+xslfo:EventB-case-switch-XslCaseSwitch-hidden a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "6-9-3-fo-multi-switch" ;
+    ebcov:clauseNumber "6-9-4-fo-multi-case" ;
+    ebcov:clauseNumber "6-9-5-fo-multi-toggle" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "XslCaseSwitch.buc" ;
+    ebcov:rodinElement "hidden" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: machine state. No case is visible. Carrier none."@en ;
+    rdfs:label "EventB-case-switch-XslCaseSwitch-hidden"@en .
+
+xslfo:EventB-case-switch-XslCaseSwitch-shown a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "6-9-3-fo-multi-switch" ;
+    ebcov:clauseNumber "6-9-4-fo-multi-case" ;
+    ebcov:clauseNumber "6-9-5-fo-multi-toggle" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "XslCaseSwitch.buc" ;
+    ebcov:rodinElement "shown" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: machine state. A case is visible. Carrier none."@en ;
+    rdfs:label "EventB-case-switch-XslCaseSwitch-shown"@en .
+
+xslfo:EventB-case-switch-XslCaseSwitch-phases a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "6-9-3-fo-multi-switch" ;
+    ebcov:clauseNumber "6-9-4-fo-multi-case" ;
+    ebcov:clauseNumber "6-9-5-fo-multi-toggle" ;
+    ebcov:status "context" ;
+    ebcov:rodinComponent "XslCaseSwitch.buc" ;
+    ebcov:rodinElement "phases" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: partition(Phase,{hidden},{shown}). The visibility phases exhaust Phase."@en ;
+    rdfs:label "EventB-case-switch-XslCaseSwitch-phases"@en .
+
+xslfo:EventB-case-switch-CaseSwitch-INITIALISATION a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "6-9-3-fo-multi-switch" ;
+    ebcov:clauseNumber "6-9-4-fo-multi-case" ;
+    ebcov:clauseNumber "6-9-5-fo-multi-toggle" ;
+    ebcov:status "machine" ;
+    ebcov:subject xslfo:MultiSwitch ;
+    ebcov:subject xslfo:MultiCase ;
+    ebcov:rodinComponent "CaseSwitch.bum" ;
+    ebcov:rodinElement "INITIALISATION" ;
+    ebcov:action "phase ≔ hidden" ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#MultiSwitch; class: Transition; claim: phase ≔ hidden. The switch starts with no case visible."@en ;
+    rdfs:label "EventB-case-switch-CaseSwitch-INITIALISATION"@en .
+
+xslfo:EventB-case-switch-CaseSwitch-reveal a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "6-9-3-fo-multi-switch" ;
+    ebcov:clauseNumber "6-9-4-fo-multi-case" ;
+    ebcov:status "machine" ;
+    ebcov:subject xslfo:MultiSwitch ;
+    ebcov:subject xslfo:MultiCase ;
+    ebcov:rodinComponent "CaseSwitch.bum" ;
+    ebcov:rodinElement "reveal" ;
+    ebcov:guard "phase=hidden" ;
+    ebcov:guard "sw∈FormattingObject" ;
+    ebcov:guard "c∈FormattingObject" ;
+    ebcov:guard "starting∈BOOL" ;
+    ebcov:guard "starting=TRUE" ;
+    ebcov:action "phase ≔ shown" ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#MultiCase; class: Transition; claim: starting=TRUE to phase ≔ shown. The case marked to start shown becomes the visible case. This occurrence is not xslfo:Formatting, which produces areas."@en ;
+    rdfs:label "EventB-case-switch-CaseSwitch-reveal"@en .
+
+xslfo:EventB-case-switch-CaseSwitch-toggle a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "6-9-3-fo-multi-switch" ;
+    ebcov:clauseNumber "6-9-4-fo-multi-case" ;
+    ebcov:clauseNumber "6-9-5-fo-multi-toggle" ;
+    ebcov:status "machine" ;
+    ebcov:subject xslfo:MultiSwitch ;
+    ebcov:subject xslfo:MultiCase ;
+    ebcov:subject xslfo:MultiToggle ;
+    ebcov:rodinComponent "CaseSwitch.bum" ;
+    ebcov:rodinElement "toggle" ;
+    ebcov:guard "phase=shown" ;
+    ebcov:guard "sw∈FormattingObject" ;
+    ebcov:guard "c∈FormattingObject" ;
+    ebcov:guard "t∈FormattingObject" ;
+    ebcov:action "phase ≔ shown" ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#MultiToggle; class: Transition; claim: phase=shown to phase ≔ shown. A toggle changes the visible case only while one is shown. A hidden switch does not enable it."@en ;
+    rdfs:label "EventB-case-switch-CaseSwitch-toggle"@en .
+
+xslfo:EventB-case-switch-CaseSwitch_flag-INITIALISATION a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "6-9-3-fo-multi-switch" ;
+    ebcov:clauseNumber "6-9-4-fo-multi-case" ;
+    ebcov:clauseNumber "6-9-5-fo-multi-toggle" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xslfo:MultiSwitch ;
+    ebcov:subject xslfo:MultiCase ;
+    ebcov:rodinComponent "CaseSwitch_flag.bum" ;
+    ebcov:rodinElement "INITIALISATION" ;
+    ebcov:action "phase ≔ hidden" ;
+    ebcov:action "shownFlag ≔ FALSE" ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#MultiSwitch; class: Transition; claim: shownFlag ≔ FALSE. The shown flag starts false."@en ;
+    rdfs:label "EventB-case-switch-CaseSwitch_flag-INITIALISATION"@en .
+
+xslfo:EventB-case-switch-CaseSwitch_flag-reveal a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "6-9-3-fo-multi-switch" ;
+    ebcov:clauseNumber "6-9-4-fo-multi-case" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xslfo:MultiSwitch ;
+    ebcov:subject xslfo:MultiCase ;
+    ebcov:rodinComponent "CaseSwitch_flag.bum" ;
+    ebcov:rodinElement "reveal" ;
+    ebcov:guard "phase=hidden" ;
+    ebcov:guard "sw∈FormattingObject" ;
+    ebcov:guard "c∈FormattingObject" ;
+    ebcov:guard "starting∈BOOL" ;
+    ebcov:guard "starting=TRUE" ;
+    ebcov:action "phase ≔ shown" ;
+    ebcov:action "shownFlag ≔ TRUE" ;
+    ebcov:refines "reveal" ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#MultiCase; class: Transition; claim: phase ≔ shown and shownFlag ≔ TRUE. Reveal records that a case is now shown."@en ;
+    rdfs:label "EventB-case-switch-CaseSwitch_flag-reveal"@en .
+
+xslfo:EventB-case-switch-CaseSwitch_flag-toggle a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "6-9-3-fo-multi-switch" ;
+    ebcov:clauseNumber "6-9-4-fo-multi-case" ;
+    ebcov:clauseNumber "6-9-5-fo-multi-toggle" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xslfo:MultiSwitch ;
+    ebcov:subject xslfo:MultiCase ;
+    ebcov:subject xslfo:MultiToggle ;
+    ebcov:rodinComponent "CaseSwitch_flag.bum" ;
+    ebcov:rodinElement "toggle" ;
+    ebcov:guard "phase=shown" ;
+    ebcov:guard "sw∈FormattingObject" ;
+    ebcov:guard "c∈FormattingObject" ;
+    ebcov:guard "t∈FormattingObject" ;
+    ebcov:action "phase ≔ shown" ;
+    ebcov:action "shownFlag ≔ TRUE" ;
+    ebcov:refines "toggle" ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#MultiToggle; class: Transition; claim: phase ≔ shown and shownFlag ≔ TRUE. Toggle leaves the switch shown and does not run from the hidden phase."@en ;
+    rdfs:label "EventB-case-switch-CaseSwitch_flag-toggle"@en .
+
+xslfo:EventB-case-switch-CaseSwitch_flag-glue a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "6-9-3-fo-multi-switch" ;
+    ebcov:clauseNumber "6-9-4-fo-multi-case" ;
+    ebcov:clauseNumber "6-9-5-fo-multi-toggle" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xslfo:MultiSwitch ;
+    ebcov:subject xslfo:MultiCase ;
+    ebcov:rodinComponent "CaseSwitch_flag.bum" ;
+    ebcov:rodinElement "glue" ;
+    ebcov:rationale "event: none; carrier: https://hiltonroscoe.com/ns/gufo/xslfo#MultiSwitch; class: Transition; claim: phase=shown⇔shownFlag=TRUE. The retained phase is shown exactly when the flag is true."@en ;
+    rdfs:label "EventB-case-switch-CaseSwitch_flag-glue"@en .
+
+xslfo:EventB-case-switch-CaseSwitch_flag-shownFlag a ebcov:EventBCoverage ;
+    ebcov:clauseNumber "6-9-3-fo-multi-switch" ;
+    ebcov:clauseNumber "6-9-4-fo-multi-case" ;
+    ebcov:clauseNumber "6-9-5-fo-multi-toggle" ;
+    ebcov:status "refinement" ;
+    ebcov:subject xslfo:MultiSwitch ;
+    ebcov:subject xslfo:MultiCase ;
+    ebcov:rodinComponent "CaseSwitch_flag.bum" ;
+    ebcov:rodinElement "shownFlag" ;
+    ebcov:rationale "event: none; carrier: none; class: Transition; claim: shownFlag. Machine flag. Carrier none."@en ;
+    rdfs:label "EventB-case-switch-CaseSwitch_flag-shownFlag"@en .
+

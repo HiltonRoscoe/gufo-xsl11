@@ -1,0 +1,28 @@
+machine MarkerRetrieval /* Retrieval completes for one boundary. Which marker wins is not a phase. */
+
+sees XslMarkerRetrieval
+
+variables
+  phase
+
+invariants
+  @typing_phase phase∈Phase
+
+events
+  event INITIALISATION
+  then
+  @init_phase phase ≔ pending
+  end
+
+  event retrieve /* A marker in the chosen boundary is retrieved. */
+  any marker proc boundary
+  where
+  @grd_phase phase=pending
+  @grd_marker marker∈FormattingObject
+  @grd_proc proc∈Processor
+  @grd_boundary boundary∈Boundary
+  then
+  @act_phase phase ≔ retrieved
+  end
+
+end

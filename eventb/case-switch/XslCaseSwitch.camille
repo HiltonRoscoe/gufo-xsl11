@@ -1,0 +1,14 @@
+context XslCaseSwitch /* One formatting-object carrier for the switch, the case, and the toggle. No formatting event. */
+
+sets
+  FormattingObject /* Switch, case, and toggle are formatting objects. */
+  Phase /* Machine state. */
+
+constants
+  hidden
+  shown
+
+axioms
+  @phases partition(Phase,{hidden},{shown}) /* Visibility phases. */
+
+end

@@ -1,0 +1,17 @@
+context XslPropertyRefinement /* Carriers for specified, computed, and actual values. The stage individuals stay in OWL. */
+
+sets
+  FormattingProperty /* Individuals of xslfo:FormattingProperty. */
+  PropertyExpression /* Individuals of xslfo:PropertyExpression. */
+  Processor /* Individuals of xslfo:XslProcessor. */
+  Phase /* Machine state. Not the RefinementStage individuals. */
+
+constants
+  open
+  computed
+  actual
+
+axioms
+  @phases partition(Phase,{open},{computed},{actual}) /* Three phases, not the OWL stage individuals. */
+
+end

@@ -1,0 +1,172 @@
+machine SpaceResolution_flag /* Each resolution rule strengthens the open step. */
+
+refines SpaceResolution
+
+sees XslSpaceResolution
+
+variables
+  phase
+  suppressedFlag
+  keptFlag
+  relaxedFlag
+
+invariants
+  @typing_phase phase∈Phase
+  @typing_suppressed suppressedFlag∈BOOL
+  @typing_kept keptFlag∈BOOL
+  @typing_relaxed relaxedFlag∈BOOL
+  @glue_suppressed phase=suppressed⇔suppressedFlag=TRUE /* Gluing invariant. */
+  @glue_kept phase=kept⇔keptFlag=TRUE /* Gluing invariant. */
+  @glue_relaxed phase=relaxed⇔relaxedFlag=TRUE /* Gluing invariant. */
+
+events
+  event INITIALISATION
+  then
+  @init_phase phase ≔ open
+  @init_suppressedFlag suppressedFlag ≔ FALSE
+  @init_keptFlag keptFlag ≔ FALSE
+  @init_relaxedFlag relaxedFlag ≔ FALSE
+  end
+
+  event suppressBegin /* A conditional specifier that begins a reference area or line area is suppressed. */
+  refines resolve
+  any trait conditional atBegin
+  where
+  @grd_phase phase=open
+  @grd_trait trait∈Trait
+  @grd_conditional conditional∈BOOL
+  @grd_atBegin atBegin∈BOOL
+  @grd_m0 conditional=TRUE
+  @grd_m1 atBegin=TRUE
+  then
+  @act_phase phase ≔ suppressed
+  @act_suppressedFlag suppressedFlag ≔ TRUE
+  @act_keptFlag keptFlag ≔ FALSE
+  @act_relaxedFlag relaxedFlag ≔ FALSE
+  end
+
+  event suppressEnd /* A conditional specifier that ends a reference area or line area is suppressed. */
+  refines resolve
+  any trait conditional atEnd
+  where
+  @grd_phase phase=open
+  @grd_trait trait∈Trait
+  @grd_conditional conditional∈BOOL
+  @grd_atEnd atEnd∈BOOL
+  @grd_m0 conditional=TRUE
+  @grd_m1 atEnd=TRUE
+  then
+  @act_phase phase ≔ suppressed
+  @act_suppressedFlag suppressedFlag ≔ TRUE
+  @act_keptFlag keptFlag ≔ FALSE
+  @act_relaxedFlag relaxedFlag ≔ FALSE
+  end
+
+  event suppressFollow /* A conditional specifier that consecutively follows a suppressed one is suppressed. */
+  refines resolve
+  any trait followsSuppressed
+  where
+  @grd_phase phase=open
+  @grd_trait trait∈Trait
+  @grd_followsSuppressed followsSuppressed∈BOOL
+  @grd_m0 followsSuppressed=TRUE
+  then
+  @act_phase phase ≔ suppressed
+  @act_suppressedFlag suppressedFlag ≔ TRUE
+  @act_keptFlag keptFlag ≔ FALSE
+  @act_relaxedFlag relaxedFlag ≔ FALSE
+  end
+
+  event suppressPrecede /* A conditional specifier that consecutively precedes a suppressed ending specifier is suppressed. */
+  refines resolve
+  any trait precedesSuppressed
+  where
+  @grd_phase phase=open
+  @grd_trait trait∈Trait
+  @grd_precedesSuppressed precedesSuppressed∈BOOL
+  @grd_m0 precedesSuppressed=TRUE
+  then
+  @act_phase phase ≔ suppressed
+  @act_suppressedFlag suppressedFlag ≔ TRUE
+  @act_keptFlag keptFlag ≔ FALSE
+  @act_relaxedFlag relaxedFlag ≔ FALSE
+  end
+
+  event suppressNonForcing /* A non-forcing specifier is suppressed when a forcing specifier remains. */
+  refines resolve
+  any trait forcing someForcing
+  where
+  @grd_phase phase=open
+  @grd_trait trait∈Trait
+  @grd_forcing forcing∈BOOL
+  @grd_someForcing someForcing∈BOOL
+  @grd_m0 forcing=FALSE
+  @grd_m1 someForcing=TRUE
+  then
+  @act_phase phase ≔ suppressed
+  @act_suppressedFlag suppressedFlag ≔ TRUE
+  @act_keptFlag keptFlag ≔ FALSE
+  @act_relaxedFlag relaxedFlag ≔ FALSE
+  end
+
+  event keepForcing /* A forcing specifier is kept as its resolved value. */
+  refines resolve
+  any trait forcing
+  where
+  @grd_phase phase=open
+  @grd_trait trait∈Trait
+  @grd_forcing forcing∈BOOL
+  @grd_m0 forcing=TRUE
+  then
+  @act_phase phase ≔ kept
+  @act_suppressedFlag suppressedFlag ≔ FALSE
+  @act_keptFlag keptFlag ≔ TRUE
+  @act_relaxedFlag relaxedFlag ≔ FALSE
+  end
+
+  event suppressLower /* A specifier below the highest precedence is suppressed. */
+  refines resolve
+  any trait highest
+  where
+  @grd_phase phase=open
+  @grd_trait trait∈Trait
+  @grd_highest highest∈BOOL
+  @grd_m0 highest=FALSE
+  then
+  @act_phase phase ≔ suppressed
+  @act_suppressedFlag suppressedFlag ≔ TRUE
+  @act_keptFlag keptFlag ≔ FALSE
+  @act_relaxedFlag relaxedFlag ≔ FALSE
+  end
+
+  event keepHighest /* A highest-precedence specifier is kept. */
+  refines resolve
+  any trait highest
+  where
+  @grd_phase phase=open
+  @grd_trait trait∈Trait
+  @grd_highest highest∈BOOL
+  @grd_m0 highest=TRUE
+  then
+  @act_phase phase ≔ kept
+  @act_suppressedFlag suppressedFlag ≔ FALSE
+  @act_keptFlag keptFlag ≔ TRUE
+  @act_relaxedFlag relaxedFlag ≔ FALSE
+  end
+
+  event relaxMax /* Display-align makes a space subject to overconstraint relaxing. */
+  refines resolve
+  any trait relax
+  where
+  @grd_phase phase=open
+  @grd_trait trait∈Trait
+  @grd_relax relax∈BOOL
+  @grd_m0 relax=TRUE
+  then
+  @act_phase phase ≔ relaxed
+  @act_suppressedFlag suppressedFlag ≔ FALSE
+  @act_keptFlag keptFlag ≔ FALSE
+  @act_relaxedFlag relaxedFlag ≔ TRUE
+  end
+
+end

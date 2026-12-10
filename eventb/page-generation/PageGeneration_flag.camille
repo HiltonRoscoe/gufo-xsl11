@@ -1,0 +1,53 @@
+machine PageGeneration_flag /* pendingContent chooses continue or finish. */
+
+refines PageGeneration
+
+sees XslPageGeneration
+
+variables
+  phase
+  finishedFlag
+
+invariants
+  @typing_phase phase∈Phase
+  @typing_flag finishedFlag∈BOOL
+  @glue phase=finished⇔finishedFlag=TRUE /* Gluing invariant. */
+
+events
+  event INITIALISATION
+  then
+  @init_phase phase ≔ generating
+  @init_finishedFlag finishedFlag ≔ FALSE
+  end
+
+  event continue /* Unprocessed flow descendants remain. */
+  refines step
+  any flow area proc pendingContent
+  where
+  @grd_phase phase=generating
+  @grd_flow flow∈FormattingObject
+  @grd_area area∈Area
+  @grd_proc proc∈Processor
+  @grd_pendingContent pendingContent∈BOOL
+  @grd_m0 pendingContent=TRUE
+  then
+  @act_phase phase ≔ generating
+  @act_finishedFlag finishedFlag ≔ FALSE
+  end
+
+  event finish /* No unprocessed flow descendants remain. */
+  refines step
+  any flow area proc pendingContent
+  where
+  @grd_phase phase=generating
+  @grd_flow flow∈FormattingObject
+  @grd_area area∈Area
+  @grd_proc proc∈Processor
+  @grd_pendingContent pendingContent∈BOOL
+  @grd_m0 pendingContent=FALSE
+  then
+  @act_phase phase ≔ finished
+  @act_finishedFlag finishedFlag ≔ TRUE
+  end
+
+end

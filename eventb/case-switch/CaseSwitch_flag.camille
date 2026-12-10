@@ -1,0 +1,50 @@
+machine CaseSwitch_flag /* The shown flag matches the shown phase. */
+
+refines CaseSwitch
+
+sees XslCaseSwitch
+
+variables
+  phase
+  shownFlag
+
+invariants
+  @typing_phase phase∈Phase
+  @typing_flag shownFlag∈BOOL
+  @glue phase=shown⇔shownFlag=TRUE /* Gluing invariant. */
+
+events
+  event INITIALISATION
+  then
+  @init_phase phase ≔ hidden
+  @init_shownFlag shownFlag ≔ FALSE
+  end
+
+  event reveal /* Reveal sets the shown flag. */
+  refines reveal
+  any sw c starting
+  where
+  @grd_phase phase=hidden
+  @grd_sw sw∈FormattingObject
+  @grd_c c∈FormattingObject
+  @grd_starting starting∈BOOL
+  @grd_m0 starting=TRUE
+  then
+  @act_phase phase ≔ shown
+  @act_shownFlag shownFlag ≔ TRUE
+  end
+
+  event toggle /* Toggle keeps the switch shown. */
+  refines toggle
+  any sw c t
+  where
+  @grd_phase phase=shown
+  @grd_sw sw∈FormattingObject
+  @grd_c c∈FormattingObject
+  @grd_t t∈FormattingObject
+  then
+  @act_phase phase ≔ shown
+  @act_shownFlag shownFlag ≔ TRUE
+  end
+
+end

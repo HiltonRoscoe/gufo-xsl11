@@ -1,0 +1,26 @@
+context XslEffectiveValue /* Carriers for the effective value. Basic, Extended, and Complete are the closed level set. */
+
+sets
+  FormattingProperty /* Individuals of xslfo:FormattingProperty. */
+  FormattingObject /* Individuals of xslfo:FormattingObject. */
+  Processor /* Individuals of xslfo:XslProcessor. */
+  Level /* The three xslfo:ConformanceLevel individuals. */
+  Phase /* Machine state. Carrier none. */
+
+constants
+  Basic
+  Extended
+  Complete
+  raw
+  expanded
+  inherited
+  shorthandProperties
+  individualProperties
+
+axioms
+  @levels partition(Level,{Basic},{Extended},{Complete}) /* The three conformance levels, copied and not extended. */
+  @phases partition(Phase,{raw},{expanded},{inherited}) /* Machine phases for the effective value. */
+  @shorthand_set shorthandProperties⊆FormattingProperty /* Shorthand properties stay inside the one property carrier. */
+  @individual_set individualProperties⊆FormattingProperty /* Individual properties stay inside the one property carrier. */
+
+end

@@ -1,0 +1,29 @@
+machine EffectiveValue /* One step from a raw property to an expanded or inherited effective value. */
+
+sees XslEffectiveValue
+
+variables
+  phase
+
+invariants
+  @typing_phase phase∈Phase
+
+events
+  event INITIALISATION
+  then
+  @init_phase phase ≔ raw
+  end
+
+  event obtain /* The effective value is either taken from a specification or inherited. */
+  any prop fo level proc
+  where
+  @grd_phase phase=raw
+  @grd_prop prop∈FormattingProperty
+  @grd_fo fo∈FormattingObject
+  @grd_level level∈Level
+  @grd_proc proc∈Processor
+  then
+  @act_phase phase:∈{expanded,inherited}
+  end
+
+end
